@@ -1,0 +1,31 @@
+=== ilgi https://www.ilgihastanesi.com
+curl: http=200 son_url=https://www.ilgihastanesi.com/ sure=1.139903s boyut=0
+ab: url=https://www.ilgihastanesi.com/ baslik=
+ab: metin=1 bayt, snapshot=1 satır
+=== kolan https://www.kolanhastanesi.com.tr
+curl: http=200 son_url=https://kolanhastanesi.com.tr/ sure=2.106148s boyut=219510
+ab: url=https://kolanhastanesi.com.tr/ baslik=Kolan Hospital Group
+ab: metin=3346 bayt, snapshot=150 satır
+ab alt 1: https://kolanhastanesi.com.tr/tibbi-bolumler/ metin=5750
+=== medicalpark-atasehir https://www.medicalpark.com.tr/atasehir-hastanesi/h-79
+curl: http=403 son_url=https://www.medicalpark.com.tr/atasehir-hastanesi/h-79 sure=0.047857s boyut=5449
+ab: url=https://www.medicalpark.com.tr/atasehir-hastanesi/h-79 baslik=Just a moment...
+ab: metin=352 bayt, snapshot=9 satır
+=== reyap https://www.reyaphastanesi.com.tr/en/istanbul/
+curl: (6) Could not resolve host: www.reyaphastanesi.com.tr
+curl: http=000 son_url=https://www.reyaphastanesi.com.tr/en/istanbul/ sure=0.007281s boyut=0
+curl: HATA (kod 6)
+ab: AÇILMADI: ✗ Navigation failed: net::ERR_NAME_NOT_RESOLVED 
+=== reyap-ana https://www.reyaphastanesi.com.tr/
+curl: (6) Could not resolve host: www.reyaphastanesi.com.tr
+curl: http=000 son_url=https://www.reyaphastanesi.com.tr/ sure=0.001188s boyut=0
+curl: HATA (kod 6)
+ab: AÇILMADI: ✗ Navigation failed: net::ERR_NAME_NOT_RESOLVED 
+=== derman https://www.dermanhastanesi.com.tr/
+curl: (7) Failed to connect to www.dermanhastanesi.com.tr port 443 after 426 ms: Could not connect to server
+curl: http=000 son_url=https://www.dermanhastanesi.com.tr/ sure=0.426120s boyut=0
+curl: HATA (kod 7)
+ab: AÇILMADI: ✗ Navigation failed: net::ERR_CONNECTION_REFUSED 
+=== derman-http http://dermanhastanesi.com.tr/
+curl: http=200 son_url=http://www.dermanhastanesi.com.tr/ sure=3.270630s boyut=72336
+ab: AÇILMADI: ✗ Navigation failed: net::ERR_BLOCKED_BY_CLIENT 

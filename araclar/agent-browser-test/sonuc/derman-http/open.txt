@@ -1,0 +1,1 @@
+✗ Navigation failed: net::ERR_BLOCKED_BY_CLIENT
