@@ -3,7 +3,7 @@ name: agent-browser hastane denemesi
 on:
   push:
     branches: [agent-browser-test]
-    paths: ['araclar/agent-browser-test/hedefler.txt', '.github/workflows/agent-browser-test.yml', 'araclar/agent-browser-test/dene.sh']
+    paths: ['araclar/agent-browser-test/*.sh', 'araclar/agent-browser-test/hedefler.txt', '.github/workflows/agent-browser-test.yml']
 permissions:
   contents: write
 jobs:
@@ -23,12 +23,12 @@ jobs:
       - name: Siteleri aç
         run: |
           curl -s https://ipinfo.io/json | grep -E '"(ip|city|country|org)"' || true
-          bash araclar/agent-browser-test/dene.sh araclar/agent-browser-test/hedefler.txt araclar/agent-browser-test/sonuc
-          cat araclar/agent-browser-test/sonuc/ozet.txt
+          bash araclar/agent-browser-test/dene2.sh araclar/agent-browser-test/sonuc2
+          cat araclar/agent-browser-test/sonuc2/ozet2.txt
       - name: Sonuçları dala yaz
         run: |
           git config user.name "agent-browser-test"
           git config user.email "actions@users.noreply.github.com"
-          git add -f araclar/agent-browser-test/sonuc
+          git add -f araclar/agent-browser-test/sonuc2
           git commit -m "agent-browser sonuçları (${GITHUB_RUN_ID})" || exit 0
-          git push
+          git pull --rebase -q && git push
