@@ -1,0 +1,37 @@
+== DNS
+www.reyaphastanesi.com.tr: 
+reyaphastanesi.com.tr: 
+reyap.com.tr: 2a02:4780:27:1804:0:2936:cef0:8 reyap.com.tr
+www.reyap.com.tr: 2a02:4780:27:1804:0:2936:cef0:8 reyap.com.tr www.reyap.com.tr
+ilgihastanesi.com: 2606:4700:3031::6815:23b8 ilgihastanesi.com
+www.ilgihastanesi.com: 2606:4700:3034::ac43:b295 www.ilgihastanesi.com
+== İlgi
+curl https://ilgihastanesi.com -> 200 https://ilgihastanesi.com/ 0B
+curl http://www.ilgihastanesi.com -> 200 http://www.ilgihastanesi.com/ 0B
+[ilgi] http://www.ilgihastanesi.com -> https://www.ilgihastanesi.com/ | baslik: 
+   metin=1 bayt
+== Reyap
+curl https://reyaphastanesi.com.tr/ -> 000 https://reyaphastanesi.com.tr/ 0B
+curl https://reyaphastanesi.com.tr/en/istanbul/ -> 000 https://reyaphastanesi.com.tr/en/istanbul/ 0B
+curl https://www.reyap.com.tr/ -> 200 https://www.reyap.com.tr/ 196001B
+curl https://reyap.com.tr/ -> 200 https://www.reyap.com.tr/ 196031B
+[reyap] https://reyaphastanesi.com.tr/en/istanbul/ AÇILMADI: ✗ Navigation failed: net::ERR_NAME_NOT_RESOLVED 
+[reyap] https://www.reyap.com.tr/ -> https://www.reyap.com.tr/ | baslik: Reyap Yapı Isıtma & Soğutma – İnşaatta Tecrübenin Adı
+   metin=1432 bayt
+== Derman
+[derman] http://www.dermanhastanesi.com.tr/bolumler/ AÇILMADI: ✗ Navigation failed: net::ERR_BLOCKED_BY_CLIENT 
+[derman2] args ile metin=1714
+curl derman bolumler: 60228B
+== Kolan
+[kolan] https://kolanhastanesi.com.tr/istun-beylikduzu-kolan-hospital/ -> https://kolanhastanesi.com.tr/istun-beylikduzu-kolan-hospital/ | baslik: İSTÜN Beylikdüzü Kolan Hospital - Kolan Hospital Group
+   metin=7604 bayt
+[kolan] https://kolanhastanesi.com.tr/tibbi-bolumler/ -> https://kolanhastanesi.com.tr/tibbi-bolumler/ | baslik: Tıbbi Bölümler - Kolan Hospital Group
+   metin=5700 bayt
+filtre ref: e552
+✓ Done
+secim sonrasi url: https://kolanhastanesi.com.tr/tibbi-bolumler/
+   metin=5168
+== Medical Park (headed + Xvfb)
+curl https://www.medicalpark.com.tr/atasehir-hastanesi/h-79 -> 403 https://www.medicalpark.com.tr/atasehir-hastanesi/h-79 5449B
+[mp headed] Just a moment...
+   metin=352
