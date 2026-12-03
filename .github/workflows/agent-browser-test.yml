@@ -1,0 +1,34 @@
+name: agent-browser hastane denemesi
+# Yalnız agent-browser-test dalına gönderimde çalışır; main'e ve siteye dokunmaz.
+on:
+  push:
+    branches: [agent-browser-test]
+    paths: ['araclar/agent-browser-test/hedefler.txt', '.github/workflows/agent-browser-test.yml', 'araclar/agent-browser-test/dene.sh']
+permissions:
+  contents: write
+jobs:
+  dene:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: agent-browser kur
+        run: |
+          npm i -g agent-browser
+          agent-browser --version
+          agent-browser install --with-deps
+      - name: Siteleri aç
+        run: |
+          curl -s https://ipinfo.io/json | grep -E '"(ip|city|country|org)"' || true
+          bash araclar/agent-browser-test/dene.sh araclar/agent-browser-test/hedefler.txt araclar/agent-browser-test/sonuc
+          cat araclar/agent-browser-test/sonuc/ozet.txt
+      - name: Sonuçları dala yaz
+        run: |
+          git config user.name "agent-browser-test"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f araclar/agent-browser-test/sonuc
+          git commit -m "agent-browser sonuçları (${GITHUB_RUN_ID})" || exit 0
+          git push

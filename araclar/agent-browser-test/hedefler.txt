@@ -1,0 +1,7 @@
+ilgi|https://www.ilgihastanesi.com
+kolan|https://www.kolanhastanesi.com.tr
+medicalpark-atasehir|https://www.medicalpark.com.tr/atasehir-hastanesi/h-79
+reyap|https://www.reyaphastanesi.com.tr/en/istanbul/
+reyap-ana|https://www.reyaphastanesi.com.tr/
+derman|https://www.dermanhastanesi.com.tr/
+derman-http|http://dermanhastanesi.com.tr/
