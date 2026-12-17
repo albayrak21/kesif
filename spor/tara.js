@@ -28,7 +28,8 @@ const oku=W.oku=async(q,lat,lng)=>{const f=document.createElement('iframe');f.st
   const feed=d.querySelector('div[role=feed]'),h1=[...d.querySelectorAll('div[role=main] h1')].find(h=>h.innerText.trim()&&!/^(Sonuçlar|Results)/.test(h.innerText.trim()));
   if(/\/maps\/place\//.test(u)&&h1&&d.querySelector('[data-item-id]')){await slp(700);return bit({tip:'yer',u:f.contentWindow.location.href,d})}
   if(feed&&feed.querySelectorAll('a[href*="/maps/place/"]').length){await slp(500);return bit({tip:'liste',u,d})}
-  if(/bulunamadı|bulamıyor|eşleşme yok/i.test(bt)&&Date.now()-t0>2000)return bit({tip:'yok',u,d})}
+  if(/bulunamadı|bulamıyor|bulamadı|eşleşme yok/i.test(bt)&&Date.now()-t0>1200)return bit({tip:'yok',u,d});
+  if(/\/maps\/place\//.test(u)&&!d.querySelector('[data-item-id]')&&/Yakınında/.test(bt)&&Date.now()-t0>6000)return bit({tip:'bina',u,d})}
  return bit({tip:'zaman',u,d})};
 const adaylar=W.adaylar=r=>{if(r.tip=='yer'){const a=ayr(r.d,r.u),f=ftid(r.u);if(!f)return[];DET[f]=a;return[{f,h:r.u,ad:a.ad,lat:a.lat,lng:a.lng,tel:a.tel,k:a.kat,s:a.durum}]}
  if(r.tip!='liste')return[];const L=[];for(const a of r.d.querySelectorAll('div[role=feed] a[href*="/maps/place/"]')){const h=a.href,f=ftid(h),c=h.match(/!3d(-?[\d.]+)!4d(-?[\d.]+)/)||[];if(!f)continue;let k=a;while(k.parentElement&&k.parentElement.getAttribute('role')!='feed'&&k.parentElement.querySelectorAll('a[href*="/maps/place/"]').length==1)k=k.parentElement;const t=k.innerText;
@@ -43,11 +44,12 @@ const tara=async m=>{let C=[];const q=[];const yap=async s=>{let r=await oku(s,m
  if(!C[0]||C[0].p<62)await yap(m.ad);
  let det=null;if(C[0]&&C[0].p>=45)det=await detay(C[0])||await detay(C[0]);return{q,C:C.slice(0,6),ok:!!det}};
 W.baslat=async url=>{const o=await(await fetch(url)).json();W.K=o.k.map(([id,ad,lat,lng,ilce,telefon],i)=>({i,id,ad,lat,lng,ilce,telefon}));W.ATLA=new Set(o.ok);
- try{const s=JSON.parse(localStorage.getItem('kesif_koc')||'null');if(s){Object.assign(RES,s.RES);Object.assign(DET,s.DET)}}catch(e){}
- W.T3=Date.now();W.SIRA=W.K.filter(m=>!W.ATLA.has(m.id));for(let n=0;n<3;n++)setTimeout(()=>isci(n),n*1500);return[W.K.length,W.SIRA.length,Object.keys(RES).length]};
+ try{const s=JSON.parse(localStorage.getItem('kesif_koc')||'null');if(s){for(const i in s.RES)if(!s.RES[i].q.some(x=>/>(zaman|cerceve)|^hata/.test(x)))RES[i]=s.RES[i];Object.assign(DET,s.DET)}}catch(e){}
+ W.T3=Date.now();W.SIRA=W.K.filter(m=>!W.ATLA.has(m.id));for(let n=0;n<4;n++)setTimeout(()=>isci(n),n*1500);return[W.K.length,W.SIRA.length,Object.keys(RES).length]};
 const isci=W.isci=async n=>{const S=W.SIRA;while(!W.DUR_TRAFIK&&!W.DUR3){const m=S.find(m=>!RES[m.id]&&!m.__b);if(!m){if(S.every(m=>RES[m.id]))break;await slp(1500);continue}
  m.__b=1;try{const r=await tara(m);m.__d=(m.__d||0)+1;if((r.q.some(x=>/>(zaman|cerceve)/.test(x))||!r.C.length)&&m.__d<3)m.__b=0;else{RES[m.id]=r;sak()}}catch(e){if(String(e)=='TRAFIK')break;m.__d=(m.__d||0)+1;if(m.__d>=3){W.HATA.push(m.i+' '+m.ad+': '+e);RES[m.id]={q:['hata'],C:[]}}else m.__b=0}await slp(600)}};
 W.dur=()=>({n:W.SIRA.filter(m=>RES[m.id]).length,top:W.SIRA.length,dk:+((Date.now()-W.T3)/60000).toFixed(1),zaman:W.SIRA.filter(m=>RES[m.id]&&RES[m.id].q.some(x=>/>(zaman|cerceve)|hata/.test(x))).map(m=>m.i),HATA:W.HATA,DUR_TRAFIK:W.DUR_TRAFIK,LSH:W.LSH});
+W.bek=async()=>{const n=W.dur().n;await slp(22000);const d=W.dur();return[n,d.n,d.zaman.length,d.DUR_TRAFIK,d.dk].join(' ')};
 W.DOK=(a,b)=>{const r={},d={};for(const m of W.K.slice(a,b)){const x=RES[m.id];if(!x)continue;r[m.id]=x.C.map(c=>[c.f,c.ad,c.lat,c.lng,c.tel,c.k,c.s,c.b,c.d,c.t,c.p]);for(const c of x.C)if(DET[c.f])d[c.f]=DET[c.f]}for(const f of W.EKF||[])if(DET[f])d[f]=DET[f];return JSON.stringify({il:'Kocaeli',r,d}).replace(/`/g,"'").replace(/"/g,'`')};
 W.EKD=async L=>{W.EKY=[];W.EKF=L.map(x=>x[0]);for(const[f,ad,lat,lng]of L){const c={f,h:`https://www.google.com/maps/place/${encodeURIComponent(ad)}/data=!4m6!3m5!1s${f}!8m2!3d${lat}!4d${lng}`};const a=await detay(c)||await detay(c);W.EKY.push(f+(a?' ok':' YOK'));sak()}W.EKY.push('bitti')};
 })();
