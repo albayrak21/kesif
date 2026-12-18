@@ -1,0 +1,80 @@
+## Sapanca
+fsq-5bd712bdbf7dde002cef5bd0|Colosseum Fitness Center||bulunamadi|||Ad çıkmadı.
+diger-w1565090013|Elite World Sapanca|2644151010|kurum_ici|kurum_ici||Otel içinde (Elite World Grand Sapanca).
+fsq-4ff56ecae4b0d48ad1fd7b0b|Fit Club - Body Building||bulunamadi|||Ad çıkmadı.
+diger-ov-28689c43665e4566a35f39e1bab75498|Fırst Lady Spor Center|5325925195|bulunamadi|||Ad çıkmadı.
+fsq-4ec1359cb6341cd41f586037|Gural Sapanca Fitness||kurum_ici|kurum_ici||Otel içinde (Güral Hotel).
+diger-w309031941|Kırkpınar Cami||salon_degil|||Cami; spor salonu değil.
+diger-ov-c2a18f374c22411da05b62a0173bf376|Kurtköy Spor Tesisleri|2165953077|acik|spor_tesisi|Şehit Ömer Halisdemir Kurtköy Spor Tesisleri|||||E||Kayıttaki telefon (0216) İstanbul'a ait görünüyor.
+fsq-614e0bef6ce68852195a2236|Life Clup Fitness Salonu||acik|fitness|Life Club Sapanca|5058334154|+https://lifeclubsapanca.com/|İÇ KAPI, Çayiçi, Temren caddesiNO: No:10 NO: 3|Mo-Fr 09:00-23:00;Sa 10:00-20:00;Su off
+diger-ov-7cde35d3fa30450cb5232684cdd14039|Melissayogapilates Ng Hotel Sapanca||kurum_ici|kurum_ici||Otel içinde (NG Sapanca).
+fsq-64c7936739f2f8665c702492|Ng Sapanca Gym Center||kurum_ici|kurum_ici||Otel içinde (NG Sapanca).
+fsq-561a1428498efc7fc5fca918|Onis Fitness||bulunamadi|||Ad çıkmadı; 20 m ötede OSH Hotel Luxury var.
+diger-ov-71e0ea049cc94beb9c8198bff214ddfb|Özel Sporcular Akademi||acik|spor_okulu|Özel Sporcular Otizm Akademi|5426335522||Kırkpınar Hasanpaşa, Fatih Cd. No:41|Mo-Fr 09:30-17:30;Sa-Su off|E
+spor-salonu-ov-18c28aed7c2d41a9bccfd6b79485a508|Performance Fitness Club|5327256511|kapali|fitness||Google'da 'Sapanca Performans Spor Merkezi'.
+fsq-54c3d1ce498e9fdb2e119724|Richmond Nua Wellness Spa Gym||kurum_ici|kurum_ici||Otel içinde (Richmond Nua Wellness-Spa).
+fsq-4f7c7f4ce4b0a2f69080812f|sapanca aqua spor center||acik|yuzme|Sapanca Belediyesi Kapalı Yüzme Havuzu ve Aqua Park|5379549136|+https://www.sapanca.bel.tr/|Kırkpınar Tepebaşı Mahallesi, Mimar Sinan Cd.|Mo-Su 08:30-21:00|E
+fsq-5412ea21498e89111423c32f|Sapanca Güreş Antreman Salonu||bulunamadi|||Ad çıkmadı.
+fsq-4dea8098e4cdc079f485e3af|Spor|2123477042|bulunamadi|||Adsız ya da çok genel kayıt, eşleşme yok.
+fsq-51c4543a498ec4d1eff7ae4d|SporKondu||bulunamadi|||Ad çıkmadı.
+## Erenler
+spor-salonu-n13323806968|Anka Fitness||acik|fitness||5056673798||Erenler, Şht. İlhan Aras Cd. No:60 kat.1|Mo-Fr 08:00-23:00;Sa 10:00-22:00;Su 10:00-20:00
+fsq-637e63eb1498b7455242fcb4|Anka Natürel Fıtness Cantır||kopya|||>spor-salonu-n13323806968 Anka Fitness Center.
+fsq-59c385076a8d866987b94a5a|Balance Fitness Center||acik|fitness|||||Mo-Fr 08:00-22:30;Sa-Su 09:00-21:00|H
+spor-salonu-ov-a0b31288812d4127aa674322ba95fd8d|Bölge Trafik Denetleme Spor Salonu||kurum_ici|kurum_ici||Kurum içinde (Emniyet, Bölge Trafik Denetleme Şube Müdürlüğü).
+fsq-506dd586e4b0eefb575e6ee1|Elmas Garden Inn Fitness||kurum_ici|kurum_ici||Otel içinde (Elmas Garden Inn; otel Google'da kalıcı kapalı).
+fsq-51c48e6c498edf9522112b31|Elmas Garden Wellnees Spor Clup||kopya|||>fsq-506dd586e4b0eefb575e6ee1 Elmas Garden Inn.
+diger-ov-f84dd26044ff45b6b12b91035fdce822|Erenler Yaşam Merkezi||bulunamadi|||Ad çıkmadı; 50 m ötede GSB Erenler Gençlik Merkezi var.
+fsq-509d3d72e4b064bf6be74bfd|Erkan's Fitness End Wellness SPA Center||bulunamadi|||Ad çıkmadı.
+fsq-55622844498ef94ca87900f8|GALATASARAY Galibiyeti||salon_degil|||Spor salonu değil.
+spor-salonu-ov-78a84e8ed00241f185edcf54886025e9|Premium Fitness GYM|5416481606|acik|fitness||||Hacıoğlu, 82. Sk. No:12
+## Hendek
+fsq-5bb1e5c99be522002ca3c785|Atlantis Fitness Salonu||bulunamadi|||Ad çıkmadı; 33 m ötede GSB Hendek Gençlik Merkezi var.
+fsq-651165c36f07cb190dd248cb|Bootcamp Fit Club||kapali|fitness||Aynı adlı açık bir kayıt 2 km ötede var.
+spor-salonu-ov-4ca9d040f3444d129945fa746a58c675|GYM Fabregas|5355710328|acik|fitness||||
+spor-salonu-ov-918f6f79f3f846f4a79ec33d1739b66f|Henlife Fitness & Crossfit||acik|crossfit,pilates,dans||2646145802||Meşale Plaza, Başpınar, Şehit Gökhan YAŞARTÜRK Caddesi Kat:3 No:33|Mo-Su 09:00-20:00|||Sitesi (www.henlifefitnesscenter.com) 18.12.2026 kontrolünde açılmadı.
+spor-salonu-ov-a0c5736ae75346b9acd476cdae12458b|Henlife Fitness & Crossfit|2646145802|acik|crossfit||||Yeni, 2008. Sk||||Sitesi (www.henlifefitnesscenter.com) 18.12.2026 kontrolünde açılmadı.
+spor-salonu-ov-6ef8b71a142d43d1a4e1fcfb5cf1b9c2|Redd Gym Spor Salonu|5438283656|acik|fitness|||+https://reddgym.com.tr/|Başpınar, Remzi Efendi Cd. No:28 İç Kapı: A|Mo-Sa 08:00-23:00;Su off
+spor-salonu-ov-f5efff84d2954aedb847794274930d96|Serbo Spor Fitness Center||bulunamadi|||Ad çıkmadı.
+fsq-4f0c2bfbe4b0a87afa7fe13d|Serbo Spor Merkezi||kopya|||>spor-salonu-ov-f5efff84d2954aedb847794274930d96 Serbo Spor Fitness Center.
+## Karasu
+fsq-4f870ea7e4b01f95a0c285e8|Ayyıldız Spor Center||acik|fitness||5334731369||Kabakoz, Vatan Cd. 63/AA|Mo-Sa 09:00-23:00;Su off|E
+fsq-5522c02d498ebcff832ed2f9|Beach Park Sauna fitness||bulunamadi|||Ad çıkmadı.
+fsq-56264616498eaf3651794eb9|Fitness Life||kapali|fitness||Google'da 'fitness life spor salonu'.
+spor-salonu-n8406905614|Fitness Point|2126696695|bulunamadi|||Ad çıkmadı.
+diger-w587539916|Karasu Kapalı Spor Salonu||acik|spor_tesisi||2646662420||İncilli, 627/1. Sk. No:8|Mo-Su 08:00-17:00|E
+diger-ov-cbfbe4dc0deb43939e1ce9edd8b1445a|karasu otel|2647181863|kurum_ici|kurum_ici||Otel içinde (Otel Karasu).
+spor-salonu-ov-08411a55d62741709a5a12123934b6b1|Royal City Fitness||kurum_ici|kurum_ici||Site/konut içinde (Royal City Karasu).
+## Akyazı
+fsq-5e3ed77218b6000007e23313|Ar Lıfe Women||acik|fitness|AR Life|5333064954||Fatih, 9024. Sk. No:6|Mo-Fr 08:00-23:00;Sa 09:00-22:00;Su 11:00-19:00
+spor-salonu-ov-ba462366db2845afb0063767975fbfcb|Bulls Eye fitness||bulunamadi|||Ad çıkmadı.
+fsq-5623eef3498e8bba5c6b64c1|Derbent Fitness Club||bulunamadi|||Ad çıkmadı.
+diger-ov-9d41b99afb48416bb0a4672ae2a2e4c2|Hangar Life Fit|5448104692|acik|fitness|Hangar Life Fitness|||Yeni, Ada Cd. No:164|Mo-Fr 09:00-24:00;Sa 09:00-22:00;Su 12:00-18:00|||Sitesi (hangarlifefit.com) 18.12.2026 kontrolünde açılmadı.
+spor-salonu-ov-2180d75e5de54897ae2dcc7e9872e403|PowerFlex Gym|5336132190|acik|fitness||5437464597||Gazi Süleyman Paşa, Pazarköy Cd. No:21A|Mo-Fr 09:00-23:00;Sa 11:30-21:00;Su 13:00-18:00||https://www.instagram.com/powerflex.akyazi
+fsq-57c5c05d498e6c6da2f17501|Serdivan Fitness Club||bulunamadi|||Ad çıkmadı; aynı adlı salon 16 km ötede Serdivan'da.
+## Arifiye
+fsq-50539803e4b0359ed50525f9|Arifiye Spor Kompleksi||acik|spor_tesisi||||Arifbey, Yaprak Sk. No:6||E
+fsq-6361567e8eacce71da88e4a1|Chakra Stüdyo Pilates Yoga||bulunamadi|||Ad çıkmadı; aynı adlı stüdyo 4,3 km ötede Serdivan'da.
+diger-ov-aa1ae64c39744bfea959ca9ed7bf3304|Strong Arena|5326540896|acik|fitness||||Arifbey Arifbey, 54580 Arifiye/Sakarya No:14, D:C|Mo-Sa 09:00-23:00;Su off
+fsq-505f2c45e4b07f41f0ee6fed|Tank-palet GYM CENTER||kurum_ici|kurum_ici||Kurum içinde (ASFAT Arifiye tesisi).
+fsq-543779b6498ead5eaec4cc9d|Toyota ergonomi||kurum_ici|kurum_ici||Kurum içinde (Toyota Otomotiv fabrikası).
+fsq-640f80ce794f991606b8e6bb|Toyota Spor Center||kurum_ici|kurum_ici||Kurum içinde (Toyota Otomotiv fabrikası).
+## Geyve
+fsq-545b9d92498ec342d0ae76ac|Alifuatpaşa Aerobik Pilates Spor Salonu||bulunamadi|||Ad çıkmadı.
+spor-salonu-ov-81303a72738d4ad583329ae1e4355242|ÇINAR GYM|5306695400|acik|fitness||||Tepecikler, Konyalı Ali Bey Cd. No:13A|Mo-Fr 09:30-22:30;Sa 10:00-22:00;Su off
+fsq-6491a69d26a5924325a43071|Geyve Gençlik Merkezi||acik|spor_tesisi|GSB Geyve Gençlik Merkezi|4440472||Camikebir, Elvan Bey Sk. no:52|Mo-Sa 08:30-23:00;Su 11:00-23:00|E
+spor-salonu-ov-840f55967a8d44c38614968fb31f0971|Geyve Spor Salonu|2645170061|acik|fitness||||Camikebir, Hacı İbrahim Sk G76M+4P No:25|Mo-Su 10:00-22:00|E
+spor-salonu-ov-3735cad234ea4016bf69db93d59624b1|Güngör Fitness Life|5301167087|acik|fitness|||-İnşaat firmasının sitesi, salonun sitesi değil|CANKEVİR MH, Elvan Bey Sk. NO:7/A|Mo-Sa 10:00-23:00;Su off|E
+fsq-59021c9909e2836665dae6c6|Güngör Lady Fitness||kapali|fitness||Google'da 'gungor bayan fitness life', 250 m ötede.
+## Pamukova
+spor-salonu-ov-3d3d466b8db6488ebdc3ddcfacb1e7b4|Bıyıklı Fitness Clup|5444302764|acik|fitness|Bıyıklı Fitness Club|||Müftüzade Sokak No:9, Yenice, Ankara Cd.
+diger-ov-949eba4bbdb0401d9b671efc025ad85a|Çelikler Spor Kompleksi|2645515300|acik|spor_tesisi||||Cumhuriyet, Fatih Cd. No:154||E||Sitesi (www.pamukovacelikturizm.com) 18.12.2026 kontrolünde açılmadı.
+fsq-58d7e88d5cab2f022214a21a|Fitness||bulunamadi|||Adsız ya da çok genel kayıt, eşleşme yok.
+fsq-530e289511d2a1eeabdf1ae0|Pamukova İkizler Kick boks||bulunamadi|||Ad çıkmadı.
+## Ferizli
+spor-salonu-ov-da89140e0ba9404697191d1fc55b15c9|Ferizli Gladiator Fitness Club|5434161622|acik|fitness||||Kemalpaşa, 111. Sk. z101|Mo-Fr 11:00-22:00;Sa 12:00-20:00;Su off|E|https://www.instagram.com/gladiatorfitnesss
+diger-ov-a6fb24f2e8534ffcb08ac5d6484c8efa|Gür Spor Merkezi|5514139567|acik|fitness||||İnönü, Fevzi Çakmak Cd. No:135|Mo-Fr 09:00-23:00;Sa 10:00-22:00;Su off
+## Kaynarca
+spor-salonu-ov-2dcddd12c2b1499ab3efcce9939b4b8e|Vuslat body fitness|5493895461|acik|fitness|B.A.S.S. Fitness|||Merkez, Şht. Yılmaz Vural Cd. çevik iş merkezi 35-3|Mo-Sa 11:00-23:00;Su off|||Aynı adres ve telefonla Google'da 'B.A.S.S. FİTNESS' adıyla görünüyor.
+## Kocaali
+spor-salonu-w587524726|Kocaali Kapalı Spor Salonu||acik|spor_tesisi||||

@@ -1,0 +1,57 @@
+102|B|not=Ad çıkmadı.
+103|I|not=Otel içinde (Elite World Grand Sapanca).
+104|B|not=Ad çıkmadı.
+105|B|not=Ad çıkmadı.
+106|I|not=Otel içinde (Güral Hotel).
+107|S|not=Cami; spor salonu değil.
+108|A|c=0|ad=G|tur=spor_tesisi|not=Kayıttaki telefon (0216) İstanbul'a ait görünüyor.
+109|A|ad=Life Club Sapanca
+110|I|not=Otel içinde (NG Sapanca).
+111|I|not=Otel içinde (NG Sapanca).
+112|B|not=Ad çıkmadı; 20 m ötede OSH Hotel Luxury var.
+113|A|c=0|ad=G|tur=spor_okulu
+115|I|not=Otel içinde (Richmond Nua Wellness-Spa).
+116|A|c=0|ad=G|tur=yuzme
+117|B|not=Ad çıkmadı.
+118|B|not=Adsız ya da çok genel kayıt, eşleşme yok.
+119|B|not=Ad çıkmadı.
+121|O|ana=120|not=Anka Fitness Center.
+123|I|not=Kurum içinde (Emniyet, Bölge Trafik Denetleme Şube Müdürlüğü).
+124|I|not=Otel içinde (Elmas Garden Inn; otel Google'da kalıcı kapalı).
+125|O|ana=124|not=Elmas Garden Inn.
+126|B|not=Ad çıkmadı; 50 m ötede GSB Erenler Gençlik Merkezi var.
+127|B|not=Ad çıkmadı.
+128|S|not=Spor salonu değil.
+130|B|not=Ad çıkmadı; 33 m ötede GSB Hendek Gençlik Merkezi var.
+132|A|c=0
+136|B|not=Ad çıkmadı.
+137|O|ana=136|not=Serbo Spor Fitness Center.
+138|A|c=0
+139|B|not=Ad çıkmadı.
+140|KP|c=0
+141|B|not=Ad çıkmadı.
+143|I|not=Otel içinde (Otel Karasu).
+144|I|not=Site/konut içinde (Royal City Karasu).
+145|A|c=0|ad=AR Life
+146|B|not=Ad çıkmadı.
+147|B|not=Ad çıkmadı.
+148|A|ad=G
+149|A|c=0
+150|B|not=Ad çıkmadı; aynı adlı salon 16 km ötede Serdivan'da.
+151|A|c=0|tur=spor_tesisi
+152|B|not=Ad çıkmadı; aynı adlı stüdyo 4,3 km ötede Serdivan'da.
+154|I|not=Kurum içinde (ASFAT Arifiye tesisi).
+142|A|tur=spor_tesisi
+131|A|not=Aynı adlı açık bir kayıt 2 km ötede var.
+155|I|not=Kurum içinde (Toyota Otomotiv fabrikası).
+156|I|not=Kurum içinde (Toyota Otomotiv fabrikası).
+157|B|not=Ad çıkmadı.
+159|A|ad=GSB Geyve Gençlik Merkezi|tur=spor_tesisi|web=0
+162|KP|c=1|not=Google'da 'gungor bayan fitness life', 250 m ötede.
+163|A|ad=G
+164|A|tur=spor_tesisi
+165|B|not=Adsız ya da çok genel kayıt, eşleşme yok.
+166|B|not=Ad çıkmadı.
+169|A|ad=B.A.S.S. Fitness|not=Aynı adres ve telefonla Google'da 'B.A.S.S. FİTNESS' adıyla görünüyor.
+170|A|tur=spor_tesisi
+161|A|web=-İnşaat firmasının sitesi, salonun sitesi değil
