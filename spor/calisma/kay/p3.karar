@@ -1,0 +1,51 @@
+136|I|not=Otel/rezidans içinde (A Royal Suit Rezidans Otel).
+137|B|not=Ad çıkmadı.
+138|I|not=Site/konut içinde (Altın Hayat apartmanları).
+139|B|not=Ad çıkmadı; 80 m ötede Talas Sosyal Yaşam Merkezi (Talas Belediyesi sosyal tesisleri) var.
+140|O|ana=179|not=Talas Sosyal Yaşam Merkezi.
+142|O|ana=141|not=Bear Gym.
+146|B|not=Ad çıkmadı.
+147|A|ad=Duygu Pilates Studio
+148|B|not=Ad çıkmadı; aynı adlı Exclusive GYM 3,4 km ötede Melikgazi'de (Mix Yaşam Merkezi).
+152|A|ad=Fondness Spor Merkezi
+153|B|not=Ad çıkmadı; 430 m ötede Forfit Women's var.
+154|A|ad=G
+155|O|ana=154|not=Forfit Women's (Suzidil Konak).
+157|O|ana=156|not=Glory Gym Fitness Kickboks Salonu.
+160|I|not=Öğrenci yurdu içinde (TÜRGEV Mihrimah Sultan Kız Öğrenci Yurdu).
+161|O|ana=163|not=Makfitness Spor Salonu.
+162|B|not=Ad çıkmadı; Makfitness'in Talas salonu Google'da kalıcı kapalı.
+165|A|not=Aynı telefonla 34 m ötede OKLABS adlı açık bir salon var.
+166|B|not=Ad çıkmadı; Olimpik Fitness Center (kalıcı kapalı) 1,1 km ötede.
+167|KP|c=6|not=Google'da 'Olimpik Fitness Center', 46 m ötede.
+168|A|ad=Ömür Fitness Center Talas
+171|A|ad=PilatesLab Kayseri
+172|B|not=Ad çıkmadı.
+174|I|not=Rezidans içinde (Seza Rezidans).
+178|B|not=Ad çıkmadı.
+180|A|c=3|tur=spor_tesisi
+181|O|ana=180|not=Talas Spor Salonu (Yavuz Sultan Selim Cd.).
+182|I|not=Üniversite yerleşkesi içinde (Kayseri Üniversitesi 15 Temmuz Yerleşkesi).
+183|A|ad=G|tur=spor_tesisi|web=+https://kayserisporas.com/
+185|KP|c=0
+187|B|not=Ad ve telefonla çıkmadı.
+188|B|not=Ad çıkmadı; 18 m ötede Asude Düğün Salonu var.
+190|A|ad=G
+193|B|not=Ad çıkmadı; 80 m ötede Yahyalı Fitness Salonu var.
+194|B|not=Ad çıkmadı.
+195|B|not=Aynı adlı kayıt Google'da 69 km ötede (Kayseri merkez) görünüyor; 90 m ötede Yahyalı Fitness Salonu var.
+196|A|ad=G
+197|B|not=Ad çıkmadı.
+198|B|not=Ad çıkmadı; Yeşilhisar Kapalı Spor Salonu 4,5 km ötede.
+200|B|not=Ad çıkmadı.
+201|B|not=Adsız ya da çok genel kayıt, eşleşme yok.
+202|A
+203|B|not=Ad çıkmadı; 225 m ötede Palas Sosyal Yaşam Merkezi var.
+204|B|not=Ad çıkmadı; 180 m ötede Kayseri Büyükşehir Belediyesi Gençlik Merkezi var.
+205|B|not=Ad çıkmadı; Erciyes Üniversitesi spor tesisleri 13–14 km ötede, Melikgazi'deki kampüste.
+207|B|not=Adresi Zile'de (Tokat); Kayseri'de bulunamadı, kayıt yanlış ile yerleştirilmiş görünüyor.
+192|A|tur=spor_tesisi
+206|A|tur=spor_tesisi
+145|A|web=-Alan adı artık başka bir siteye ait, salonun sitesi değil
+149|A|web=-Google arama bağlantısı, salonun sitesi değil
+179|A|web=+https://kayserisporas.com/
