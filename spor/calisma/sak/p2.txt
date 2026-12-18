@@ -1,0 +1,50 @@
+## Adapazarı
+spor-salonu-ov-6196cfe2c7dc40e2b438ebf8f6d93895|24FIT Spor Salonu|5057802153|bulunamadi|||Ad ve telefonla çıkmadı.
+fsq-695d7474607bc81a30837266|All Day Fit Club||acik|fitness||5316195400|+https://www.alldayfitclub.com/|Yağcılar, 15 Temmuz Blv. No:135 D:3A|Mo-Fr 06:30-23:00;Sa-Su 10:00-20:00
+fsq-576478fb498edaf268b32777|ARENA SPOR MERKEZİ FİTNESS - BODY BUİLDİNG||kopya|||>spor-salonu-ov-977f6e080c28447f8ec5847152b9abeb Aynı adreste (Değirmenhan Sk. No:8) bugün GYMCREW var.
+diger-ov-63f46711863a466099f1d7bcff1473f5|Arte Fight Academy ¦ Sakarya Kickboks ve Reformer Pilates Merkezi|5078298914|acik|pilates,dovus|||+https://artefightacademy.com.tr/|Dönmez İşhanı, Güneşler Merkez, Ankara Cd. No:288 Kat:2 Ofis No:203|Mo-Sa 10:00-22:00;Su off
+diger-ov-902c8aef2bee4539ba46660ffe62a19f|ASL Pilates Studio|5444163071|acik|pilates||||Cumhuriyet Mahallesi Eski Reji Caddesi, Cumhuriyet, Çalım Sk. No:3|Mo-Su 09:00-21:00||https://www.instagram.com/asl_pilates
+fsq-5224b292498eca87680bf304|Asl Plates Studio||kopya|||>diger-ov-902c8aef2bee4539ba46660ffe62a19f ASL Pilates Studio.
+spor-salonu-ov-38274dcf6da94880bc40b4eec5892086|Atakan Taekwondo&Fıtness||acik|dovus,fitness||5304650744||Yenidoğan, Yeni Bosna Cd. No:62/A
+fsq-5a6f4ecdff1902377695dc03|atletic 2 Spor Salonu|5466262010|kapali|fitness||Google'da 'atletic 2'.
+diger-ov-ac3877c970b248a7832d8f696206995c|Atletic Spor Center|5446459691|acik|fitness||||Cumhuriyet, Şal Sk. No:47/1|Mo-Fr 10:00-22:00;Sa 10:00-19:00;Su off|E|https://www.instagram.com/atleticsporcenter|Sitesi (www.atletiksporcenter.com) 18.12.2026 kontrolünde açılmadı.
+fsq-55578cf0498e15772b6195fa|Atletic Women||bulunamadi|||Ad çıkmadı; 400 m ötede Atletic Spor Center var.
+diger-ov-d063d790787c42b5854b6812a96848ee|Banu Partanaz Reformer Studio|5339696800|acik|pilates||||Semerciler, Gömeç Sk. NO:10|Mo-Sa 09:00-21:00;Su off|E
+diger-ov-49ed41044eff49838efc948306cee5a3|E-si-si Spor Center|2642788554|bulunamadi|||Ad ve telefonla çıkmadı; Esisi'nin Serdivan'daki stüdyosu 3 km ötede.
+diger-ov-ef0639b065f44f279633244799dd9efe|Efsane Şahin Spor Kulübü|5077805523|acik|fitness||||Cumhuriyet, Farabi Cd. No:16|Mo 14:00-20:00;Tu 14:00-22:00;We 14:00-20:00;Th 14:00-22:00;Fr-Su 14:00-20:00|E
+diger-ov-2c8b7f25ca2a4820a590e9819c66a3c7|Firstmoon Pilates Studio|5302110894|acik|pilates||||Kurtuluş, Atık Sk. DURUSU İŞ MERKEZİ|Mo-Fr 08:00-21:00;Sa 09:00-14:00;Su off
+fsq-5034e495e4b0a2d03da5a72d|Fitness Club||bulunamadi|||Genel ad, eşleşme yok; 250 m ötede Fitness Club Reloaded var.
+spor-salonu-ov-bc5b8995158d44ab86bd848e6a18bcfd|Fitness Club Reloaded|5327357036|acik|fitness|||+https://www.fitnessclubreloaded.com/|Yenidoğan, Yeni Bosna Cd. No:52 D:1|Mo-Sa 09:00-23:00;Su off|H
+spor-salonu-ov-e91ca6f2c1dd45588b1a988586eb1b72|Fitnessclubwoman||kapali|fitness||Google'da 'Fitness Club Woman', 300 m ötede.
+spor-salonu-ov-8d477c4f3d7f43148e0c44f1eb02da06|Formlife Fitness Club|5342560412|acik|fitness||2642720092||Deprem Müzesi karşısı, Tığcılar, Kavaklar Cd.|Mo-Sa 10:00-22:00;Su off|H
+fsq-5187d7e8498e3f389c123e2a|Gerenimo Sport Center||kopya|||>spor-salonu-n12638545242 Geronimo Spor Center.
+spor-salonu-n12638545242|GERONIMO FITNESS|5327853322|acik|fitness|Geronimo Spor Center|||Yenidoğan, Fabrika Cd. No:41|Mo-Fr 09:00-23:00;Sa 09:00-22:00;Su off|H
+fsq-56e6dc85cd1044008de8ec8d|Geronimo Sport Center||kopya|||>spor-salonu-n12638545242 Geronimo Spor Center.
+fsq-5283cb0211d2a1ca1591785c|Geronimo Sport Center 2||kopya|||>spor-salonu-n12638545242 Geronimo Spor Center.
+spor-salonu-ov-977f6e080c28447f8ec5847152b9abeb|Gymcrew|5459401074|acik|fitness||||Papuççular, Değirmenhan Sk. No:8/A|Mo-Fr 10:30-23:45;Sa 10:30-21:45;Su 12:00-17:45|E||Google'daki site (www.gymcrew.com) açılmıyor, yazılmadı.
+fsq-6824b0b52b73d7749bc362ee|Hangar||acik|fitness||||Yeni Cami, Adnan Menderes Cd. No:37|Mo-Fr 10:00-22:30;Sa 10:00-20:00;Su off
+fsq-4ed6571f1081f861bbc7a06c|Joy Gym & Fitness Center||bulunamadi|||Ad çıkmadı.
+fsq-508498dae4b091f16b813d3e|kapi onu||bulunamadi|||Adsız ya da çok genel kayıt, eşleşme yok.
+spor-salonu-w548211198|Kickboks||bulunamadi|||Adsız ya da çok genel kayıt, eşleşme yok.
+fsq-513e02e7e4b0d8fb02bf1a22|Kobaş Pilates||acik|pilates||||Semerciler mah.Çark cad.Cevat bey iş hanı.Cevat bey pasajı, Kat:4||H
+spor-salonu-ov-73b5f475587b4798bc015f649a15bac7|Lütfü Yaman Spor Salonu|2642778031|acik|fitness||||Papuççular, Güllük Sk.||E
+fsq-51d93730498eb3b0029f6f7b|Necmi Uztürk Spor Salonu||acik|spor_tesisi||2642778033|||Mo-Fr 10:00-18:00;Sa-Su off|E
+fsq-5a1a95b6dff8153c6df1e05f|New Gold Spor Merkezi||acik|fitness||||Semerciler, Cevatbey pasajı D:5. kat|Mo-Sa 10:00-12:00;Su off
+spor-salonu-ov-b1986c1ea2734cb6824d50f71a334c58|OriginalsLab Gym|5380259119|acik|fitness||||Sakarya caddesi, Yenigün, Ömer Sk. no:23|Mo-Su 00:00-24:00
+fsq-645de4ca51ccea4c691b3449|Passez Studio||acik|pilates||5360642904||Cumhuriyet, Bilen Sk. no:1|Mo-Sa 08:30-22:30;Su off
+diger-ov-bda19b3577d846759d264fa3e9455943|Pera Pilates|5436532819|acik|pilates||||Şeker, Farabi Cd. no 158 3/g|Mo-Fr 10:00-22:00;Sa 10:00-13:00;Su off
+spor-salonu-n11755603749|Physic Gym|5407497427|acik|fitness||||15 Temmuz Camili, Beyazıt Caddesi, Vali Konağı Karşısı No:26|Mo-Sa 06:30-22:00;Su off
+diger-ov-bd220cb58a6f4e7eb0ce2688eb5424b3|Powerlight Pilates|5426521273|acik|pilates||||Yenigün, 1560. Sk. No:12|Mo-Fr 10:00-22:00;Sa 12:00-19:00;Su off
+fsq-4f8c2078e4b055d2326f02d1|Protein Center|5422260288|salon_degil|||Besin takviyesi mağazası.
+fsq-6a785d1ad3b29778e2889aa7|Queen Studyo||acik|fitness||5304115054|+https://ladyqueenstudyo.com/|Yenigün, 15 Temmuz Blv. NO:51 İç Kapı NO:101|Mo-Fr 09:00-22:00;Sa-Su 11:00-19:00
+fsq-4fd5f710e4b088343ba81be6|Sağlıklı Yaşam Merkezi||bulunamadi|||Genel ad, eşleşme yok; 350 m ötede aynı adlı bir spor salonu var.
+diger-ov-15c2b0f7c4ae4fbeb2efa228062a9edf|Serdivan Spor Salonu||bulunamadi|||Ad çıkmadı; aynı adlı kayıtlar 8 km ötede Serdivan'da.
+spor-salonu-n4850696421|Tatilya Gym||acik|fitness|Tatilya Men Spor Salonu|2642747286|+https://www.sakaryasporsalonu.com/|Kurtuluş, Bahçıvan Sk. No:60|Mo-Fr 07:00-22:30;Sa 07:00-21:30;Su off|E
+diger-ov-1f61b222316049bebf635879ca39151d|Tatilya Queen Bayanlara Özel Spor Kompleksi|2642771234|acik|fitness|Tatilya Queen Kadınlara Özel Spor Salonu|||Kurtuluş, Bahçıvan Sk. No: 60 Kat: 1|Mo-Fr 10:00-22:00;Sa 10:00-21:00;Su off|E
+fsq-50b7bb2ae4b0ec5e160ca069|Tatılya fıtness||kopya|||>spor-salonu-n4850696421 Tatilya Men Spor Salonu.
+diger-ov-a8feb62d90bb41768ff4e4329ffc8dbb|Vatan Spor Merkezi|5079170548|acik|fitness||||Yenigün, Yazar Sk. No:2
+fsq-6824affd78e3b606520197fa|Yeni Vami Hangar||kopya|||>fsq-6824b0b52b73d7749bc362ee Hangar.
+fsq-5266523611d2fae905e11316|Yenikent Gym/Fitness Center||kopya|||>fsq-532312e7498ee62ab3b57f64 Yenikent Spor Salonu.
+fsq-532312e7498ee62ab3b57f64|Yenikent spor salonu fitness||acik|fitness|Yenikent Spor Salonu|||15 Temmuz Camili, Cumhuriyet Cd. No:2|Mo-Fr 09:30-20:30;Sa-Su 10:00-20:30|E
+fsq-53063a3a11d25c45b1103a04|yoga akademi||bulunamadi|||Adsız ya da çok genel kayıt, eşleşme yok.
+fsq-4fc75de4e5e8be84c9345cd6|Zizzi ¦ Butik Pilates ve Yaşam Stüdyosu|5315519551|kapali|pilates||Google'da 'Zizzi Pilates Salonu / Butik Stüdyo'.
