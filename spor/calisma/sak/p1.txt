@@ -1,0 +1,54 @@
+## Serdivan
+fsq-5e5e7c7a6c502e0007e75b18|1 To 1 Training Studio||acik|fitness||5413200013||Kemalpaşa, Darboğaz Sk. 68/B|Mo-Fr 08:00-24:00;Sa 12:00-17:00;Su off
+fsq-50fec062e4b0c9eec28042e1|Ada Tenis Yaşam Spor Merkezi||acik|tenis|The Life Tenis Akademisi||-Eski İnLife sitesi, tesis artık The Life||Mo-Su 09:00-24:00|E||inLife yerinde bugün The Life tesisleri var.
+fsq-5172d560498ee3a440a1c43b|Adatepe Kız Öğrenci Yurdu Fitness Salonu||kurum_ici|kurum_ici||Öğrenci yurdu içinde (Adatepe Kız Öğrenci Yurdu; yurt Google'da kalıcı kapalı).
+fsq-67f3f5d080226544a96d1819|Aria Pilates||acik|pilates||5067767998||Arabacıalanı, Çark Cd. no:310|Mo-Fr 09:00-21:00;Sa 09:00-17:00;Su off|H
+fsq-4e94719f9adff7d37fd5b9e7|Atletik Spor Center||bulunamadi|||Ad çıkmadı; 3,5 km ötede 'Atletic Spor Center' var.
+spor-salonu-ov-1dc81229c0074b6b80f9be0069412af8|Black Fitness|5456184791|acik|fitness||||Kemalpaşa, 128. Sk. 1c|Mo-Sa 09:00-23:30;Su off
+spor-salonu-n12226878701|Boks Fit Club||acik|dovus||||
+fsq-543c45ed498eaf92fe9f8308|burak sport center||bulunamadi|||Ad çıkmadı.
+diger-ov-d119bfaa79f340d68ba6b58b33567e6f|Chakra Studio Yoga and Pilates|5308162400|acik|pilates,yoga||||Kemalpaşa, 105. Sokak|Mo-Su 09:00-18:00
+diger-ov-08fa889f63f8423e8e803730b97db9c0|Elif Zengin Studio|5332532202|acik|pilates||||İstiklal, Bağlar Cd.
+diger-ov-d70ae992a26447a0a3f493f01904e467|EMS Impuls Sakarya|2642111954|acik|ems||||Kırmızı İş Merkezi, İstiklal, Safrancık Sk. No:19|Mo-Fr 10:00-22:00;Sa 10:00-17:00;Su off|||Sitesi (www.impulssakarya.com) 18.12.2026 kontrolünde açılmadı.
+diger-ov-11e3c19f3b604cc2906ae909eb9d7457|Enfit|5302760054|acik|fitness||5495491891||Arabacıalanı Mah. 54.cadde No: 3 Cadde54 Alış Veriş Merkezi|Mo-Fr 07:00-23:00;Sa-Su 08:00-20:00|E
+fsq-51e9ace0498e1a598272eba5|ERSOY Gym||bulunamadi|||Ad çıkmadı.
+diger-ov-a0ec19d81d9743f89310ea4262f050b1|Esisi Pilates and Güzellik Stüdyosu|5447233630|acik|pilates||||Arabacıalanı, Mehmet Akif Ersoy Cd. no:23/1|Mo-Fr 09:00-21:00;Sa 09:00-17:00;Su off|||Sitesi (www.esisi.com.tr) 18.12.2026 kontrolünde açılmadı.
+fsq-5e02382a675fbf000804a90f|Esisi Studyo||kopya|||>diger-ov-a0ec19d81d9743f89310ea4262f050b1 Esisi Pilates & Güzellik Stüdyosu.
+fsq-574dc332498e7d609f95364c|Fit Life Studio||kapali|pilates||
+spor-salonu-ov-a8b80ef60104417f8256fa856c12915e|Fitness Club Serdivan|5424212061|acik|fitness|||+https://fitnessclubserdivan54.com.tr/|İstiklal, Bağlar Cd. No:68|Mo-Sa 09:00-23:30;Su 11:00-17:30|H
+spor-salonu-ov-f5bba249192448f7a3f302b816828842|Fitness Clup||bulunamadi|||Ad çıkmadı; 300 m ötede Fitness Club Serdivan var.
+spor-salonu-ov-e9f94af27ab7478c98fb0e4986bee7a3|Fitnessclub 54|5424475554|bulunamadi|||Ad ve telefonla çıkmadı; 800 m ötede Fitness Club Serdivan var (sitesi fitnessclubserdivan54).
+diger-ov-4fd3ac477f794077ae1bbbf0b597d857|Gözde Pilates Studio - Serdivan|5456621204|acik|pilates||||sami aşik iş merkezi, İstiklal, Muhsin Yazıcıoğlu Blv. No:21 kat:1 ofis:10|Mo-Tu 09:00-22:00;We 09:00-20:00;Th-Fr 09:00-22:00;Sa 09:00-15:00;Su off|E
+fsq-51bb579f498e04509e0fd14b|inLife Yasam ve Spor Merkezi||kapali|fitness||Aynı yerde bugün The Life spor kompleksi açık.
+diger-ov-c771d726b8c14e6cafaa6e4bce5f662a|İpek Life Pilates Studio|5556443146|acik|pilates||||cadde 54 avm, Arabacıalanı, 54.cadde ı blok giriş 4 Kat 3 daire 3074|Mo-Fr 09:00-22:00;Sa 13:00-18:00;Su off
+diger-ov-a3788519a91b4056becca59490f5108b|Kampüs Fit Life|5539022788|acik|fitness|||||Mo-Sa 10:00-23:00;Su off
+spor-salonu-ov-9de4351907734cbd946d4aa90ff9975a|Kids Life Gym|5074678879|acik|fitness||||Köprübaşı, Taflan Sk 2 AA|Mo-We 10:00-21:00;Th 15:00-21:00;Fr off;Sa-Su 12:00-17:00|E|https://www.instagram.com/kidslifegym|Sitesi (www.kidslifegym.com) 18.12.2026 kontrolünde açılmadı.
+fsq-653a8ab95cdaa422acd5574c|Kolip Gym||acik|fitness||5431004454||Kemalpaşa, Medeniyet Blv. NO:44/ A|Mo-Fr 10:00-23:00;Sa 10:00-22:00;Su off||https://www.instagram.com/kolipgym
+spor-salonu-ov-d6c01a9d10ab4c658d18409ca7d33b27|Level Yıldız Okay Spor Salonu|5362038973|acik|fitness||||Arabacıalanı Mh. Eski Kazımpaşa Cd, Keklik Sk. No:2|Mo-Fr 10:00-22:00;Sa-Su 11:00-20:00
+fsq-53232da5498e6e6d1f71e6ed|limapark spa & wellness||kurum_ici|kurum_ici||Otel içinde (Hotel Limapark).
+fsq-580786cf38faf7a5c1c65fd7|MACFit||acik|fitness|MACFit Sakarya Agora|8505327000|+https://www.macfit.com/kulupler/sakarya/serdivan/macfit-agora|Arabacıalanı, Eski Kazım Paşa Cd No:10|Mo-Fr 07:00-23:00;Sa-Su 08:00-20:00||||mac=1
+diger-ov-731bdaa698b94516ba302e335b6c9bdb|Macfit Pilates||kopya|||>fsq-580786cf38faf7a5c1c65fd7 MACFit Sakarya Agora.
+diger-ov-9a1dcf984d6c43a693fe3131e24db67a|Masalasia Pilates Studio|5375090854|acik|pilates||||Arabacıalanı mah. Mehmet Akif Ersoy cd. Cadde54 Sitesi Cadde 54 AVYM, G-113|Mo-Fr 09:00-21:00;Sa-Su off||https://www.instagram.com/masalasia.studio
+spor-salonu-ov-6d75f11182f24e91870e1a884641d935|Metafit GYM|5076324930|acik|pilates|MetaFit GYM & Pilates|||Yazlık, 4427. Sk. No : 14/AA|Mo-Fr 07:00-22:30;Sa 10:00-22:00;Su off
+diger-ov-13436e2085ee48a0920db52dc6d34b94|Move Studio Yoga&Pilates|5544858986|acik|pilates,yoga||||Bahçelievler, Muhsin Yazıcıoğlu Blv. No:12|Mo-Su 08:00-23:00||https://www.instagram.com/movestudio_melikeberk
+fsq-5213d91311d21e2329776ccd|Nergis Gym Center||bulunamadi|||Ad çıkmadı.
+fsq-62f2a12e7691775c710ef689|Nfit||kopya|||>diger-ov-11e3c19f3b604cc2906ae909eb9d7457 ENFiT.
+fsq-5e2799ce7e665a0008df7a30|Nika Shape||bulunamadi|||Ad çıkmadı.
+fsq-6a7f1a3d7bf0ae33488f92f7|Pilates Trio||acik|pilates||5333309494||Arabacıalanı, Arabacıalanı Mahallesi 54 AVM C-BLOK K:3 NO:306|Mo-Fr 09:00-21:00;Sa-Su off
+fsq-5db427660c29ee00088aa46c|Pro Team||kapali|fitness||Aynı adlı, adressiz açık bir kayıt 920 m ötede var.
+diger-ov-c920566927874b10ad7574f45ada3d8f|Raja Yoga Studio|5359414420|acik|yoga||||Arabacıalanı, Papatya Sk. Tan İş Merkezi Kat:1 No:102|Mo-Fr 09:30-21:30;Sa-Su off
+fsq-4ef8885129c268318a4fb759|Sakarya Anadolu Lisesi Spor Salonu||kurum_ici|kurum_ici||Okul içinde (Sakarya Anadolu Lisesi).
+spor-salonu-ov-1abce5c92775400ea2c6df46e629cd3a|Sakarya Üniversitesi Fıtness Salonu||kurum_ici|kurum_ici||Üniversite içinde (SUBÜ Spor Bilimleri Fakültesi Kapalı Spor Salonu).
+fsq-4fa68b53e4b00c58451eca06|Seda's Athletics Cabinet||bulunamadi|||Ad çıkmadı.
+spor-salonu-ov-b7d94a2de42240a9a0f2597c7c1e9f13|Serdivan kapali spor salonu||gecici_kapali|spor_tesisi||||Köprübaşı, Mehmet Akif Ersoy Cd.
+fsq-5579198a498ebe4bbe67d392|Serhat C nin Studyosu||bulunamadi|||Ad çıkmadı.
+diger-ov-bcff754310f34400b79654f0eed56763|Spica Pilates|5453863777|acik|pilates||||Arabacıalanı, Çark Cd. No:310 Kat:3 Daire: 326-327|Mo-Su 10:00-22:00
+spor-salonu-w909003093|Spor salonu||kopya|||>spor-salonu-ov-a8b80ef60104417f8256fa856c12915e Fitness Club Serdivan (adsız kayıt, 18 m).
+spor-salonu-n6297779512|Sporada Fitness|2647771070|acik|fitness||||Bahçelievler, Muhsin Yazıcıoğlu Blv. No:34|Mo-Fr 10:00-22:30;Sa 10:00-22:00;Su off|E||Sitesi (www.sporadafitness.com) 18.12.2026 kontrolünde açılmadı.
+diger-ov-5b7ffbf224e64f14936adb83ac0acd5c|Studio Vanilja|5437670540|acik|yoga||||İstiklal, 2. Cd. No:50 D D:103|Mo-Fr 08:00-18:00;Sa-Su off
+fsq-5a74899066fc651c2d68d740|The Life Sağlıklı Yaşam Merkezi||acik|spor_tesisi|The Life Spor Kompleksi|5367204860|+https://thelife.com.tr/||Mo-Su 08:00-23:00
+diger-ov-48db2779f16146f890785c148c03367d|Ünifitsakarya|5322346246|acik|fitness|Ünifit Spor Center|||Köprübaşı, Süleyman Binek Cd. No:5|Mo 08:00-22:35;Tu-Sa 08:00-22:31;Su 10:00-21:30
+spor-salonu-ov-f0f44169c53340538e570cba95a9dc95|Well Life Spa and Fitness Center|2646661881|acik|fitness||||no:60, Kemalpaşa, Üniversite Cd.|Mo-Sa 09:00-23:00;Su 10:30-22:00|||Sitesi (www.welllife.com.tr) 18.12.2026 kontrolünde açılmadı.
+fsq-620ab1eb779d115bc1986758|Wellspring Pilates|5533919681|acik|pilates||5073989681||Arabacıalanı, Mert Sk.|Mo-Fr 09:00-22:00;Sa-Su off
+fsq-620ab0654f2b0959ddf13284|Welsprins Plates||kopya|||>fsq-620ab1eb779d115bc1986758 Wellspring Pilates Studio.
+fsq-50758c97e4b02e2a03bdd3bb|Zübeyde Hanım Spor Salonu||bulunamadi|||Ad çıkmadı.
