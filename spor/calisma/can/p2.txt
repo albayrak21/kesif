@@ -1,0 +1,52 @@
+## Çanakkale Merkez
+fsq-4f66d53ee4b0c65cc65de18f|Hesna Spor Salonu||bulunamadi|||Ad çıkmadı.
+fsq-5dfcd008abfc6900084a8d48|İda Sanat|5308451777|salon_degil|||Sanat okulu (İDA Sanat).
+diger-ov-25698eb3929046c7bcd7b60cac0ac20a|İda Yoga|5324725269|acik|yoga||5339696288||Barbaros, Boğaz Sk. No:6A|Mo-Sa 09:00-21:00;Su 09:00-12:00
+fsq-5d3f51bab6f68b00088ce2c3|İpf Pilates||bulunamadi|||Ad çıkmadı.
+diger-ov-90369dccdfd24879b0caee6c148cd7bd|Ironpilates Çanakkale|5444031105|bulunamadi|||Ad ve telefonla çıkmadı; 54 m ötede The Dream Pilates var.
+fsq-63fa10959bb1e117afdbda53|Juggernaut||kapali|fitness||Google'da 'Juggernaut Gym'.
+fsq-698e1d0f9af6422db1dc5064|Jungle GYM||acik|fitness||5050546572||İşyeri Kapı, Cevatpaşa Mahallesi, Özgürlük Caddesi Paragon Luxury Living, A Blok, No 1, No 6|Mo-Fr 10:00-23:00;Sa 12:00-20:00;Su off|E||Google'daki site (www.junglegym.com.tr) açılmıyor, yazılmadı.
+fsq-698ddfe2b88be500852c1afe|Jungle GYM||kopya|||>fsq-698e1d0f9af6422db1dc5064 Jungle Gym.
+fsq-59d604f3b23dfa72ccd69dce|Kafes Fitness||kapali|fitness||
+spor-salonu-ov-d7c7ddaccbca4faa80026453d149fda7|kapalı spor salonu||acik|fitness||||||E
+diger-ov-e544d868c95c44e2860ec919347c222a|Kepez Belediyesi Boğazkent Kadın Spor Ve Sağlık Merkezi||acik|spor_tesisi||||Boğazkent, Atatürk Cd. No:26
+fsq-56c47406cd1029b97fe11153|Kepez Fitness 💪||bulunamadi|||Ad çıkmadı.
+diger-w1038041268|Kıvanç Kaşıkçı Sosyal Yaşam Merkezi|2862176875|acik|spor_tesisi|Şehit Kıvanç Kaşıkçı Sağlıklı Yaşam Merkezi||||Mo-Sa 09:00-21:30;Su off|E
+fsq-63b5bfd1163a9a442861bde8|Kleomarcus||acik|fitness|Kleomarcus Spor Akademi|5470230899|+https://kleomarcus.com/|Esenler, Barış Cd. 1/A|Mo-Su 09:00-23:00
+spor-salonu-ov-217eac1e05c6446f93fe45d5f888f3e0|Kolin Fitness|2862180808|kurum_ici|kurum_ici||Otel içinde (Kolin Hotel).
+fsq-4f54cea0e4b0bf6b5fc1169e|Kolin Hotel Sports Center||kopya|||>spor-salonu-ov-217eac1e05c6446f93fe45d5f888f3e0 Kolin Hotel spor merkezi.
+diger-ov-8ea137c21e794316a47a9c9c1c9c00f3|Letsfit çanakkale|2862220330|acik|fitness||||Cevat Paşa, Gazi Blv. 46/1|Mo-Fr 09:00-21:00;Sa 09:00-15:00;Su off
+fsq-4fdb0f9ae4b036cbf8cf90f0|Levent Spor Merkezi||bulunamadi|||Ad çıkmadı.
+spor-salonu-ov-b416a12d833344a9873dbcacae1f3490|Max E4 Gym|5318109893|acik|fitness|Han Gym Çanakkale|||Cevat Paşa, Pirireis Cd. 12 / B|Mo-Fr 08:30-23:00;Sa-Su 10:00-18:00||https://www.instagram.com/hangym17|Aynı adres ve telefonla Google'da 'HAN GYM ÇANAKKALE' adıyla görünüyor.
+fsq-56d1c076498e20aecae42e9f|Miller Style B blok Fitness Center||kurum_ici|kurum_ici||Site/konut içinde (Miller Style B Blok).
+spor-salonu-ov-3e77a16ff81946eba429855076d4ddb0|Mini GYM Hareket Akademisi|5442455705|bulunamadi|||Ad ve telefonla çıkmadı.
+diger-ov-301f1e8bf52d4315a8381f3892e3add7|Monster Fighting Academy||acik|dovus||||Barbaros, 100. Yıl Cd. No:64|Mo-Fr 10:00-22:00;Sa 10:00-20:00;Su off
+spor-salonu-ov-2ebf1373fcb64386a7e52e42d94245d6|Move Time Fitness|5530228269|acik|fitness|||+https://movetimefitness.com/|Hamidiye mahallesi Adatepe sokak Medigarden 3, karşısı|Mo-Sa 08:00-24:00;Su 11:00-20:00|E
+fsq-5faf8de7b2e12c1136a49d94|My Gym||bulunamadi|||Ad çıkmadı.
+spor-salonu-ov-295dfe48da2a437b9cb46901ce314812|Naim Süleymanoğlu Spor Salonu||acik|spor_tesisi||||
+diger-ov-c9ea7b1b508c4623b8031d92770748ce|Nes Pilates Studio|5415923897|acik|pilates||||Barbaros, Şht. Gürol Cd. 128-130/1|Mo-Fr 08:00-21:00;Sa 09:00-14:00;Su off||https://www.instagram.com/nesspilates
+fsq-544114c1498e2cc0cd2d0316|Orduevi Spor Salonu||kurum_ici|kurum_ici||Kurum içinde (Çanakkale Astsubay Orduevi).
+fsq-5583bdde498e42404b270e0a|Özlem Kayalı Spor Salonu||kurum_ici|kurum_ici||Okul içinde (Özlem Kayalı İlkokulu).
+spor-salonu-ov-aeea3cb0478d4f199a6e029e312412ef|Portal fitness|5423157129|acik|fitness||||Barbaros, Şht. Gürol Cd. No:20 D:B|Mo-Fr 08:30-23:00;Sa 10:00-22:00;Su 12:00-18:00||https://www.instagram.com/portalfitness17
+spor-salonu-ov-47b43854805945c8831b1c60c6456886|Poseidon Fitness Center|5544559166|kapali|fitness||Google'da 'ÇANAKKALE POSEIDON FITNESS'.
+spor-salonu-ov-8f79c4a1f9764739b9e746d0a012dc47|Profitness - Diesel Fitness Çanakkale Yetkili Servisi|5423216839|salon_degil|||Fitness ekipmanı teknik servisi.
+spor-salonu-ov-9280307d5c9d4a00a3bd4bb9d7fb1f0d|Prolife Fitness|2862132600|acik|fitness||||Barbaros, Atatürk Cd. No:266|Mo-Sa 09:00-23:00;Su off|H
+spor-salonu-ov-d6b3a60528044a53a7d25a92017235a4|Reflex Fitness Center|5436076156|acik|fitness||||Doğtaş, mobilyanın arka sokağı Barbaros Mahallesi barbaros cocuk polikliniği ile Barbaros, Barbaros, Tiryaki Hasan Paşa Sk. no:17|Mo-Fr 10:00-23:00;Sa 11:00-22:00;Su 12:00-19:00
+fsq-56b77a6d498ef52f801e24c3|Rocky Sports - Box'ing||bulunamadi|||Ad çıkmadı.
+fsq-5533eef6498e151e3837404b|SKY Fitness Center||bulunamadi|||Ad çıkmadı; 1,4 km ötede Skylife Fitness World var.
+spor-salonu-ov-8110439ddbac4b23a5f33765fc45db6c|Skylife fitness|5422896739|kopya|||>spor-salonu-ov-be08b5eb50324122929457e3250da860 Skylife Fitness World.
+spor-salonu-ov-be08b5eb50324122929457e3250da860|Skylife Fitness World Spor Kompleksi|5538144417|acik|fitness|||+https://skylifefitness.com.tr/|Kemalpaşa, Lise Cd. No:5|Mo-Fr 08:00-23:00;Sa-Su 09:00-21:00
+fsq-669520b2d7c4430e4d00505d|Slimworld Çanakkale||salon_degil|||Zayıflama merkezi (Slimworld).
+spor-salonu-ov-b9dd6737aea84991bf7de91bf04b699f|Sporcu Fitness Club|5355585957|acik|fitness|||+https://sporcu17.com/|Boğazkent, Atatürk Cd. no:113|Mo-Fr 09:00-22:00;Sa 10:00-18:00;Su 16:00-20:00
+fsq-56766fe3498e3b0c1c70c959|Sportif Yetenek Ve Koordinasyon Eğitim Merkezi||bulunamadi|||Ad çıkmadı.
+diger-ov-b6acd78026484e959dab7987fbcb8eb7|Studio Vila|5431709090|acik|pilates||||İsmetpaşa, Emile Vitalis Sk. No:6|Mo-Sa 08:00-21:00;Su off|||Sitesi (vilapilates.com) 18.12.2026 kontrolünde açılmadı.
+diger-ov-55efad1f7b654157bb3e4f8703e5f9d3|Stüdyo Nutra Pilates|5065033010|acik|pilates|||+https://www.studyonutra.com/|Barbaros, Atatürk Cd. Kıyı Avm D:318/34|Mo-Sa 07:00-22:00;Su off
+diger-ov-56a085e70d1c48689ef2d86a137d0a94|The Dream Pilates|5427428840|acik|pilates|||+https://thedreampilates.com/|Barbaros, Onur Sk.|Mo-We 09:00-23:00;Th 09:00-23:30;Fr 09:00-23:00;Sa 09:00-21:00;Su off|E
+spor-salonu-ov-335eaf67217d44f58376582ab9d3a4df|Troy Gym Studio|5012761717|acik|fitness||||Cevat Paşa, Bahriye Üçok Cd. no:26/a||E
+fsq-59cd02a231ac6c75cb23c698|Troy Pilates&Personal Training Studıo||kopya|||>spor-salonu-ov-335eaf67217d44f58376582ab9d3a4df Troy Gym.
+diger-ov-a91b0853ae004271a05b57126c9f332a|Tuğçe Palta Pilates Stüdyo|5449376583|acik|pilates||||Cevat Paşa, Pirireis Cd. Yener Apt No:47 Daire:3|Mo 08:00-00:30;Tu-Fr 08:00-22:00;Sa 08:00-13:00;Su off|E
+fsq-664505d756d0394619d45e26|Uğur Ay Stüdyo - Yoga - GYROTONIC®||kopya|||>fsq-687b97ead200db650b7a597b Uğur Ay Stüdyo.
+fsq-687b97ead200db650b7a597b|Uğur Ay Stüdyo - Yoga - GYROTONIC®||acik|yoga||5554050199||Fevzipaşa, Fatih Sk. No:13/1|Mo-Sa 09:00-17:00;Su 06:00-01:00
+fsq-5e4fead2e9d91d000830cd39|Workandfit 2.Şube||acik|fitness||5304028022||Hamidiye, Damla Sk. 20/1|Mo-Fr 08:00-20:00;Sa 09:00-15:00;Su off|E
+diger-ov-3de1f650160a4ce89a85e7b8bf51916c|X Performance|5413451992|acik|fitness||||Barbaros Mah. Atatürk Cad, Bombacı Veli Sk. 38A||H|https://www.instagram.com/xperformance17
+spor-salonu-ov-b57f1726a349455298af442774fba725|Yunus Acar Fitness|5348751917|acik|fitness||||Dolgun apt, Cumhuriyet, Alparslan Türkeş Sk. No:8/A|Mo-Sa 09:00-23:00;Su 12:00-18:00|H
