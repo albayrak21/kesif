@@ -1,0 +1,65 @@
+## Biga
+fsq-5a2819e573fe2561ad8ff9dc|Akm Güreş Salonu||bulunamadi|||Ad çıkmadı; 17 m ötede Biga Atatürk Kültür Merkezi var.
+spor-salonu-ov-1593e20d9a35438a9b21d967642455c7|Behiç Fitness Old School Spor Salonu|5423373614|acik|fitness||||Hamdibey, Dr. Muammer Kuralay Sk. No:103|Mo-Sa 09:00-23:00;Su 13:00-22:00
+spor-salonu-ov-42525c1f58664262a0d60e248f02c032|Biga Spor Salonu||acik|fitness||2862171557||İstiklal, Aşir Atlı Paşa Cd No:2/2|Mo-Su 08:00-17:00
+diger-ov-40bfd0be058e47cbaa78e52a8bea9e9c|Bir YogaEvi|5335413243|acik|yoga|One Yoga Home|||Sakarya, Şht. Eyüp Atan Cd. No:39|Mo-Sa 09:00-23:00;Su off|E||Aynı telefonla Google'da 'One yoga home' adıyla görünüyor. Sitesi (www.oneyogahome.com) 18.12.2026 kontrolünde açılmadı.
+spor-salonu-ov-b17ad52d7d3b47cb919ee21261fd7f13|Bluefit Spor Salonu|5533073090|acik|fitness||||Gazikemal, Dede Sk. No:9|Mo-Su 10:00-23:00
+diger-ov-ecce750f10e54f7e9716f3b53c1d9bfb|China Pilates Studio||acik|pilates||||Sakarya, Mantar Sk.
+spor-salonu-ov-4c9c556cf4ee481b838536c939ba9a21|CNK Fitness & Fight|5464671717|acik|dovus||||Sakarya mahallesi 302. SK.NO:37, 39 İÇ KAPI NO:1|Mo-Fr 09:00-23:00;Sa 10:00-21:00;Su off
+fsq-6aa7c4635161c80109948cb1|Duygu Pilates Studio||acik|pilates||||Sakarya, Şht. Yarbay Necdet Hoşgör Cd. no:19 D:2|Mo-Fr 08:00-22:00;Sa 08:00-17:00;Su off
+spor-salonu-ov-388af4d0066f4e2aace749c046861079|Efe Fitness Center|5422900386|acik|fitness|||||Mo-Sa 09:00-23:00;Su off
+spor-salonu-ov-9286e0ffdb464739ae4fcd381f22ab03|Eli̇t Fitness Center||acik|fitness||||Hamdibey, Bülbül Sk.
+spor-salonu-ov-aaba65afd08b41b2911f550e7b05f9d3|Klas Fitness|5455404486|acik|fitness||||Sakarya, Rafet Gürkaynak Cd. No:6/1|Mo-Sa 09:00-23:00;Su off
+fsq-529cf05e11d27d422bd5984c|Köşdere Arena||bulunamadi|||Ad çıkmadı.
+spor-salonu-ov-6e63fc19e94148e5acd1e99fda6dd5fc|Sibelcan Spor Salonu||bulunamadi|||Ad çıkmadı.
+spor-salonu-ov-08f0a8a5f7f64d65b76bebd770fc3414|V.i.p Fitness|5528858217|acik|fitness||||Sakarya, Çan Cd. no:91
+## Çan
+spor-salonu-ov-ba60897d310d41e7b7e885a32a8378c0|Çan atletik fitness spor salonu|5448944684|bulunamadi|||Ad ve telefonla çıkmadı.
+spor-salonu-ov-24d64fa0d9dd41b8bb1787bfaec79ca9|Can Kapalı Spor Salonu||acik|fitness||||
+spor-salonu-ov-97c3ccea88624592b10a02d6050216f7|Çanakkale - Çan Şehi̇t H. İbrahi̇m Eri̇ç Spor Salonu||acik|fitness||||
+fsq-66704a7bd22d494708909bf1|Hec Gym||kopya|||>spor-salonu-ov-656351195fdb415797eafcd8d3f29587 Hexx Gym.
+spor-salonu-ov-656351195fdb415797eafcd8d3f29587|Hexxgymofficial|5458428418|acik|fitness|Hexx Gym|||Cumhuriyet mah. sağlık sk. no7 A blok zemin işyeri, D:6|Mo-Su 09:00-24:00|E|https://www.instagram.com/hexxgymofficial
+fsq-558c584a498ee09578fe5129|Kaleseramik 40. Yıl Fitness Salonu||kurum_ici|kurum_ici||Kurum içinde (Kale Seramik sosyal tesisleri).
+fsq-542d8f9a498e8a7f4a83379f|My Room||bulunamadi|||Ad çıkmadı.
+diger-ov-37dd26903dbf479c8b9bca1ec70a6361|Nefess Pilates||acik|pilates||5312526879||Cumhuriyet, ılıca sok termal konutlar C blok 2/2B|Mo-Sa 09:30-20:00;Su off
+spor-salonu-ov-b68554b992b643c4b768e365dd0fdbb7|Nesligym|5427839667|acik|fitness||||Cumhuriyet, Ilıca sk Çiğdemkent sitesi No:11/B|Mo-Sa 09:00-20:00;Su off
+spor-salonu-ov-ca10ba37c90b4c01b1f8c40c4966be7e|Oxygen Spor Salonu|5543906697|acik|fitness|||+https://www.oxygenfit.net/|Cumhuriyet, Ilıca Sokak No:11/D|Mo-Fr 09:00-22:00;Sa 11:00-21:00;Su off|H
+## Gelibolu
+fsq-58ad98f7e7f1cf56f94de197|Aktaş GYM||bulunamadi|||Ad çıkmadı.
+spor-salonu-ov-c5e041ee88234a8e827376976c0ad59d|Bk Fitness Center|5357403509|kapali|fitness||
+fsq-56cb4367cd109ba7bf7706d1|Gelibolu GYM Point Profesyonel Spor Merkezi||kopya|||>spor-salonu-ov-c72fdefefa6c4f8b9086aa123223eb1d Gym Point (450 m ötedeki kayıtla aynı salon görünüyor).
+spor-salonu-ov-63d4323aba8449cca7d82d794ce6afbe|Gelibolu Kapali Spor Salonu|5363070517|acik|spor_tesisi||2862171557||Gazi Süleyman Paşa, 26 Kasım Cd.|Mo-Su 08:00-17:00
+fsq-52fcff70498e60236380d067|Gelibolu Subay Orduevi Fittness & Spor Salonu||kurum_ici|kurum_ici||Kurum içinde (Gelibolu Subay Orduevi).
+spor-salonu-ov-d3b24d8874a14b44b0a50d7bed5be975|Gym Fitness Center|2865661249|acik|fitness||||Hoca Hamza, Kemal Reis Cd. No:17|Mo-Fr 09:30-23:00;Sa 10:00-21:00;Su off|E
+spor-salonu-ov-c72fdefefa6c4f8b9086aa123223eb1d|Gym Fitness Center Point Professional|5443780109|acik|fitness|Gym Point Plus|||
+fsq-56d48027cd10d7d5a0f28ee1|Sodam Spor Salonu||bulunamadi|||Ad çıkmadı.
+fsq-52823b9a498e8ea5fba84466|Subay Orduevi Fitness Center||kopya|||>fsq-52fcff70498e60236380d067 Gelibolu Subay Orduevi.
+## Ayvacık
+diger-ov-7fbc4a9df007472ebe8ed81962deda43|Arya Sport Academy|5327847569|acik|fitness||||Mıhlı, İzmir Çanakkale Yolu Üzeri No: 28|Mo-Su 09:00-23:30|E||Sitesi (www.aryasportacademy.com) 18.12.2026 kontrolünde açılmadı.
+fsq-52935fdb498ec4d4d5a24102|Ayvacık Spor Salonu||acik|spor_tesisi||2862171557||Ümmühan, Fevzi Çakmak Cd. No:39|Mo-Su 08:00-17:00
+spor-salonu-ov-d60983f39c094b0babbe514f85615aae|Collesiumfitness|5323912517|acik|fitness|Collesium Fitness & Cafe|||Hamdibey, orkide sokak no : 1 - c|Mo-Fr 10:00-23:00;Sa 11:00-22:00;Su off
+spor-salonu-ov-10ce97baaed8420e8906197c3f1c417e|Depo Fitness||bulunamadi|||Ad çıkmadı.
+fsq-52ee66fa11d2b781e2be4f9a|Küçükkuyu Sağlıklı Yaşam Merkezi||bulunamadi|||Ad çıkmadı.
+spor-salonu-ov-9a3d0d8e1eff4a5092add6942346ce90|Legend Gym|5424043743|acik|fitness||||küçükkuyu belediyesi sahil mah. Atatürk cad. no:85/b Küçükkuyu|Mo-Sa 09:00-22:00;Su off|E|https://www.instagram.com/legendgymclub_k.kuyu
+spor-salonu-ov-6597bf955336437aa8f1a80b59aa14c1|Sinko gym|5414766754|acik|fitness||||Hamdibey, Çamlık Cd.|Mo-Fr 09:00-23:00;Sa 10:00-22:00;Su off
+spor-salonu-ov-adca7f1988e04d6885f47b54ecda6154|Sinkoo GYM Fitness Center|5414766754|kopya|||>spor-salonu-ov-6597bf955336437aa8f1a80b59aa14c1 Sinko Gym.
+## Gökçeada
+spor-salonu-ov-c9148f9ca1cd405c85c66f57d436bce9|Benkar GYM Fitness (Old School)|5427306371|acik|fitness||||Fatih, Yalı Cd. 6/C|Mo-Sa 11:00-22:00;Su off|E||Sitesi (benkar-gym-fitness.business.site) 18.12.2026 kontrolünde açılmadı.
+spor-salonu-w1077844207|Gökçeada Spor Salonu||bulunamadi|||Ad çıkmadı.
+fsq-568ff47f498e6d5fd859c343|Kaalekköööyy||bulunamadi|||Adsız ya da çok genel kayıt, eşleşme yok.
+fsq-66423f814d6322622d0b6f30|Mbe Gym & Studio||kopya|||>spor-salonu-ov-8bf2b540178e4f21837e56842a0fd3fd MBE Gym & Studio Cafe.
+spor-salonu-ov-8bf2b540178e4f21837e56842a0fd3fd|MBE GYM & Studio Cafe|5423355829|acik|fitness||||Cumhuriyet, Hercai Sk. no:4||E
+## Lapseki
+spor-salonu-ov-e0af7b7310cd4dd2a276b92921b7f4a5|Iron Life Fitness|5458189880|acik|fitness||||Gazi Süleyman Paşa, Çanakkale Cd. no:74 A D:2|Mo-Fr 09:00-23:00;Sa 10:00-22:00;Su off
+fsq-64996ddd051d2e54f125ee47|İronLife||kopya|||>spor-salonu-ov-e0af7b7310cd4dd2a276b92921b7f4a5 Iron Life Fitness.
+fsq-68188dbbbdfeaa78f5d7bbae|Joy's Fit & Health|5307974117|acik|fitness||||Gazi Süleyman Paşa, Çanakkale Cd. No:33/A|Mo-Sa 08:00-24:00;Su off
+diger-ov-973549ccc71e408b86efae641d96a833|Kuzey Spor Merkezi||bulunamadi|||Ad çıkmadı.
+spor-salonu-ov-1f2f71e9bf4446f28d962b94f9f5427f|Musclegym||bulunamadi|||Ad çıkmadı.
+## Bayramiç
+spor-salonu-ov-0af34ec36f5b492ba99c0fd6a2cf5af4|Bayramic Spor Salonu|2867733440|acik|fitness||||Camicedit, Zeki Şimşek Sk. No:3
+fsq-66856e1e00b33c7147d6e699|Fit Club Fitness Center||bulunamadi|||Ad çıkmadı; 42 m ötede Bayramiç Belediyesi Atatürk Spor Kompleksi ve fit-NATS var.
+fsq-53288490498e231652e3b99f|İda Fitness Center|2867733232|kurum_ici|kurum_ici||Otel içinde (İda Otel).
+## Ezine
+fsq-54e4e589498e1f5a183016da|Akçansa Fitness Center||kurum_ici|kurum_ici||Kurum içinde (Akçansa lojmanları).
+fsq-5669979c498ef1ac31eb90bf|H&M HOME FİTNESS CENTER||bulunamadi|||Ad çıkmadı.
+fsq-652016ccbfecaa4df6cb8e0b|Must Fitness|5467789966|acik|fitness||5435372502||Seferşah, Adnan Menderes Cd. No: 33/C|Mo-Fr 10:00-23:00;Sa 12:00-23:00;Su off||https://www.instagram.com/mustfit.17
