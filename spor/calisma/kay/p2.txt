@@ -1,0 +1,61 @@
+## Kocasinan
+spor-salonu-ov-112df498158d4ea29883c3c3cdf4c858|Altun Spor Fitness Center 2 Erkilet|3523441515|acik|fitness||||Osmangazi, Vedat Arıkan cad 25/A|Mo-Fr 10:00-23:00;Sa 10:00-22:00;Su off|||Sitesi (www.altunspor.com) 18.12.2026 kontrolünde açılmadı.
+fsq-64523f0eaed68036d7cf9ec0|Anatolia Spor Kulübü||acik|fitness||5301260338||Fevzi Çakmak, Fuzuli Cd. No:3|Mo-Sa 09:00-23:30;Su off|H
+spor-salonu-ov-c1e6a72b6fd04aaca60a518329d66d24|Baldöktü Spor Salonu|3523240000|acik|fitness|||||Mo-Fr 08:30-22:30;Sa-Su 10:30-22:30
+diger-ov-30a32dca48c7455f91ab9210dae9082a|Barbaros Hayrettin Spor Kulubu||bulunamadi|||Ad çıkmadı; 18 m ötede Kaski Spor Kulübü var.
+spor-salonu-ov-6cc93dd8dcaf496fba4290468f5f53a2|Bedri Ayzet Fitness Club|3522232963|acik|fitness||5074617797||Fevzi Çakmak, Fuzuli Cd. 57/b|Mo-Sa 10:30-22:30;Su off||https://www.instagram.com/bedriayzet
+fsq-5601b4e4498e3dd809e85a24|Beyazşehir Olimpik Fitness||acik|spor_tesisi|Beyazşehir Spor Tesisi||||Mo-Su 00:00-24:00|E
+fsq-5d1e5a509d81e3002388b0ac|Beyazşehir Sosyal Yaşam Merkezi||acik|spor_tesisi|Beyazşehir Yaşam Merkezi|||Beyazşehir Mahallesi, Keklik Parkı, 825. Sk.||E
+fsq-579903e638fa634535fe20ca|Brothers Fitness & Fight Club||bulunamadi|||Ad çıkmadı.
+diger-ov-c7013cc513ba479fa320866c9fb9c949|Cagrihan Besyo Hazirlik Kursu||salon_degil|||Sınav hazırlık kursu.
+fsq-58386076f5957266592407cb|depar pöh hazırlık||salon_degil|||Sınav hazırlık kursu.
+fsq-543ccb8a498e6f51e6f4dd5f|Dr. M. M. Yılmaz Fitness Center||salon_degil|||Fitoterapi / bütünsel tıp merkezi.
+diger-ov-48daae211c084db3ab4ba2dd6312ecb0|Ebru Çağıran Studio|5010953518|acik|pilates|||+https://www.xn--ebruaranstudio-jjb11g0i.com.tr/|Mimarsinan, Billur Cd. No:132/A|Mo-Sa 09:00-21:00;Su off
+spor-salonu-ov-e6bff1eb9b56452cb3f10fde2f3f6493|Elit Genclik ve Spor Kulubu Body and Fitness|5326178842|acik|fitness||||
+fsq-4fc514ade4b020518596459b|Elit Spor Kulubu||kopya|||>spor-salonu-ov-e6bff1eb9b56452cb3f10fde2f3f6493 Elit Gençlik ve Spor Kulübü Body & Fitness.
+fsq-685cbb972649211586e1810a|Evoreformer Private Training Studio||acik|pilates,pt_studyo|Evo Private Coaching/PTSTUDIO|5064515040||Yakut, 3854. Cd. 17/A|Mo-Sa 07:00-24:00;Su off||||pt=1
+fsq-5747d5b2498e651f7b3886c5|Fier Spa & Sports||acik|fitness||3523333636|+https://www.fier.com.tr/|Mimarsinan, Bozantı Cd. No:184|Mo-Fr 06:30-23:00;Sa-Su 09:00-23:00|E
+fsq-60d5d25a37f3fd3e524f456c|Fit Unit Gym||acik|fitness||5339359172||Uğurevler mahallesi Niyazi Bahçecioglu caddesi Yıldızlar Ap. No:50A|Mo-Fr 08:00-23:00;Sa 10:00-23:00;Su 12:00-17:00|E
+spor-salonu-w868658350|Fitness Binası||bulunamadi|||Ad çıkmadı.
+spor-salonu-ov-20e1b43773cb4a1fae5a06a5addb0df8|Fitness Life Club|3522362360|acik|fitness||||Erciyesevler, Güney Sk. 24/A|Mo-Sa 07:30-22:30;Su 12:00-16:00|E
+spor-salonu-ov-25d2d1e4939545c88d261ccfc01b7e72|Fitness Plus|5537394134|acik|fitness|||-Rehber sitesi, salonun sitesi değil|Sahabiye, İstasyon Cd. No:10|Mo-Sa 09:00-12:00;Su off
+fsq-5b30ad8d2632ec002ca26d02|FitnessPark||acik|fitness|Fitness Park Deluxe|5523960838||Barbaros, Kaldırım Cd. No:11|Mo-Sa 08:00-23:00;Su 10:00-18:00
+diger-ov-6a0efe94827c474cb731f52535bd121d|Fizyospor Bayanlar Spor Merkezi||acik|fitness||||Sahabiye, Ahievran Cd. 40 A
+fsq-5c7ebf60464d65002c2e31d8|Fıtness Park||bulunamadi|||Adsız ya da çok genel kayıt, eşleşme yok.
+diger-ov-aff31906784844ceb3734a35108c5eae|Fuar Sağlıklı Yaşam Merkezi|3523314910|acik|fitness|||||Mo-Sa 08:15-21:45;Su off|E
+spor-salonu-ov-d81fccdc66904c9988d0f88c01ca3362|Güçyetmez fitness center|5010371943|bulunamadi|||Ad ve telefonla çıkmadı; aynı adlı kapalı salon 10 km ötede.
+fsq-50620b47e4b0f16d2350481f|Hedef Halı Saha|3523385919|salon_degil|||Halı saha.
+fsq-57964198498e1f7500ce38ee|In Balance Fitness by Novotel||kurum_ici|kurum_ici||Otel içinde (Novotel Kayseri).
+spor-salonu-ov-d9b34f711e94419b8f89bfb7b312796c|Jaguar Fitness Center||bulunamadi|||Ad çıkmadı.
+fsq-54cbb895498e7737c97aa746|Kadir Has Spor ve Fitness Salonu||acik|spor_tesisi|Kadir Has Kongre Merkezi Spor Salonu|4442899||Yakut, Kadir Has Cd.|Mo-Sa 09:30-21:45;Su off|E
+diger-ov-cced889ef224489e854e8008b9e1771b|kaymek spor merkezi|3522228750|bulunamadi|||Ad çıkmadı; 300 m ötede KAYMEK Sanat ve Mesleki Eğitim Kursu var.
+fsq-530222c1498e5531e4e6ac17|Kayseri il emniyet Müdürlüğü spor salonu||kurum_ici|kurum_ici||Kurum içinde (Emniyet).
+fsq-560beaf7498ef9b6b0e2fc7a|Kayseri Pmyo Fitness Salonu||kurum_ici|kurum_ici||Kurum içinde (Emniyet / PMYO).
+fsq-69af17a8f20b6173e493df40|Kıyık Malikanesi||bulunamadi|||Adsız ya da çok genel kayıt, eşleşme yok.
+diger-n13260759701|Kocasinan Akademi|3527400000|acik|fitness||||Ertuğrul Gazi, 4342. Sk. No:15|Mo-Su 00:00-24:00|E
+diger-ov-17e36f6e8207408e86f424a5a53cfed6|Kocasinan Akademi|3527400000|acik|fitness||||Mimarsinan, Murat Cd. No:45||E
+diger-ov-fcf7a0b85f464745a17afb36a84274c1|Kocasinan Belediyesi Sosyal Tesisleri||bulunamadi|||Ad çıkmadı; 45 m ötede Kocasinan Akademi var.
+fsq-586763222896a26752890eeb|kutay yoga||bulunamadi|||Ad çıkmadı.
+spor-salonu-ov-f4058e022f5c49e694bd701a0209e4bb|Madness Fitness Club|5451290420|acik|fitness|||+https://madnessfitnessclub.com/|Yeni, Erkilet Blv. No:30/A|Mo-Su 09:00-23:00
+fsq-60c8a15542cacb5eca236a21|Merkez Fitness||acik|fitness|Merkez fitness (Old School)|5537699940||Sahabiye, İstasyon Cd. Biberci Apt No 36/c|Mo-Th 10:00-23:00;Fr 10:00-22:00;Sa 10:00-23:00;Su 10:00-17:00
+diger-ov-01f44022d55747f7b5baf98736c0ef4d|Muscle House Spor Merkezi|5384017373|kapali|fitness||Google'da 'MUSCLE HOUSE Bodybuilding And Fitness Center'.
+spor-salonu-ov-53366d0971224665a64f478f287d5863|Ödül Premium/Fitness Center||bulunamadi|||Ad çıkmadı.
+fsq-50c6213ce4b092542e2c83db|Olimpik Spor Fitness|3529993658|acik|fitness||3522324186||Sahabiye, İstasyon Cd. 30/2|Mo-Sa 10:00-22:00;Su 10:00-17:00
+spor-salonu-ov-90aa4affe3b143ef964a731b07c49874|Ömür Fitness Center|5077680009|acik|fitness||||
+fsq-51479767e4b09c3becf2d1ce|Oxford||bulunamadi|||Ad çıkmadı.
+fsq-5754051fcd1030575caea3c4|Pilates||bulunamadi|||Ad çıkmadı.
+diger-ov-65f36dee81af44e09aa3a4599b508920|PT Sağlıklı Yaşam Merkezi|5067964324|bulunamadi|||Adsız ya da çok genel kayıt, eşleşme yok.
+spor-salonu-ov-158668d9ea6f4a98b927dbf4030f7f95|Red Zone Gym|5050488898|acik|fitness||||Erciyesevler, Çay Sk. nur apt no1/b|Mo-Sa 07:00-23:00;Su 10:00-20:00||https://www.instagram.com/redzonegym
+diger-ov-e6e13739f907475da14e64d2ec4e9a9a|Simmurg Yoga & Plates Studio|5327984185|acik|yoga||||Barış Apartmanı, Erciyesevler, 30 Ağustos Blv.|Mo-Su 09:00-22:00|E
+diger-ov-a76c7056f40f4b229d4c5e9e28246106|Sporium 38|5326400004|acik|fitness||||Erciyesevler, 30 Ağustos Cd. Seda Sitesi|Mo-Sa 10:00-21:30;Su off
+fsq-52af3bd611d20bd54080b56c|Starevler Spor Salonu||bulunamadi|||Ad çıkmadı.
+fsq-56cf1eaccd10af5ba1de09f4|SÜMER Tesisleri FITNESS Salonu||kopya|||>diger-ov-67a746e3d39745c9b4eb33ab77dd3d27 Sümer Yüzme Havuzu ve Spor Merkezi.
+diger-ov-67a746e3d39745c9b4eb33ab77dd3d27|Sumerian Yuzme Havuzu ve Spor Merkezi||acik|yuzme,fitness||4442899|+https://www.sporaskayseri.com.tr/|Barbaros, Kaldırım Cd. No:10|Mo-Sa 08:30-21:30;Su 12:00-18:00|E
+spor-salonu-ov-cb9fef920ec7436abb29c0b1ed62eeae|Talimhane Fonksiyonel Fitness|5326324978|acik|fitness|||-Saat rehberi sitesi, salonun sitesi değil|Uğurevler, 299. Sk. no:3|Mo-Sa 13:00-23:00;Su off
+diger-ov-0af4a03ba24a497fb940df7f58b6ccab|Tuğçe Berk Pilates Stüdyo|5528433892|bulunamadi|||Kesin değil: 1,5 km ötede iki Tuğçe Berk şubesi var.
+fsq-69e3b38a9860cc6190785a97|Veloura Pilates Studio||acik|pilates,yoga||5387743800||Yakut, 3854. Cd. No:38 D:B|Mo-Su 08:00-20:00|E
+fsq-526671ca11d23056d5032276|Vip Sports Center|3522317069|acik|fitness||3522222528|-İş ilanı sitesi, salonun sitesi değil|Sahabiye, İstasyon Cd. No:10
+fsq-5fc12a5ff0861b03d0573b17|Wolfgym||acik|fitness|||||Mo-Sa 09:00-23:00;Su 00:00-18:00
+fsq-5e668e07f04f0900080b45c0|Wyndham Grand Fitnes||kurum_ici|kurum_ici||Otel içinde (Wyndham Grand Kayseri).
+fsq-597247dbdee77066f321eb3c|Yaşar Kalem Spor Merkezi||bulunamadi|||Ad çıkmadı.
+diger-ov-a812671264e040be9b46b61415db940f|YogaKioo Institute Kayseri|5010681338|acik|yoga||||Mimarsinan, Tarsus Sk. Park Konak Apt D:86/B

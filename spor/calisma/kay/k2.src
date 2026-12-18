@@ -1,0 +1,27 @@
+B 83,93,103,112,116,119,120,125,134
+BA 98,108,121
+79|B|not=Ad çıkmadı; 18 m ötede Kaski Spor Kulübü var.
+81|A|ad=G|tur=spor_tesisi|c=0
+82|A|ad=G|tur=spor_tesisi
+84|S|not=Sınav hazırlık kursu.
+85|S|not=Sınav hazırlık kursu.
+86|S|not=Fitoterapi / bütünsel tıp merkezi.
+89|O|ana=88|not=Elit Gençlik ve Spor Kulübü Body & Fitness.
+90|A|ad=G|tur=pilates,pt_studyo
+96|A|ad=G
+100|B|not=Ad ve telefonla çıkmadı; aynı adlı kapalı salon 10 km ötede.
+101|S|not=Halı saha.
+102|I|not=Otel içinde (Novotel Kayseri).
+133|I|not=Otel içinde (Wyndham Grand Kayseri).
+104|A|ad=G|tur=spor_tesisi
+105|B|not=Ad çıkmadı; 300 m ötede KAYMEK Sanat ve Mesleki Eğitim Kursu var.
+106|I|not=Kurum içinde (Emniyet).
+107|I|not=Kurum içinde (Emniyet / PMYO).
+111|B|not=Ad çıkmadı; 45 m ötede Kocasinan Akademi var.
+114|A|ad=G
+126|O|ana=127|not=Sümer Yüzme Havuzu ve Spor Merkezi.
+129|B|not=Kesin değil: 1,5 km ötede iki Tuğçe Berk şubesi var.
+127|A|tur=yuzme,fitness|web=G
+95|A|web=-Rehber sitesi, salonun sitesi değil
+128|A|web=-Saat rehberi sitesi, salonun sitesi değil
+131|A|web=-İş ilanı sitesi, salonun sitesi değil

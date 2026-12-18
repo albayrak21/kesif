@@ -1,0 +1,77 @@
+## Melikgazi
+fsq-5aacf731fdb9a7176bb09396|^Ömr^ Flex Fitness İldem Şube.|5530539501|bulunamadi|||Ad çıkmadı.
+spor-salonu-ov-a617d99306fa45219fb8260e05ccbca1|25. Yıl Spor Salonu|2465313290|acik|yuzme|||||Mo off;Tu-Su 07:00-21:45|E
+spor-salonu-ov-6daa1482408f45c2b1813494b30b69df|Altın Towers Fitness Salonu||kurum_ici|kurum_ici||Site/konut içinde (Altın Towers).
+fsq-53ac493e498e24eaf5d5a3b2|Altun Fitness Center||bulunamadi|||Ad çıkmadı; aynı adlı salon 8,5 km ötede (Kocasinan Osmangazi).
+spor-salonu-ov-2a484cb929e24729a918f774b0add1c5|ALTUN SPOR FITNESS CENTRE|3522221262|bulunamadi|||Ad ve telefonla çıkmadı; aynı adlı salon 8 km ötede.
+fsq-567a84d038fa6385553c6828|Arya erkek konutları fitness salonu||bulunamadi|||Ad çıkmadı.
+spor-salonu-ov-59e360b6a53a4b0fab6a8ed10297fcee|Ataturk Spor Salonu|3523324430|acik|fitness||||Osman Kavuncu, Ahmet Gazi Ayhan Blv. No:154|Mo-Su 08:00-17:00|E
+fsq-4e01eef918a8abfb3f6f10db|B-Fit||bulunamadi|||Ad çıkmadı.
+spor-salonu-ov-c750451a2db44fa38dcc742f47e00d43|Beform Ems Fitness - Reformer Pilates|5323803810|acik|ems,pilates||||Yıldırım Beyazıt, Hisar Cd. No:9|Mo-Sa 07:00-22:00;Su 12:00-20:00|E
+spor-salonu-ov-0c69bb5a1b7f4853909d59795cefb0ad|Boytas Fitness&Sauna||bulunamadi|||Ad çıkmadı.
+fsq-561e56da498e27a32366aa3b|Can Işığı Spor Salonu||bulunamadi|||Ad çıkmadı.
+spor-salonu-ov-43f7783a809548529eaed20211144f5c|City Life Sports Fitness Club|5057529009|acik|fitness||5496410172||Yıldırım Beyazıt, Renkler Sk.|Mo-Sa 08:00-22:30;Su 12:00-17:00|E
+fsq-55f0873e498e2d4702590d7a|Dağcılık||salon_degil|||Dağcılık / kış sporları kulübü.
+fsq-54d8ea85498e7176d244e024|Esenyurt Spor Salonu||acik|spor_tesisi|ESENYURT SOSYAL TESİSLERİ (MELİKGAZİ BELEDİYESİ )|3522521685||Sosyal Tesisleri, Esenyurt, Türkocağı Cd. NO:3|Mo 08:30-20:00;Tu 08:30-17:30;We 08:30-20:00;Th 08:30-17:00;Fr 08:30-20:00;Sa 08:30-17:00;Su off|E
+fsq-59e4f635947c057844f5570e|Etnavita Fıtness Salonu||bulunamadi|||Ad çıkmadı.
+spor-salonu-ov-7531e5326d6840e89023b3c06dce6356|Exclusive GYM|5065344147|acik|fitness||||Mix Yaşam Merkezi, Alpaslan, Aşık Veysel Blv.||E
+fsq-512dbce4e4b0ea531d633bff|Fimaj Residense Spor Salonu||kurum_ici|kurum_ici||Apart otel içinde (Fimaj Residence).
+spor-salonu-ov-d47a8b18d4fb445cab0d690f0df8cb0d|Fit Peak Gym|5525261938|acik|fitness|||+https://www.fitpeakgymtraining.com/|Köşk, Köşk Cd. Dolmabahçe Konağı No:72/A|Mo-Sa 09:00-22:00;Su off|E
+fsq-601d3d42aead554c9a36987d|Fitness Figt||acik|dovus,fitness|FİTNESS FİGHT|5301323877||Gesi Fatih, Alparslan Türkeş Blv. 68/A|Mo-Sa 09:00-23:30;Su 09:00-20:00
+diger-ov-0ef2defe32fc4f02bbc917c22deb6e2d|Fizyoblu Kayseri Pilates Salonu|5540235453|acik|pilates||||Yıldırım Beyazıt, Uzay Cd. 26/A|Mo-Tu 09:00-22:00;We 09:00-21:30;Th-Fr 09:00-22:00;Sa 09:00-21:00;Su off|E||Sitesi (www.fizyoblu.com) 18.12.2026 kontrolünde açılmadı.
+spor-salonu-ov-1a5f172b13434fdf8870586770f418a0|Flex Fitness Center|5530539501|acik|fitness||||Alpaslan, Ünal Sk.|Mo-Sa 08:00-23:00;Su 12:00-19:00||https://www.instagram.com/flexfitnesstagram|Sitesi (www.flexfitnesscenter.net) 18.12.2026 kontrolünde açılmadı.
+spor-salonu-ov-8d05a9ee4b4048ef892edff62580a7fe|Golden Fight Club and Fitness Center|3523203912|acik|dovus||||Gülük, İnönü Blv. No:22|Mo-Su 10:00-23:00|||Sitesi (www.altunspor.com) 18.12.2026 kontrolünde açılmadı.
+fsq-560ff665498e10de66766a4d|golden tower  c fitness||bulunamadi|||Ad çıkmadı.
+fsq-560ff6cf498e7627c8b4172a|golden towers c fitness||bulunamadi|||Ad çıkmadı.
+fsq-52ec1fcc498eb86f3a4fc7a7|Gönül Konağı Spor Salonu||bulunamadi|||Ad çıkmadı.
+spor-salonu-ov-7352c0ca57aa40f693d864067388377a|Gron Fitness|5303804766|acik|fitness|||+https://gron.fit/|Köşk, Alyanak Sk. Başkent Premium Sit No:4/A A-B Blok|Mo-Th 07:00-23:00;Fr-Su off|E
+spor-salonu-ov-4f58624aa3d6406eb1fe4fe4187e21cc|Güçyetmez Fitness Center|5077945603|kapali|fitness||
+fsq-63f4faad3504f55c4992dd26|Gym||kurum_ici|kurum_ici||Otel içinde (Radisson Blu Mount Erciyes).
+fsq-533fb6a6498e85909a24c341|Hançer Spor Merkezi||acik|dovus,fitness|HANÇER SPOR MERKEZİ|5398148188||30 Ağustos, Osman Kavuncu Blv.|Mo-Sa 10:00-22:30;Su 09:00-17:00
+spor-salonu-ov-7a33c87242f84a48afb3a45321e07818|İldem Sport Line Fitness|5538103320|bulunamadi|||Ad ve telefonla çıkmadı; aynı telefon kapalı Spor Line Fitness Fight Club'a ait.
+fsq-5aa7e6e267e5f218909f5001|İyc Spor Kompleksi||acik|spor_tesisi|İYC Kayseri Spor Merkezi|5412313867|+https://www.iycspormerkezi.com/|Köşk, Aşık Veysel Blv. No:36|Mo-Th 07:00-22:30;Fr off;Sa-Su 07:00-22:30|E
+diger-ov-7bcf24a1c1c740eca9faf6eba415fc02|K Pilates & Fizyoterapi|5373037269|acik|pilates||||Yıldırım Beyazıt Mah. Olgunlar caddesi, Yeşim Sk. No:60C|Mo-Sa 08:00-23:00;Su off
+diger-ov-45a1d59819a146d7b82c166b9bcb3ef7|Kadir Has Olimpik Yuzme Havuzu|3523224430|acik|yuzme||3523324432||Esentepe, Faik Sk.|Mo off;Tu-Fr 07:30-21:30;Sa 19:30-21:30;Su 09:30-21:30|E
+diger-ov-587d6b0c66b643548fef22254051f6cd|Karuna Yoga|5454736117|kapali|yoga||Google'da 'Kayseri Karuna Yoga'.
+fsq-6a43ca07e5df9c028f24db50|Kask||acik|fitness||5445190538|+https://www.kaskakademi.com/|Migall AVM, Yıldırım Beyazıt, Sivas Blv. No:228|Mo-Su 09:00-23:00|E
+fsq-51964ea3498e783005a4dd7b|Kaymet Fitness Center||bulunamadi|||Ad çıkmadı.
+fsq-5d3da7b83dd49f00084bdc3a|Kayseri Province||bulunamadi|||Adsız ya da çok genel kayıt, eşleşme yok.
+fsq-54da1a11498efd75f44ea948|Köşk Kışla Fitness Center||bulunamadi|||Ad çıkmadı.
+diger-w882708183|Köşk Mahallesi Sosyal Yaşam Merkezi||acik|fitness|||+https://www.kayseri.bel.tr/projelerimiz/kosk-mahallesi-sosyal-yasam-merkezi||Mo-Sa 08:30-22:00;Su off|E
+diger-ov-66e0c6040020474e8dec3cc7680f1433|Lagos Sport Center|5548676158|acik|fitness||||Yıldırım Beyazıt, Asiller Sk. No:36|Mo-Su 08:00-22:30|E
+fsq-56e16c41498e32a346273ede|Locca Fitness Center & Personal Training||bulunamadi|||Ad çıkmadı.
+spor-salonu-ov-b3ed53dbcacc4f49bc347878e3720e7d|Locca Gym Fitness Center|3522909909|bulunamadi|||Ad ve telefonla çıkmadı.
+fsq-522f31a111d2c1d99ad9e909|Melikgazi Belediyesi Kültür ve Spor Kompleksi||acik|spor_tesisi|Kültür Ve Spor Kompleksi|||||E
+fsq-548fed08498e020701924df4|melikgazi belediyesi mimsin spor salonu||bulunamadi|||Ad çıkmadı.
+fsq-5447b753498e78a9fe2fd19e|Melikgazi Fitness Center||bulunamadi|||Ad çıkmadı.
+fsq-524edb9c11d2c0d0565ab656|Melikgazi Spor Salonu||bulunamadi|||Ad çıkmadı.
+fsq-5da5cd0439495c0008050fcb|Mihabodytec ( Takeform)||acik|ems|Mihabody-TakeForm|||Yıldırım Beyazıt, Kumluca Sk. No:9|Mo-Sa 09:00-22:00;Su off
+diger-ov-40822ab84643420092312c0e2065fe6a|Moon Pilates Studio|5055792020|acik|pilates||||Ziraat Bakasi yanı, Alpaslan, Aşık Veysel Blv. No:21D|Mo-Sa 09:00-21:00;Su off|E||Sitesi (moonpilatesstudio.com) 18.12.2026 kontrolünde açılmadı.
+fsq-59cd2220840fc22cb16cc2c7|Moon Pilates Studio|5050666676|kopya|||>diger-ov-40822ab84643420092312c0e2065fe6a Moon Pilates Studio.
+fsq-654e731dda93fb6a8c27939e|Musa Nar||bulunamadi|||Ad çıkmadı.
+diger-ov-7e118b64b64b414e8de95f9a245686af|Nuba Spor Ve YaŞAm Merkezİ|5385600616|acik|yuzme|||||Mo-Su 00:00-24:00|E
+spor-salonu-ov-ec9c65f22f1b4b7ab2d72242a23f44fd|Ömür Fitness Center -Köşk Şub.|5077680009|bulunamadi|||Kesin değil: aynı telefonla Google'da Ömür Fitness Talas Şubesi çıkıyor (3,9 km, Talas); Köşk şubesi çıkmadı.
+spor-salonu-ov-771662b7f6f34ad08384fd47f0366e47|Ömür Fitness-Havuz Center İldem Şube|5077680009|bulunamadi|||Ad ve telefonla çıkmadı; birden çok Ömür Fitness şubesi var.
+spor-salonu-ov-e4e0808678754a1f8c681f706426cba0|Performans Gym Crossfitness|5071985020|acik|crossfit|||||Mo-Fr 08:00-23:00;Sa-Su 08:00-19:00
+diger-ov-88d17b897e304cc7965f8f289e2df0b5|Planet Sports & Health Club|3522244342|acik|pt_studyo||||3 Melikgazi Melikgazi Mahallesi sivas bulvarı, İpeksaray AVM no:182|Mo-Fr 07:00-23:00;Sa 07:00-22:00;Su 10:00-22:00|E||Sitesi (www.planetsportshealth.com) 18.12.2026 kontrolünde açılmadı.|pt=1
+fsq-551ec6f5498e78a7258d16e4|Raddison Blu Hotel Health Club Spa|5458588276|kurum_ici|kurum_ici||Otel içinde (Radisson Blu Kayseri).
+fsq-59b02c08356b490aa634a458|Rehber 6 Sitesi Spor Salonu||kurum_ici|kurum_ici||Site/konut içinde (Rehber 6 Sitesi).
+fsq-6186bccb5492e50c170ff4a4|Rex Personel Trainer||kapali|pt_studyo||Google'da 'Rex gym Fitness & fihgt club'.
+diger-ov-3bed7eeab47549acb9bbb61a98b9f0c6|Sante Fit Private Training|5461383881|acik|fitness||||Erenköy, 1439. No: No:27|Mo-Su 07:00-24:00||https://www.instagram.com/santefitprivatetraining
+fsq-54156660498e2ddcc3156db1|Şeker Türk Telekom Fitness Salonu||bulunamadi|||Ad çıkmadı.
+diger-ov-1b835f6b784040b29b75f438b652af66|SO3|5539573738|acik|pt_studyo||||Yıldırım Beyazıt, Aşık Veysel Blv. No:69/4|Mo-Sa 06:00-24:00;Su off||||pt=1
+diger-ov-364d60fcaf8f421395fb33eb51254ea6|Soho Pilates Studio|5061379189|acik|pilates|SOHO Studio Pilates|5059221524|+https://studiossoho.com/|Yıldırım Beyazıt, Şenköşe Cd. No:189 D:B|Mo-Fr 09:00-22:00;Sa 10:00-17:00;Su off|E
+fsq-5aab954a47f8760742ad1b36|Spor Artı||acik|fitness||5523861538||Özlem apartmanı, Yıldırım Beyazıt, Tuğlaocakları Sk. altı|Mo-Fr 07:00-22:00;Sa 07:00-20:00;Su off|E
+fsq-58627828ea1c0d03326fee02|Spor Line Fitness||kapali|dovus||Google'da 'SPOR LİNE FİTNESS FIGHT CLUB'.
+spor-salonu-w856049619|Spor salonu||bulunamadi|||Adsız ya da çok genel kayıt, eşleşme yok.
+fsq-598ab7c8d7627e50d5e16746|Sporline Fitness Center||bulunamadi|||Ad çıkmadı.
+fsq-564cbae9498ea79b677632b0|Suat Altın Fitness Center||bulunamadi|||Ad çıkmadı.
+fsq-54e61e18498ef77497159e54|Talas Park Residence Fitness Center||bulunamadi|||Ad çıkmadı.
+fsq-58028e7338fa902d82b6d03e|The Kayseri Forum Residences Fitness Center||kurum_ici|kurum_ici||Site/konut içinde (The Kayseri Forum Residences).
+diger-w856324024|Tınaztepe Sosyal Tesisleri||acik|fitness||||Tınaztepe, 9. Sk. No:1|Mo-Fr 08:00-22:00;Sa 09:00-21:30;Su off|E
+fsq-58bc6a8b8927fd6926fd8ce8|Toki Spor Line Fitness & Fight Club||kopya|||>fsq-58627828ea1c0d03326fee02 Spor Line Fitness Fight Club (Google'da kapalı).
+diger-ov-43aebe7e6864499fa9dde9af92c837d9|Tuğçe Berk Çay Bağları||acik|pilates|Tuğçe Berk Pilates Stüdyo - Çay Bağları|5077878738|+https://tugceberkpilates.com/|Yıldırım Beyazıt, Şehit Üsteğmen Mustafa Şimşek Blv No:138B|Mo-Su 09:00-23:00
+fsq-5bcc7777e65d0c0039289e9f|VETAFİT SPORTS||bulunamadi|||Ad çıkmadı.
+fsq-66fbec7e125eaa532eb57b1c|Way Fit||acik|fitness||||Erenköy, Komando Cd. No:5
+fsq-51128db9e4b069896a1a1881|Yeni Demir Spor & Body Building||acik|fitness||5453041163||Kılıçaslan, Sivas Blv. No:44|Mo-Fr 10:00-23:00;Sa 11:00-22:00;Su 13:00-17:00|H
+fsq-613b73db9e58126f71d00837|Your Gym||acik|fitness||3522353638||Gültepe, Aytac Sokak No:5|Mo-Fr 09:00-23:00;Sa 08:00-23:00;Su 10:00-16:00

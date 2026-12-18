@@ -1,0 +1,53 @@
+0|B|not=Ad çıkmadı.
+5|B|not=Ad çıkmadı.
+7|B|not=Ad çıkmadı.
+9|B|not=Ad çıkmadı.
+10|B|not=Ad çıkmadı.
+14|B|not=Ad çıkmadı.
+22|B|not=Ad çıkmadı.
+23|B|not=Ad çıkmadı.
+24|B|not=Ad çıkmadı.
+35|B|not=Ad çıkmadı.
+37|B|not=Ad çıkmadı.
+40|B|not=Ad çıkmadı.
+44|B|not=Ad çıkmadı.
+45|B|not=Ad çıkmadı.
+49|B|not=Ad çıkmadı.
+59|B|not=Ad çıkmadı.
+65|B|not=Ad çıkmadı.
+66|B|not=Ad çıkmadı.
+67|B|not=Ad çıkmadı.
+36|B|not=Adsız ya da çok genel kayıt, eşleşme yok.
+64|B|not=Adsız ya da çok genel kayıt, eşleşme yok.
+51|B|not=Kesin değil: aynı telefonla Google'da Ömür Fitness Talas Şubesi çıkıyor (3,9 km, Talas); Köşk şubesi çıkmadı.
+52|B|not=Ad ve telefonla çıkmadı; birden çok Ömür Fitness şubesi var.
+2|I|not=Site/konut içinde (Altın Towers).
+16|I|not=Apart otel içinde (Fimaj Residence).
+56|I|not=Site/konut içinde (Rehber 6 Sitesi).
+68|I|not=Site/konut içinde (The Kayseri Forum Residences).
+27|I|not=Otel içinde (Radisson Blu Mount Erciyes).
+55|I|not=Otel içinde (Radisson Blu Kayseri).
+3|B|not=Ad çıkmadı; aynı adlı salon 8,5 km ötede (Kocasinan Osmangazi).
+4|B|not=Ad ve telefonla çıkmadı; aynı adlı salon 8 km ötede.
+12|S|not=Dağcılık / kış sporları kulübü.
+13|A|ad=G|tur=spor_tesisi
+18|A|ad=G|tur=dovus,fitness
+28|A|ad=G|tur=dovus,fitness|ger=aynı ad, ilçede tek
+29|B|not=Ad ve telefonla çıkmadı; aynı telefon kapalı Spor Line Fitness Fight Club'a ait.
+63|KP|c=0
+70|O|ana=63|not=Spor Line Fitness Fight Club (Google'da kapalı).
+30|A|ad=G|tur=spor_tesisi|c=1
+33|KP|c=0
+41|B|not=Ad ve telefonla çıkmadı.
+42|A|ad=G|tur=spor_tesisi|c=0
+43|B|not=Ad çıkmadı.
+46|A|ad=G|tur=ems|c=0
+48|O|ana=47|not=Moon Pilates Studio.
+57|KP|c=0
+61|A|ad=G|tur=pilates|ger=aynı ad, ilçede tek
+71|A|ad=G|tur=pilates|c=0|ger=aynı ad (Çay Bağları şubesi)
+72|B|not=Ad çıkmadı.
+73|A|ad=G|ger=aynı ad, ilçede tek
+17|A|web=G
+25|A|web=G
+32|A|tur=yuzme
