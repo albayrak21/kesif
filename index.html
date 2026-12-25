@@ -2286,7 +2286,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     })
       .finally(() => clearTimeout(sayac_));
   }
-  // Mekan başına satır döndüren fonksiyonlar (sayımlar, eklenme tarihleri) 1000 satırı aşabilir: sayfa sayfa okunur.
+  // Mekan başına satır döndüren fonksiyonlar (sayımlar) 1000 satırı aşabilir: sayfa sayfa okunur.
   function rpcHepsi(ad) {
     const { url, anahtar } = AYAR.veritabani;
     const iptal = new AbortController();
@@ -2297,10 +2297,9 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       body: '{}',
     }), ad).finally(() => clearTimeout(sayac_));
   }
-  // durum: 'bos' | 'yukleniyor' | 'tamam' | 'hata'. Veriler bayatlayınca (favori 30 sn, eklenme 5 dk) Keşfet açılırken yenilenir.
+  // durum: 'bos' | 'yukleniyor' | 'tamam' | 'hata'. Veriler bayatlayınca (30 sn) Keşfet açılırken yenilenir.
   const sayac = {
     favori: { harita: null, zaman: 0, durum: 'bos', tekrar: false, omur: 30000, rpc: 'favori_sayilari', alan: 'sayi', donustur: x => Number(x.sayi) || 0 },
-    eklenme: { harita: null, zaman: 0, durum: 'bos', tekrar: false, omur: 300000, rpc: 'mekan_eklenme', alan: 'eklenme', donustur: x => Date.parse(x.eklenme) },
     // Puan özeti: { sayi, ort, dagilim: [1..5 yıldız sayıları] }. Geldiğinde liste yeniden sıralanır.
     puan: { harita: null, zaman: 0, durum: 'bos', tekrar: false, omur: 30000, rpc: 'puan_ozet', alan: 'sayi',
       donustur: x => ({ sayi: Number(x.sayi) || 0, ort: Number(x.ortalama) || 0, dagilim: Array.isArray(x.dagilim) ? x.dagilim.map(n => Number(n) || 0) : [0, 0, 0, 0, 0] }),
@@ -2324,6 +2323,31 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     if (s.tekrar) { s.tekrar = false; sayacGetir(s, true); return; }
     if (s.sonra) s.sonra();
     else if (durum.sekme === 'kesfet') kesfetCiz();
+  }
+
+  // Son eklenenler: seçili il ve kategorinin en son eklenen 1000 kaydı (kimlik → an). Seçim değişince o seçim için ayrıca istenir,
+  // 5 dk önbellekte kalır. Hata olursa aynı seçim için 30 sn sonra yeniden denenir.
+  const eklenme = new Map();
+  function eklenmeGetir() {
+    const il = durum.il, kat = durum.kategori === TUMU ? null : durum.kategori;
+    const anahtar = `${il}|${kat || ''}`;
+    let k = eklenme.get(anahtar);
+    if (!k) eklenme.set(anahtar, k = { harita: null, zaman: 0, durum: 'bos' });
+    if (k.durum === 'yukleniyor' || (k.durum !== 'bos' && Date.now() - k.zaman < (k.durum === 'hata' ? 30000 : 300000))) return k;
+    if (!AYAR.veritabani) { k.durum = 'hata'; k.zaman = Date.now(); return k; }
+    k.durum = 'yukleniyor';
+    // İlk istek soğuk önbellekte zaman aşımına uğrayabilir; bir kez yeniden denenir.
+    const iste = () => rpc('mekan_eklenme_son', { p_il: il, p_kategori: kat });
+    iste().catch(() => new Promise(r => setTimeout(r, 1500)).then(iste)).then(async r => {
+      const yeni = new Map((Array.isArray(r) ? r : []).map(x => [x.mekan_id, Date.parse(x.eklenme)]));
+      // Kayıtlar ayrıca yüklenir: haritadaki liste yalnız ilk sayfayı içerir, yeni eklenenler orada olmayabilir.
+      await kimlikleriYukle([...yeni.keys()]);
+      if (yeni.size && ![...yeni.keys()].some(id => bolge.dizin.has(id))) throw new Error('yeni kayıtlar yüklenemedi');
+      k.harita = yeni;
+      k.durum = 'tamam';
+    }).catch(h => { console.warn('Eklenme tarihleri alınamadı:', h); k.durum = 'hata'; })
+      .finally(() => { k.zaman = Date.now(); if (durum.sekme === 'kesfet' && !kesfetAlt) kesfetCiz(); });
+    return k;
   }
 
   /* ---------- puanlar ---------- */
@@ -5365,7 +5389,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     hesapDugmesiYaz();
     $('#panelUygula').textContent = s === 'kesfet' ? 'Keşfet\'e dön' : 'Sonuçları göster';
     if (s === 'kesfet') {
-      sayacGetir(sayac.favori); sayacGetir(sayac.eklenme); sayacGetir(sayac.puan);
+      sayacGetir(sayac.favori); sayacGetir(sayac.puan);
       kesfetCiz();
     } else if (s === 'sayfam') {
       sayfamCiz();
@@ -5498,18 +5522,22 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     }
 
     // Son eklenenler
-    const es = sayac.eklenme;
+    const es = eklenmeGetir();
     let yeniGovde;
     if (!es.harita) {
       yeniGovde = el('p', { class: 'raf-bos', text: es.durum === 'hata' ? 'Eklenme tarihleri şu an alınamadı. Sayfayı yenileyip yeniden dene.' : 'Yükleniyor…' });
     } else {
-      const sirali = uyan.filter(m => Number.isFinite(es.harita.get(m.id)))
+      // Seçim (kategori, ilçe ya da taranan alan, filtreler) haritadaki listeye değil, en yeni kayıtların kendisine uygulanır.
+      const sirali = [...es.harita.keys()].map(id => bolge.dizin.get(id)).filter(m => m && m.il === durum.il
+        && (durum.kategori === TUMU || kategoride(m, durum.kategori))
+        && (durum.alan ? alanda(m) : durum.ilce === TUM || m.ilce === durum.ilce)
+        && degerlendir(m, durum.secimler).sonuc === 'uyar')
         .sort((a, b) => es.harita.get(b.id) - es.harita.get(a.id) || a.ad.localeCompare(b.ad, TR));
       yeniGovde = sirali.length
         ? [el('ol', { class: 'satirlar' }, sirali.slice(0, rafSiniri.yeni).map(m => satir(m, levhaSol(kategoriHarfi(m.kategori), 'harf'),
           el('span', { class: 'olcu', title: 'Keşif\'e eklendiği gün' }, el('span', { class: 'gorunmez', text: 'Eklendi: ' }), kisaTarih(es.harita.get(m.id))), 'yeni'))),
         sirali.length > rafSiniri.yeni ? dahaDugmesi('yeni', sirali.length - rafSiniri.yeni) : null]
-        : el('p', { class: 'raf-bos', text: 'Bu seçimde kayıt yok.' });
+        : el('p', { class: 'raf-bos', text: 'Bu seçimde yeni eklenen yer yok.' });
     }
 
     // En yüksek puanlılar: ağırlıklı puana göre (en az bir puanı olanlar)
