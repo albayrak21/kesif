@@ -1,0 +1,198 @@
+[
+ {
+  "neden": "birakildi",
+  "id": "wd-q1572431",
+  "telefon": "+90 216 553 11 19",
+  "ad": "Şemsi Paşa Camii",
+  "adres": "Mimar Sinan, Harem Yolu No:6, Üsküdar/İstanbul",
+  "t": "d"
+ },
+ {
+  "neden": "birakildi",
+  "id": "diger-w502752451",
+  "lat": 36.8783544,
+  "lng": 30.6603375,
+  "d": 95,
+  "telefon": "+90 242 228 15 50",
+  "ad": "Antalya Aquarium",
+  "adres": "Arapsuyu, Konyaaltı/Antalya",
+  "t": "d"
+ },
+ {
+  "neden": "birakildi",
+  "id": "kafe-ov-302b0c49a55142228760effa6f528bfc",
+  "lat": 40.133819,
+  "lng": 26.405385,
+  "d": 112,
+  "ad": "Veranda Coffee Company",
+  "adres": "Barbaros, İğdelik Sk. No:21, Çanakkale Merkez/Çanakkale",
+  "t": "c"
+ },
+ {
+  "neden": "birakildi",
+  "id": "diger-r14403717",
+  "lat": 40.7625638,
+  "lng": 29.8999666,
+  "d": 132,
+  "ad": "Seka Park",
+  "adres": "Yenidoğan, Hastane Yolu Sk. No:19, İzmit/Kocaeli",
+  "t": "b"
+ },
+ {
+  "neden": "birakildi",
+  "id": "diger-w1502438540",
+  "lat": 40.1760676,
+  "lng": 29.1721794,
+  "d": 173,
+  "ad": "Cumalıkızık",
+  "adres": "Cumalıkızık, Yıldırım/Bursa",
+  "t": "b"
+ },
+ {
+  "neden": "birakildi",
+  "id": "fsq-5617d3b3498e0fb0b2b7b710",
+  "lat": 40.1803379,
+  "lng": 28.9749934,
+  "d": 554,
+  "telefon": "+90 552 469 00 50",
+  "ad": "Misi Köyü (Gümüştepe)",
+  "adres": "Gümüştepe, çaylar caddesi no:6/b, Ni̇lüfer/Bursa",
+  "t": "b"
+ },
+ {
+  "neden": "birakildi",
+  "id": "fsq-66ae049f949cbd314c3d28c8",
+  "lat": 38.307576,
+  "lng": 26.363706,
+  "d": 942,
+  "ad": "Ilıca Plajı",
+  "adres": "Celal Bayar, 5153. Sk. No:6, Çeşme/İzmir",
+  "t": "b"
+ },
+ {
+  "neden": "birakildi",
+  "id": "diger-ov-85b565b061054f4f9627ea249f852532",
+  "lat": 36.2506691,
+  "lng": 30.4071404,
+  "d": 14010,
+  "telefon": "+90 542 734 37 00",
+  "ad": "Korsan Koyu",
+  "adres": "korsan koyu karaöz, Mavikent, Kumluca/Antalya",
+  "t": "b"
+ },
+ {
+  "neden": "birakildi",
+  "id": "fsq-52506f8f11d2d9765b51c090",
+  "lat": 37.2336329,
+  "lng": 35.0148912,
+  "d": 3307,
+  "ad": "Kapıkaya Kanyonu",
+  "adres": "Kapıkaya, Karaisalı/Adana",
+  "t": "b"
+ },
+ {
+  "neden": "birakildi",
+  "id": "diger-w1235214148",
+  "lat": 41.730203,
+  "lng": 27.216086,
+  "d": 1078,
+  "telefon": "+90 288 214 11 21",
+  "ad": "Kırklareli Atatürk Evi",
+  "adres": "Karakaş, Kırklareli Merkez/Kırklareli",
+  "t": "a"
+ },
+ {
+  "neden": "celisen",
+  "a": {
+   "google": true,
+   "lat": 41.0321309,
+   "lng": 28.9761129,
+   "kaynak": [
+    "https://goturkiye.com/isparta/see"
+   ],
+   "p": {},
+   "telefon": "+90 212 377 42 00",
+   "web": "https://saltonline.org/",
+   "adres": "Asmalı Mescit, İstiklal Cd. No:136, Beyoğlu/İstanbul",
+   "id": "diger-n6968819062",
+   "tur": "d"
+  },
+  "b": {
+   "google": true,
+   "lat": 41.0239214,
+   "lng": 28.9734887,
+   "kaynak": [
+    "https://wanderlog.com/list/geoCategory/1588968/top-things-to-do-and-attractions-in-isparta"
+   ],
+   "p": {
+    "giris": "ucretsiz",
+    "ulasim": "Salt Beyoğlu İstiklal'de kısa yürüme mesafesinde",
+    "one_cikan": "Osmanlı Bankası Müzesi, araştırma kütüphanesi",
+    "kurulus": "2011"
+   },
+   "telefon": "+90 212 334 22 00",
+   "web": "https://saltonline.org/",
+   "adres": "Arap Cami, Bankalar Cd. No:11, Beyoğlu/İstanbul",
+   "id": "diger-n6968819062",
+   "tur": "c"
+  }
+ },
+ {
+  "neden": "celisen",
+  "a": {
+   "google": true,
+   "lat": 36.9927114,
+   "lng": 35.3490912,
+   "kaynak": [
+    "https://yemek.com/adanada-en-iyi-kokorec-nerede-yenir/"
+   ],
+   "p": {},
+   "telefon": "+90 543 844 60 77",
+   "adres": "Sinanpaşa, Yüreğir/Adana",
+   "id": "restoran-ov-97beab34d7b04a6d8fac9d6899dc80e4",
+   "tur": "d"
+  },
+  "b": {
+   "google": true,
+   "lat": 37.0084314,
+   "lng": 35.3588465,
+   "kaynak": [
+    "https://yemek.com/adanada-en-iyi-kokorec-nerede-yenir/"
+   ],
+   "p": {},
+   "telefon": "+90 544 427 78 05",
+   "adres": "Enver kurttepeli Anadolu lisesi önü, Serinevler, Mustafa Kemal Paşa Blv., Yüreğir/Adana",
+   "id": "restoran-ov-97beab34d7b04a6d8fac9d6899dc80e4",
+   "tur": "a"
+  }
+ },
+ {
+  "neden": "celisen",
+  "a": {
+   "google": true,
+   "lat": 36.997567,
+   "lng": 35.325273,
+   "kaynak": [
+    "https://en.wikivoyage.org/wiki/Adana"
+   ],
+   "p": {},
+   "telefon": "+90 506 487 38 89",
+   "web": "https://www.yenisauna.com.tr/",
+   "adres": "Tekelioğlu Apt, Reşatbey, . Sk., Seyhan/Adana",
+   "id": "diger-ov-95ce53ea745048f58adb818f15a0c91f",
+   "tur": "b"
+  },
+  "b": {
+   "google": true,
+   "lat": 37.0007779,
+   "lng": 35.3294857,
+   "kaynak": [
+    "https://en.wikivoyage.org/wiki/Adana"
+   ],
+   "p": {},
+   "adres": "Cemalpaşa, . Sk. No:25, Seyhan/Adana",
+   "id": "diger-ov-95ce53ea745048f58adb818f15a0c91f",
+   "tur": "a"
+  }
+ }
+]
