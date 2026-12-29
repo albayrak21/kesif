@@ -4939,5 +4939,140 @@
 "yeni_kayit": null,
 "konum_d": null,
 "tel_d": null
+},
+{
+"id": "oneri2-8817",
+"satir": 8817,
+"ad": "Batman Müzesi",
+"google": "Batman Müzesi",
+"il": "Batman",
+"kategori": "kultur",
+"liste": 9,
+"gecici_kapali": false,
+"lat": 37.8992015,
+"lng": 41.1413109,
+"telefon": "(0488) 214 10 51",
+"adres": "Belde, 72070 Batman Merkez/Batman",
+"saat": "Salı08:00–17:00 ; Çarşamba08:00–17:00 ; Perşembe08:00–17:00 ; Cuma(Yılbaşı)08:00–17:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–17:00 ; Pazar08:00–17:00 ; PazartesiKapalı",
+"benzer": [
+[
+"Batman Arkeoloji Müzesi",
+"kultur",
+42
+]
+],
+"neden": "bizde benzer adlı kayıt var, muhtemelen aynı yer"
+},
+{
+"id": "oneri2-5423",
+"satir": 5423,
+"ad": "Borabay Gölü Tabiat Parkı",
+"google": "Boraboy Gölü Tabiat Parkı",
+"il": "Amasya",
+"kategori": "park_doga",
+"liste": 8,
+"gecici_kapali": false,
+"lat": 40.8048217,
+"lng": 36.1588478,
+"telefon": "(0358) 345 50 51",
+"adres": "Yakakent, Boraboy Yolu, 05800 Boraboy/Taşova/Amasya",
+"benzer": [
+[
+"Borabay Gölü Tabiat Parkı ve Kamp Alanı",
+"park_doga",
+100
+]
+],
+"neden": "bizde benzer adlı kayıt var, muhtemelen aynı yer"
+},
+{
+"id": "oneri2-11240",
+"satir": 11240,
+"ad": "Emir Bayındır Kümbeti",
+"google": "Emir Bayındır Kümbeti",
+"il": "Bitlis",
+"kategori": "tarihi",
+"liste": 8,
+"gecici_kapali": false,
+"lat": 38.747208,
+"lng": 42.4590079,
+"adres": "Haraba Şehir, Orta Sk. No:10, 13400 Ahlat/Bitlis",
+"benzer": [
+[
+"Emir Bayındır Camii ve Kümbeti",
+"ibadet",
+11
+]
+],
+"neden": "bizde benzer adlı kayıt var, muhtemelen aynı yer"
+},
+{
+"id": "oneri2-5235",
+"satir": 5235,
+"ad": "Kargı Yaylası",
+"google": "Kargı Yaylası",
+"il": "Çorum",
+"kategori": "park_doga",
+"liste": 6,
+"gecici_kapali": false,
+"lat": 41.2102773,
+"lng": 34.5168127,
+"adres": "Kargı Yaylası, 19900 Kargı/Çorum",
+"benzer": [
+[
+"Çorum Kargı Yaylası",
+"kultur",
+826
+]
+],
+"neden": "bizde benzer adlı kayıt var, muhtemelen aynı yer"
+},
+{
+"id": "oneri2-1136",
+"satir": 1136,
+"ad": "Selimiye Camii",
+"google": "Selimiye Cami",
+"il": "Konya",
+"kategori": "ibadet",
+"liste": 5,
+"gecici_kapali": false,
+"lat": 37.870114,
+"lng": 32.5237225,
+"adres": "Civar Mah. Aslanlı Kışla Cad., Karatay Merkez, Karatay, Konya",
+"benzer": [
+[
+"Konya Selimiye Camii Ve Mevlana Müzesi",
+"ibadet",
+1751
+]
+],
+"neden": "bizde benzer adlı kayıt var, muhtemelen aynı yer"
+},
+{
+"id": "oneri2-7502",
+"satir": 7502,
+"ad": "Çayönü Ören Yeri",
+"google": "Çayönü Neolitik Yerleşke",
+"il": "Diyarbakır",
+"kategori": "tarihi",
+"liste": 5,
+"gecici_kapali": false,
+"lat": 38.2176908,
+"lng": 39.7256972,
+"adres": "Hilar, 21950 Ergani/Diyarbakır",
+"saat": "Çarşamba08:00–18:00 ; Perşembe08:00–18:00 ; Cuma(Yılbaşı)08:00–18:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–18:00 ; Pazar08:00–18:00 ; Pazartesi08:00–18:00 ; Salı08:00–18:00",
+"benzer": [
+[
+"Hilar Köyü / Çayönü / Diyarbakır",
+"park_doga",
+567
+],
+[
+"Çayönü Kazı Evi",
+"kultur",
+2107
+]
+],
+"neden": "bizde benzer adlı kayıt var, muhtemelen aynı yer"
 }
 ]

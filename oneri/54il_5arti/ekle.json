@@ -650,28 +650,6 @@
 ]
 },
 {
-"id": "oneri2-8817",
-"satir": 8817,
-"ad": "Batman Müzesi",
-"google": "Batman Müzesi",
-"il": "Batman",
-"kategori": "kultur",
-"liste": 9,
-"gecici_kapali": false,
-"lat": 37.8992015,
-"lng": 41.1413109,
-"telefon": "(0488) 214 10 51",
-"adres": "Belde, 72070 Batman Merkez/Batman",
-"saat": "Salı08:00–17:00 ; Çarşamba08:00–17:00 ; Perşembe08:00–17:00 ; Cuma(Yılbaşı)08:00–17:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–17:00 ; Pazar08:00–17:00 ; PazartesiKapalı",
-"benzer": [
-[
-"Batman Arkeoloji Müzesi",
-"kultur",
-42
-]
-]
-},
-{
 "id": "oneri2-9017",
 "satir": 9017,
 "ad": "Cudi Dağı",
@@ -862,27 +840,6 @@
 "saat": "Salı24 saat açık ; Çarşamba24 saat açık ; Perşembe24 saat açık ; Cuma(Yılbaşı)24 saat açık Çalışma saatleri farklı olabilir ; Cumartesi24 saat açık ; Pazar24 saat açık ; Pazartesi24 saat açık"
 },
 {
-"id": "oneri2-5423",
-"satir": 5423,
-"ad": "Borabay Gölü Tabiat Parkı",
-"google": "Boraboy Gölü Tabiat Parkı",
-"il": "Amasya",
-"kategori": "park_doga",
-"liste": 8,
-"gecici_kapali": false,
-"lat": 40.8048217,
-"lng": 36.1588478,
-"telefon": "(0358) 345 50 51",
-"adres": "Yakakent, Boraboy Yolu, 05800 Boraboy/Taşova/Amasya",
-"benzer": [
-[
-"Borabay Gölü Tabiat Parkı ve Kamp Alanı",
-"park_doga",
-100
-]
-]
-},
-{
 "id": "oneri2-6089",
 "satir": 6089,
 "ad": "Mavi Göl",
@@ -941,26 +898,6 @@
 "Seytan Kalesi'ne bakan seyir platformu.",
 "park_doga",
 807
-]
-]
-},
-{
-"id": "oneri2-11240",
-"satir": 11240,
-"ad": "Emir Bayındır Kümbeti",
-"google": "Emir Bayındır Kümbeti",
-"il": "Bitlis",
-"kategori": "tarihi",
-"liste": 8,
-"gecici_kapali": false,
-"lat": 38.747208,
-"lng": 42.4590079,
-"adres": "Haraba Şehir, Orta Sk. No:10, 13400 Ahlat/Bitlis",
-"benzer": [
-[
-"Emir Bayındır Camii ve Kümbeti",
-"ibadet",
-11
 ]
 ]
 },
@@ -1693,26 +1630,6 @@
 "web": "https://www.kulturportali.gov.tr/turkiye/corum/gezilecekyer/bogazkoy-muzesi"
 },
 {
-"id": "oneri2-5235",
-"satir": 5235,
-"ad": "Kargı Yaylası",
-"google": "Kargı Yaylası",
-"il": "Çorum",
-"kategori": "park_doga",
-"liste": 6,
-"gecici_kapali": false,
-"lat": 41.2102773,
-"lng": 34.5168127,
-"adres": "Kargı Yaylası, 19900 Kargı/Çorum",
-"benzer": [
-[
-"Çorum Kargı Yaylası",
-"kultur",
-826
-]
-]
-},
-{
 "id": "oneri2-6097",
 "satir": 6097,
 "ad": "Sis Dağı Yaylası",
@@ -1986,26 +1903,6 @@
 "adres": "Davutoğlan, Ankara Nallıhan Yolu, 06920 Nallıhan/Ankara",
 "web": "https://ekotaban.tarimorman.gov.tr/alan/492",
 "saat": "Çarşamba09:00–19:00 ; Perşembe09:00–19:00 ; Cuma(Yılbaşı)09:00–19:00 Çalışma saatleri farklı olabilir ; Cumartesi09:00–20:00 ; Pazar09:00–20:00 ; Pazartesi09:00–19:00 ; Salı09:00–19:00"
-},
-{
-"id": "oneri2-1136",
-"satir": 1136,
-"ad": "Selimiye Camii",
-"google": "Selimiye Cami",
-"il": "Konya",
-"kategori": "ibadet",
-"liste": 5,
-"gecici_kapali": false,
-"lat": 37.870114,
-"lng": 32.5237225,
-"adres": "Civar Mah. Aslanlı Kışla Cad., Karatay Merkez, Karatay, Konya",
-"benzer": [
-[
-"Konya Selimiye Camii Ve Mevlana Müzesi",
-"ibadet",
-1751
-]
-]
 },
 {
 "id": "oneri2-1138",
@@ -2420,32 +2317,6 @@
 "adres": "Demirölçek, 21010 Çınar/Diyarbakır",
 "web": "http://www.zerzevan.org/",
 "saat": "Çarşamba08:00–17:00 ; Perşembe08:00–17:00 ; Cuma(Yılbaşı)08:00–17:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–17:00 ; Pazar08:00–17:00 ; Pazartesi08:00–17:00 ; Salı08:00–17:00"
-},
-{
-"id": "oneri2-7502",
-"satir": 7502,
-"ad": "Çayönü Ören Yeri",
-"google": "Çayönü Neolitik Yerleşke",
-"il": "Diyarbakır",
-"kategori": "tarihi",
-"liste": 5,
-"gecici_kapali": false,
-"lat": 38.2176908,
-"lng": 39.7256972,
-"adres": "Hilar, 21950 Ergani/Diyarbakır",
-"saat": "Çarşamba08:00–18:00 ; Perşembe08:00–18:00 ; Cuma(Yılbaşı)08:00–18:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–18:00 ; Pazar08:00–18:00 ; Pazartesi08:00–18:00 ; Salı08:00–18:00",
-"benzer": [
-[
-"Hilar Köyü / Çayönü / Diyarbakır",
-"park_doga",
-567
-],
-[
-"Çayönü Kazı Evi",
-"kultur",
-2107
-]
-]
 },
 {
 "id": "oneri2-7803",
