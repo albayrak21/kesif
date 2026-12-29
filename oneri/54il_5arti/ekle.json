@@ -25,7 +25,19 @@
 "liste": 13,
 "gecici_kapali": false,
 "lat": 40.926094,
-"lng": 40.9537989
+"lng": 40.9537989,
+"benzer": [
+[
+"Zilkale Hotel ve Köy Evi",
+"konaklama",
+591
+],
+[
+"Zilkale Otel",
+"konaklama",
+1267
+]
+]
 },
 {
 "id": "oneri2-6718",
@@ -120,7 +132,14 @@
 "lat": 37.9329143,
 "lng": 38.6084898,
 "adres": "02400 Burmapınar Köyü/Kahta/Kâhta/Adıyaman",
-"web": "https://www.kulturportali.gov.tr/turkiye/adiyaman/gezilecekyer/cendere-koprusu"
+"web": "https://www.kulturportali.gov.tr/turkiye/adiyaman/gezilecekyer/cendere-koprusu",
+"benzer": [
+[
+"Cendere Köprüsü aile mezarligi",
+"diger",
+506
+]
+]
 },
 {
 "id": "oneri2-4158",
@@ -162,7 +181,14 @@
 "gecici_kapali": false,
 "lat": 37.3154432,
 "lng": 40.7389553,
-"adres": "Şar, Çağatay Cd. No:25, 47100 Mardin Merkez/Mardin"
+"adres": "Şar, Çağatay Cd. No:25, 47100 Mardin Merkez/Mardin",
+"benzer": [
+[
+"Mardin Kale Pansiyon",
+"konaklama",
+1114
+]
+]
 },
 {
 "id": "oneri2-8649",
@@ -212,7 +238,14 @@
 "liste": 11,
 "gecici_kapali": false,
 "lat": 39.75967,
-"lng": 43.5736574
+"lng": 43.5736574,
+"benzer": [
+[
+"Balık gölü Plajı",
+"park_doga",
+2556
+]
+]
 },
 {
 "id": "oneri2-2818",
@@ -327,7 +360,14 @@
 "gecici_kapali": false,
 "lat": 39.603651,
 "lng": 39.0362578,
-"adres": "Çarşı, 24400 Kemah/Erzincan"
+"adres": "Çarşı, 24400 Kemah/Erzincan",
+"benzer": [
+[
+"Kemah Kalesi Gizli Geçit",
+"ibadet",
+490
+]
+]
 },
 {
 "id": "oneri2-2311",
@@ -383,7 +423,14 @@
 "gecici_kapali": false,
 "lat": 39.86946,
 "lng": 37.383691,
-"adres": "Tepe, 58760 Hafik/Sivas"
+"adres": "Tepe, 58760 Hafik/Sivas",
+"benzer": [
+[
+"Hafik Gölü Torunoğlu Çiftliği",
+"diger",
+1338
+]
+]
 },
 {
 "id": "oneri2-5228",
@@ -425,7 +472,14 @@
 "gecici_kapali": true,
 "lat": 40.317812,
 "lng": 36.5486062,
-"adres": "Semerkant, 60100 Tokat Merkez/Tokat"
+"adres": "Semerkant, 60100 Tokat Merkez/Tokat",
+"benzer": [
+[
+"Tokat Kale Meydan",
+"park_doga",
+445
+]
+]
 },
 {
 "id": "oneri2-5625",
@@ -470,7 +524,24 @@
 "lat": 41.0013889,
 "lng": 39.7207491,
 "adres": "Ortahisar, Burç Sk. No:10, 61030 Trabzon Merkez/Trabzon",
-"saat": "Salı10:00–22:00 ; Çarşamba10:00–22:00 ; Perşembe10:00–22:00 ; Cuma(Yılbaşı)10:00–22:00 Çalışma saatleri farklı olabilir ; Cumartesi10:00–22:00 ; Pazar10:00–22:00 ; Pazartesi10:00–22:00"
+"saat": "Salı10:00–22:00 ; Çarşamba10:00–22:00 ; Perşembe10:00–22:00 ; Cuma(Yılbaşı)10:00–22:00 Çalışma saatleri farklı olabilir ; Cumartesi10:00–22:00 ; Pazar10:00–22:00 ; Pazartesi10:00–22:00",
+"benzer": [
+[
+"Trabzon Kalesi Surları",
+"diger",
+58
+],
+[
+"Trabzon Kalesi Surları",
+"diger",
+164
+],
+[
+"Trabzon Kalesi Surları",
+"diger",
+267
+]
+]
 },
 {
 "id": "oneri2-6721",
@@ -496,7 +567,14 @@
 "gecici_kapali": false,
 "lat": 41.386122,
 "lng": 41.8541061,
-"adres": "Kara Göl, Atanoğlu Merkez, 08490 Atanoğlu/Borçka/Artvin"
+"adres": "Kara Göl, Atanoğlu Merkez, 08490 Atanoğlu/Borçka/Artvin",
+"benzer": [
+[
+"Gök Kamp Borçka Karagöl / Artvin",
+"konaklama",
+119
+]
+]
 },
 {
 "id": "oneri2-7173",
@@ -552,7 +630,24 @@
 "lat": 37.79239,
 "lng": 38.3031749,
 "adres": "02000 Merkez/Adıyaman Merkez/Adıyaman",
-"saat": "Salı08:30–19:00 ; Çarşamba08:30–19:00 ; Perşembe08:30–19:00 ; Cuma(Yılbaşı)08:30–19:00 Çalışma saatleri farklı olabilir ; Cumartesi08:30–19:00 ; Pazar08:30–19:00 ; Pazartesi08:30–19:00"
+"saat": "Salı08:30–19:00 ; Çarşamba08:30–19:00 ; Perşembe08:30–19:00 ; Cuma(Yılbaşı)08:30–19:00 Çalışma saatleri farklı olabilir ; Cumartesi08:30–19:00 ; Pazar08:30–19:00 ; Pazartesi08:30–19:00",
+"benzer": [
+[
+"Perre Durağı",
+"diger",
+119
+],
+[
+"Perre Aqua Park",
+"kultur",
+531
+],
+[
+"Perre Saray Salon",
+"kultur",
+572
+]
+]
 },
 {
 "id": "oneri2-8817",
@@ -567,7 +662,14 @@
 "lng": 41.1413109,
 "telefon": "(0488) 214 10 51",
 "adres": "Belde, 72070 Batman Merkez/Batman",
-"saat": "Salı08:00–17:00 ; Çarşamba08:00–17:00 ; Perşembe08:00–17:00 ; Cuma(Yılbaşı)08:00–17:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–17:00 ; Pazar08:00–17:00 ; PazartesiKapalı"
+"saat": "Salı08:00–17:00 ; Çarşamba08:00–17:00 ; Perşembe08:00–17:00 ; Cuma(Yılbaşı)08:00–17:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–17:00 ; Pazar08:00–17:00 ; PazartesiKapalı",
+"benzer": [
+[
+"Batman Arkeoloji Müzesi",
+"kultur",
+42
+]
+]
 },
 {
 "id": "oneri2-9017",
@@ -594,7 +696,14 @@
 "lat": 36.6993866,
 "lng": 37.1784867,
 "adres": "Oylum, 79000 Kilis Merkez/Kilis",
-"saat": "Salı08:00–17:00 ; Çarşamba08:00–17:00 ; Perşembe08:00–17:00 ; Cuma(Yılbaşı)Kapalı Çalışma saatleri farklı olabilir ; Cumartesi08:00–17:00 ; Pazar08:00–17:00 ; Pazartesi08:00–17:00"
+"saat": "Salı08:00–17:00 ; Çarşamba08:00–17:00 ; Perşembe08:00–17:00 ; Cuma(Yılbaşı)Kapalı Çalışma saatleri farklı olabilir ; Cumartesi08:00–17:00 ; Pazar08:00–17:00 ; Pazartesi08:00–17:00",
+"benzer": [
+[
+"Oylum Höyük Müzesi",
+"kultur",
+412
+]
+]
 },
 {
 "id": "oneri2-9979",
@@ -701,7 +810,14 @@
 "liste": 8,
 "gecici_kapali": false,
 "lat": 37.439586,
-"lng": 33.164415
+"lng": 33.164415,
+"benzer": [
+[
+"Madenşehri Mahallesi Camii",
+"ibadet",
+49
+]
+]
 },
 {
 "id": "oneri2-3539",
@@ -757,7 +873,14 @@
 "lat": 40.8048217,
 "lng": 36.1588478,
 "telefon": "(0358) 345 50 51",
-"adres": "Yakakent, Boraboy Yolu, 05800 Boraboy/Taşova/Amasya"
+"adres": "Yakakent, Boraboy Yolu, 05800 Boraboy/Taşova/Amasya",
+"benzer": [
+[
+"Borabay Gölü Tabiat Parkı ve Kamp Alanı",
+"park_doga",
+100
+]
+]
 },
 {
 "id": "oneri2-6089",
@@ -812,7 +935,14 @@
 "gecici_kapali": false,
 "lat": 41.154214,
 "lng": 43.1310046,
-"adres": "Yıldırımtepe, 75400 Çıldır/Ardahan"
+"adres": "Yıldırımtepe, 75400 Çıldır/Ardahan",
+"benzer": [
+[
+"Seytan Kalesi'ne bakan seyir platformu.",
+"park_doga",
+807
+]
+]
 },
 {
 "id": "oneri2-11240",
@@ -825,7 +955,14 @@
 "gecici_kapali": false,
 "lat": 38.747208,
 "lng": 42.4590079,
-"adres": "Haraba Şehir, Orta Sk. No:10, 13400 Ahlat/Bitlis"
+"adres": "Haraba Şehir, Orta Sk. No:10, 13400 Ahlat/Bitlis",
+"benzer": [
+[
+"Emir Bayındır Camii ve Kümbeti",
+"ibadet",
+11
+]
+]
 },
 {
 "id": "oneri2-11515",
@@ -866,7 +1003,19 @@
 "lng": 32.8654212,
 "adres": "Kale, 06240 Altındağ/Ankara",
 "web": "http://www.ankarakalesi.com/",
-"saat": "Salı10:00–20:00 ; Çarşamba10:00–20:00 ; Perşembe10:00–20:00 ; Cuma(Yılbaşı)10:00–20:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–22:00 ; Pazar08:00–21:00 ; Pazartesi10:00–20:00"
+"saat": "Salı10:00–20:00 ; Çarşamba10:00–20:00 ; Perşembe10:00–20:00 ; Cuma(Yılbaşı)10:00–20:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–22:00 ; Pazar08:00–21:00 ; Pazartesi10:00–20:00",
+"benzer": [
+[
+"Ankara Kalesi Kültür ve Sanat Merkezi",
+"kultur",
+185
+],
+[
+"Ankara Kalesi Divan Butik Otel Cafe",
+"konaklama",
+265
+]
+]
 },
 {
 "id": "oneri2-1494",
@@ -881,7 +1030,14 @@
 "lng": 35.2058511,
 "telefon": "(0352) 231 57 20",
 "adres": "Ovaçiftlik, 38800 Yeşilhisar/Kayseri",
-"saat": "Salı08:00–18:00 ; Çarşamba08:00–18:00 ; Perşembe08:00–18:00 ; Cuma(Yılbaşı)08:00–18:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–18:00 ; Pazar08:00–18:00 ; Pazartesi08:00–18:00"
+"saat": "Salı08:00–18:00 ; Çarşamba08:00–18:00 ; Perşembe08:00–18:00 ; Cuma(Yılbaşı)08:00–18:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–18:00 ; Pazar08:00–18:00 ; Pazartesi08:00–18:00",
+"benzer": [
+[
+"Sultan Sazlığı Kuş Cenneti Müzesi",
+"kultur",
+1025
+]
+]
 },
 {
 "id": "oneri2-2405",
@@ -1092,7 +1248,14 @@
 "telefon": "0533 425 78 53",
 "adres": "Merkez, Kale Sk., 53100 Rize Merkez/Rize",
 "web": "https://www.rize.bel.tr/tesis/kale-sosyal-tesisi",
-"saat": "Salı08:00–22:30 ; Çarşamba08:00–22:30 ; Perşembe08:00–22:30 ; Cuma(Yılbaşı)08:00–22:30 Çalışma saatleri farklı olabilir ; Cumartesi08:00–22:30 ; Pazar08:00–22:30 ; Pazartesi08:00–22:30"
+"saat": "Salı08:00–22:30 ; Çarşamba08:00–22:30 ; Perşembe08:00–22:30 ; Cuma(Yılbaşı)08:00–22:30 Çalışma saatleri farklı olabilir ; Cumartesi08:00–22:30 ; Pazar08:00–22:30 ; Pazartesi08:00–22:30",
+"benzer": [
+[
+"Rize Kale Yurdu",
+"konaklama",
+183
+]
+]
 },
 {
 "id": "oneri2-6730",
@@ -1188,7 +1351,24 @@
 "lat": 37.2069621,
 "lng": 41.3190274,
 "adres": "Taşlıburç, 47300 Midyat/Mardin",
-"saat": "Salı24 saat açık ; Çarşamba24 saat açık ; Perşembe24 saat açık ; Cuma(Yılbaşı)24 saat açık Çalışma saatleri farklı olabilir ; Cumartesi24 saat açık ; Pazar24 saat açık ; Pazartesi24 saat açık"
+"saat": "Salı24 saat açık ; Çarşamba24 saat açık ; Perşembe24 saat açık ; Cuma(Yılbaşı)24 saat açık Çalışma saatleri farklı olabilir ; Cumartesi24 saat açık ; Pazar24 saat açık ; Pazartesi24 saat açık",
+"benzer": [
+[
+"Kale Köyü Beyazsu",
+"park_doga",
+527
+],
+[
+"Metal Beton Beyazsu Şantiyesi",
+"diger",
+2191
+],
+[
+"Metal İnşaat Beyazsu Konkosör Tesisi",
+"diger",
+2198
+]
+]
 },
 {
 "id": "oneri2-9018",
@@ -1231,7 +1411,19 @@
 "telefon": "0538 315 47 23",
 "adres": "Sanayi, 23900 Sivrice/Elazığ",
 "web": "https://www.hazargolutabiatparki.com/",
-"saat": "Salı08:00–22:00 ; Çarşamba08:00–22:00 ; Perşembe08:00–22:00 ; Cuma(Yılbaşı)08:00–22:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–22:00 ; Pazar08:00–22:00 ; Pazartesi08:00–22:00"
+"saat": "Salı08:00–22:00 ; Çarşamba08:00–22:00 ; Perşembe08:00–22:00 ; Cuma(Yılbaşı)08:00–22:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–22:00 ; Pazar08:00–22:00 ; Pazartesi08:00–22:00",
+"benzer": [
+[
+"Hazar Gölü Tabiat Parkı Çadır Camping",
+"konaklama",
+507
+],
+[
+"İl Özel İdaresi Hazar Gölü Kampı",
+"kultur",
+1708
+]
+]
 },
 {
 "id": "oneri2-9812",
@@ -1438,7 +1630,24 @@
 "liste": 6,
 "gecici_kapali": false,
 "lat": 39.7330589,
-"lng": 37.0578351
+"lng": 37.0578351,
+"benzer": [
+[
+"Eğri Köprü Net City - Koç Platform Durağı",
+"diger",
+1487
+],
+[
+"Yıltaş Egri Köprü Konakları",
+"konaklama",
+1560
+],
+[
+"Tarihi Fadlum Köprüsü Turanoğlu Twıns Eğri Köprü Camii Durağı",
+"diger",
+1585
+]
+]
 },
 {
 "id": "oneri2-4167",
@@ -1494,7 +1703,14 @@
 "gecici_kapali": false,
 "lat": 41.2102773,
 "lng": 34.5168127,
-"adres": "Kargı Yaylası, 19900 Kargı/Çorum"
+"adres": "Kargı Yaylası, 19900 Kargı/Çorum",
+"benzer": [
+[
+"Çorum Kargı Yaylası",
+"kultur",
+826
+]
+]
 },
 {
 "id": "oneri2-6097",
@@ -1782,7 +1998,14 @@
 "gecici_kapali": false,
 "lat": 37.870114,
 "lng": 32.5237225,
-"adres": "Civar Mah. Aslanlı Kışla Cad., Karatay Merkez, Karatay, Konya"
+"adres": "Civar Mah. Aslanlı Kışla Cad., Karatay Merkez, Karatay, Konya",
+"benzer": [
+[
+"Konya Selimiye Camii Ve Mevlana Müzesi",
+"ibadet",
+1751
+]
+]
 },
 {
 "id": "oneri2-1138",
@@ -1928,7 +2151,14 @@
 "liste": 5,
 "gecici_kapali": false,
 "lat": 39.7450052,
-"lng": 37.0146619
+"lng": 37.0146619,
+"benzer": [
+[
+"Sivas Kale Kız Öğrenci Yurdu",
+"konaklama",
+671
+]
+]
 },
 {
 "id": "oneri2-3548",
@@ -2108,7 +2338,24 @@
 "gecici_kapali": false,
 "lat": 41.0053718,
 "lng": 39.7308778,
-"adres": "İskenderpaşa Merkez, Uzun Sk., 61100 Ortahisar/Trabzon"
+"adres": "İskenderpaşa Merkez, Uzun Sk., 61100 Ortahisar/Trabzon",
+"benzer": [
+[
+"Trabzon Meydan Merkez Camii",
+"ibadet",
+105
+],
+[
+"Trabzon Meydan",
+"park_doga",
+411
+],
+[
+"Trabzon Meydan",
+"park_doga",
+1583
+]
+]
 },
 {
 "id": "oneri2-6989",
@@ -2123,7 +2370,19 @@
 "lng": 42.5042837,
 "telefon": "0536 410 22 96",
 "adres": "Büyük Kışla, 08790 Pınarlı/Şavşat/Artvin",
-"saat": "Çarşamba24 saat açık ; Perşembe24 saat açık ; Cuma(Yılbaşı)24 saat açık Çalışma saatleri farklı olabilir ; Cumartesi24 saat açık ; Pazar24 saat açık ; Pazartesi24 saat açık ; Salı24 saat açık"
+"saat": "Çarşamba24 saat açık ; Perşembe24 saat açık ; Cuma(Yılbaşı)24 saat açık Çalışma saatleri farklı olabilir ; Cumartesi24 saat açık ; Pazar24 saat açık ; Pazartesi24 saat açık ; Salı24 saat açık",
+"benzer": [
+[
+"Balık Gölü Pona Balık",
+"konaklama",
+88
+],
+[
+"Pona Balık Gölü",
+"konaklama",
+2647
+]
+]
 },
 {
 "id": "oneri2-7382",
@@ -2138,7 +2397,14 @@
 "lng": 40.2272222,
 "adres": "Şeyh Hayran, Unutulmaz Cd. No:1, 69000 Bayburt Merkez/Bayburt",
 "web": "https://www.kulturportali.gov.tr/turkiye/bayburt/gezilecekyer/saat-kulesi745121",
-"saat": "Çarşamba24 saat açık ; Perşembe24 saat açık ; Cuma(Yılbaşı)24 saat açık Çalışma saatleri farklı olabilir ; Cumartesi24 saat açık ; Pazar24 saat açık ; Pazartesi24 saat açık ; Salı24 saat açık"
+"saat": "Çarşamba24 saat açık ; Perşembe24 saat açık ; Cuma(Yılbaşı)24 saat açık Çalışma saatleri farklı olabilir ; Cumartesi24 saat açık ; Pazar24 saat açık ; Pazartesi24 saat açık ; Salı24 saat açık",
+"benzer": [
+[
+"Bayburt Saat Kulesi Dolmus Duragi",
+"diger",
+19
+]
+]
 },
 {
 "id": "oneri2-7501",
@@ -2167,7 +2433,19 @@
 "lat": 38.2176908,
 "lng": 39.7256972,
 "adres": "Hilar, 21950 Ergani/Diyarbakır",
-"saat": "Çarşamba08:00–18:00 ; Perşembe08:00–18:00 ; Cuma(Yılbaşı)08:00–18:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–18:00 ; Pazar08:00–18:00 ; Pazartesi08:00–18:00 ; Salı08:00–18:00"
+"saat": "Çarşamba08:00–18:00 ; Perşembe08:00–18:00 ; Cuma(Yılbaşı)08:00–18:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–18:00 ; Pazar08:00–18:00 ; Pazartesi08:00–18:00 ; Salı08:00–18:00",
+"benzer": [
+[
+"Hilar Köyü / Çayönü / Diyarbakır",
+"park_doga",
+567
+],
+[
+"Çayönü Kazı Evi",
+"kultur",
+2107
+]
+]
 },
 {
 "id": "oneri2-7803",
@@ -2183,7 +2461,24 @@
 "telefon": "(0342) 561 20 34",
 "adres": "Çarşı, 27880 Karkamış/Gaziantep",
 "web": "http://www.karkamis.gov.tr/",
-"saat": "Çarşamba08:00–17:00 ; Perşembe08:00–17:00 ; Cuma(Yılbaşı)08:00–17:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–17:00 ; Pazar08:00–17:00 ; PazartesiKapalı ; Salı08:00–17:00"
+"saat": "Çarşamba08:00–17:00 ; Perşembe08:00–17:00 ; Cuma(Yılbaşı)08:00–17:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–17:00 ; Pazar08:00–17:00 ; PazartesiKapalı ; Salı08:00–17:00",
+"benzer": [
+[
+"karkamis sinir karakolu",
+"diger",
+1531
+],
+[
+"Karkamış İlçe Müftülüğü",
+"ibadet",
+1617
+],
+[
+"Karkamış Barak Ovası",
+"kultur",
+1781
+]
+]
 },
 {
 "id": "oneri2-8167",
