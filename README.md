@@ -95,7 +95,8 @@ Yönetim: https://albayrak21.github.io/kesif/yonetim.html (yalnızca yönetici h
 ## Eczaneler
 
 - İstanbul'un bütün ilçelerinde, OpenStreetMap'te kayıtlı eczaneler. Adsız kayıtlar, il dışında kalanlar, medikal/ortopedi mağazaları ve ecza depoları ile aynı yerdeki çift kayıtlar ayıklandı.
-- Nöbet bilgisi tutulmaz. Eczaneler seçiliyken listenin üstünde ve her eczanenin sayfasında İstanbul Eczacı Odası'nın resmi nöbetçi eczane sayfasına bağlantı var (`kategoriler.json`'da `baglantilar`: `{ il, etiket, kaynak, adres }`; `il` verilirse yalnızca o ilde görünür). Bağlantı yalnızca yönlendirir, oradaki bilgi bu siteye kopyalanmaz.
+- Nöbetçi eczaneler: İzmir'de belediyenin açık servisinden tarayıcıyla canlı okunur (`kategoriler.json`'da `nobet`); veritabanında tutulmaz. Listenin geçerliliği servisteki başlangıç saatinden sonraki 24 saattir.
+- Eczaneler seçiliyken listenin üstünde ve her eczanenin sayfasında İstanbul Eczacı Odası'nın resmi nöbetçi eczane sayfasına bağlantı var (`kategoriler.json`'da `baglantilar`: `{ il, etiket, kaynak, adres }`; `il` verilirse yalnızca o ilde görünür). Bağlantı yalnızca yönlendirir, oradaki bilgi bu siteye kopyalanmaz.
 
 ## Keşfet
 

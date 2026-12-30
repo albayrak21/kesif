@@ -822,6 +822,23 @@ body { height: 100%; margin: 0; background: var(--zemin); color: var(--murekkep)
 .sonuc-bas { position: sticky; top: 0; z-index: 2; display: flex; flex-direction: column; gap: 8px; padding: 14px 16px 10px; background: var(--zemin); }
 .sonuc-sayi { margin: 0; font: 600 23px/1.1 var(--yazi-dar); font-variant-numeric: tabular-nums; }
 .sonuc-not { margin: -4px 0 0; color: var(--soluk); font-size: 13.5px; }
+/* Nöbetçi eczaneler (belediyenin canlı listesi) */
+.nobet { margin: 4px 0 10px; padding: 12px 14px; border: 1px solid var(--olumlu); border-radius: 12px; background: var(--yuzey-2); }
+.nobet h3 { margin: 0; font-size: 16px; }
+.nobet-not { margin: 4px 0 0; color: var(--soluk); font-size: 13px; line-height: 1.4; }
+.nobet ul { list-style: none; margin: 8px 0 0; padding: 0; }
+.nobet li { padding: 9px 0; border-top: 1px solid var(--cizgi); }
+.nobet-ad { font-weight: 600; }
+.nobet-uyari { display: block; margin-top: 3px; color: var(--uyari); font-size: 13.5px; font-weight: 600; line-height: 1.35; }
+.nobet-adres { display: block; margin-top: 2px; color: var(--soluk); font-size: 13.5px; line-height: 1.35; }
+.nobet-eylem { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 6px; }
+.nobet-eylem a, .nobet-eylem button { padding: 5px 0; border: 0; background: none; color: var(--vurgu); font: 600 14px/1.3 var(--yazi); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.igne.nobetci .levha { background: #1C7248; color: #fff; }
+.igne.nobetci.bitti .levha { background: #6B6B6B; color: #fff; }
+.nobet-balon { font: 14px/1.4 var(--yazi); color: #111; }
+.nobet-balon .nobet-adres { color: #555; }
+.nobet-balon .nobet-uyari { color: #8A5A00; }
+.nobet-balon .nobet-eylem a { color: #111; }
 .kat-baglanti { display: flex; flex-direction: column; gap: 6px; }
 .kat-baglanti a { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; border: 1px solid var(--vurgu); border-radius: 12px; background: var(--vurgu-soluk); color: var(--vurgu); font: 600 14.5px/1.25 var(--yazi-dar); text-decoration: none; }
 .kat-baglanti a:hover { text-decoration: underline; text-underline-offset: 2px; }
@@ -1442,6 +1459,7 @@ body { height: 100%; margin: 0; background: var(--zemin); color: var(--murekkep)
         <label class="sirala"><span>Sırala</span><select id="siralaSec" class="sirala-sec"><option value="puan">Puana göre</option><option value="yakinlik">Yakınlığa göre</option><option value="ad">Ada göre</option></select></label>
       </div>
       <p class="sonuc-not" id="sonucNot" hidden></p>
+      <section class="nobet" id="nobet" aria-label="Nöbetçi eczaneler" hidden></section>
       <div class="kat-baglanti" id="katBaglanti" hidden></div>
       <ul class="cipler" id="cipler" aria-label="Seçili filtreler" hidden></ul>
       <div class="diger-yerler" id="digerYerler" hidden></div>
@@ -1922,6 +1940,17 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       canliGetir();
     }, 60e3);
     document.addEventListener('visibilitychange', () => { if (!document.hidden && canli.gerek) canliGetir(); });
+    // Nöbet saatleri dakika dakika denetlenir (gece yarısında biten nöbet, sabah değişen liste); yazı değişmediyse dokunulmaz.
+    let sonNobet = '';
+    const nobetTazele = () => {
+      if (document.hidden) return;
+      const i = `${nobetGecerli()}|${nobet.veri.map(e => nobetNotu(e).yazi).join('|')}`;
+      const t = nobetTanimi();
+      if (t) nobetGetir(t);
+      if (i !== sonNobet) { sonNobet = i; nobetCiz(); }
+    };
+    setInterval(nobetTazele, 60e3);
+    document.addEventListener('visibilitychange', nobetTazele);
   }
   const etiketAdi = kod => (ETIKETLER.get(kod) || {}).ad || kod;
   // Aramanın eşleştiği etiketler (sunucudaki harita_getir ile aynı kural): her kelime (en az birinde ≥3 harf) etiket adında
@@ -3760,6 +3789,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     alaniCiz();
     seciliyiUygula();
     canliKontrol(tum);
+    nobetKontrol();
     if (durum.sekme === 'kesfet') kesfetCiz();
     if (durum.sayfa) {   // açık sayfadaki liste ve favori düğmeleri güncel kalsın (ör. liste penceresi kapanınca)
       const m = mekanBul(durum.sayfa), yer = $('#msEylem');
@@ -3787,6 +3817,141 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       .map(b => el('a', { href: b.adres, target: '_blank', rel: 'noopener noreferrer' },
         el('span', null, b.etiket, b.kaynak ? el('span', { class: 'kb-kaynak', text: `${b.kaynak} sitesinde açılır` }) : null),
         el('span', { class: 'kb-ok', 'aria-hidden': 'true', text: '↗' })));
+  }
+
+  /* ---------- nöbetçi eczaneler (canlı) ---------- */
+  // Kategori tanımındaki "nobet" ({ il, adres, kaynak, kutu: [güney, batı, kuzey, doğu] }) belediyenin açık servisini gösterir.
+  // Liste doğrudan tarayıcıyla okunur, veritabanımıza istek gitmez. Yalnız harita o ilin üzerindeyken istenir, saatte bir yenilenir.
+  // Servisteki "Tarih" nöbetin başlangıcıdır; liste ancak başlangıçtan sonraki 24 saatte geçerli sayılır. Geçerli liste yoksa
+  // "nöbetçi yok" denmez, resmî sorguya yönlendirilir.
+  const nobet = { veri: [], bas: 0, zaman: 0, deneme: 0, durum: 'bos', hepsi: false, katman: null, imza: '' };
+  const NOBET_GUN = 24 * 3600e3;
+  function nobetTanimi() {
+    const t = !durum.gorunum && durum.sekme === 'harita' && kategoriler[durum.kategori] && kategoriler[durum.kategori].nobet;
+    if (!t || !harita) return null;
+    const [g, b, k, d] = hkKutu(), [G, B, K, D] = t.kutu;
+    const z = harita.getZoom(), oy = (g + k) / 2, ox = (b + d) / 2;
+    // Harita ortası ilin içinde olmalı (Türkiye'ye uzaktan bakarken gösterilmez).
+    return z >= 7 && oy >= G && oy <= K && ox >= B && ox <= D ? t : null;
+  }
+  const nobetGecerli = () => nobet.veri.length > 0 && Date.now() >= nobet.bas && Date.now() < nobet.bas + NOBET_GUN;
+  // Açıklama örnekleri: "24:00DEN SONRA- ÇAMDİBİ" (o saatten sonra nöbet başka bölgede), "21:00 DEN SONRA- İCAP NÖBETİ
+  // TUTULMAKTADIR." (o saatten sonra telefonla çağrılır), "24:00A KADAR". Tanınmayan açıklama olduğu gibi yazılır.
+  function nobetNotu(e) {
+    const a = (e.aciklama || '').replace(/\s+/g, ' ').trim();
+    if (!a) return { yazi: '', bitti: false };
+    const s = a.match(/^(\d{1,2})[:.](\d{2})/);
+    if (!s) return { yazi: a, bitti: false };
+    const saat = `${s[1].padStart(2, '0')}:${s[2]}`;
+    let sn = Number(s[1]) * 60 + Number(s[2]);
+    const basDk = 8 * 60;
+    if (sn < basDk) sn += 1440;   // 01:00 gibi saatler ertesi güne aittir
+    const gecti = Date.now() >= nobet.bas + (sn - basDk) * 60e3;
+    if (/İCAP/.test(a)) return { yazi: gecti ? `Saat ${saat} sonrası icap nöbeti: gitmeden önce mutlaka telefon et.` : `Saat ${saat} sonrası icap nöbeti: yalnız telefonla çağrılır.`, bitti: false };
+    const yer = (a.match(/SONRA\s*-?\s*(.+)$/) || [])[1];
+    if (yer) return { yazi: gecti ? `Nöbeti saat ${saat} itibarıyla bitti. Şu an nöbetçi bölge: ${yer.trim()}` : `Nöbeti saat ${saat} olunca biter. Sonrasında nöbetçi bölge: ${yer.trim()}`, bitti: gecti };
+    if (/KADAR/.test(a)) return { yazi: gecti ? `Nöbeti saat ${saat} itibarıyla bitti.` : `Nöbeti saat ${saat} olunca biter.`, bitti: gecti };
+    return { yazi: a, bitti: false };
+  }
+  async function nobetGetir(t) {
+    const simdi = Date.now();
+    if (document.hidden || nobet.durum === 'yukleniyor') return;
+    if (nobet.zaman && nobetGecerli() && simdi - nobet.zaman < 3600e3) return;
+    if (simdi - nobet.deneme < 5 * 60e3 && nobet.deneme) return;
+    nobet.durum = 'yukleniyor'; nobet.deneme = simdi;
+    const kes = new AbortController(), sure = setTimeout(() => kes.abort(), 15000);
+    try {
+      const y = await fetch(t.adres, { signal: kes.signal, credentials: 'omit', cache: 'no-store', referrerPolicy: 'no-referrer' });
+      if (!y.ok) throw new Error(String(y.status));
+      const liste = await y.json();
+      const [G, B, K, D] = t.kutu, temiz = v => String(v == null ? '' : v).replace(/\s+/g, ' ').trim();
+      const veri = (Array.isArray(liste) ? liste : []).map(e => ({
+        ad: temiz(e.Adi), adres: temiz(e.Adres), bolge: temiz(e.Bolge), aciklama: temiz(e.BolgeAciklama), telefon: temiz(e.Telefon).replace(/\D/g, ''),
+        lat: Number(e.LokasyonX), lng: Number(e.LokasyonY),   // serviste X enlem, Y boylam
+        bas: Date.parse(`${temiz(e.Tarih).slice(0, 19)}+03:00`),
+      })).filter(e => e.ad && Number.isFinite(e.bas));
+      for (const e of veri) if (!(e.lat >= G && e.lat <= K && e.lng >= B && e.lng <= D)) e.lat = e.lng = null;
+      if (!veri.length) throw new Error('boş yanıt');
+      const bas = Math.max(...veri.map(e => e.bas));
+      // Servis yeni günün listesini erken yayımlarsa, geçerli liste süresi dolana kadar korunur.
+      if (!(bas > Date.now() && nobetGecerli())) { nobet.veri = veri.filter(e => e.bas === bas); nobet.bas = bas; }
+      nobet.zaman = Date.now(); nobet.durum = 'tamam';
+    } catch (hata) {
+      console.warn('Nöbetçi eczaneler alınamadı', hata);
+      nobet.durum = 'hata';
+    } finally { clearTimeout(sure); }
+    nobetCiz();
+  }
+  function nobetEylemleri(e, haritaDugmesi) {
+    const kap = el('span', { class: 'nobet-eylem' });
+    if (/^0\d{10}$/.test(e.telefon)) kap.append(el('a', { href: `tel:${e.telefon}`, 'aria-label': `${e.ad}: ara` }, `Ara: ${e.telefon.replace(/^(\d{4})(\d{3})(\d{2})(\d{2})$/, '$1 $2 $3 $4')}`));
+    if (e.lat != null) kap.append(el('a', { href: `https://www.google.com/maps/dir/?api=1&destination=${e.lat},${e.lng}`, target: '_blank', rel: 'noopener noreferrer', 'aria-label': `${e.ad}: yol tarifi`, text: 'Yol tarifi' }));
+    if (haritaDugmesi && e.igne) {
+      const b = el('button', { type: 'button', 'aria-label': `${e.ad}: haritada göster`, text: 'Haritada' });
+      b.addEventListener('click', () => {
+        const kutu = harita.getContainer();
+        if (kutu.getBoundingClientRect().bottom < 80 || kutu.getBoundingClientRect().top > innerHeight - 80) kutu.scrollIntoView({ block: 'center' });
+        harita.setView([e.lat, e.lng], Math.max(harita.getZoom(), 16), { animate: false });
+        e.igne.openPopup();
+      });
+      kap.append(b);
+    }
+    return kap;
+  }
+  function nobetIcerigi(e) {
+    const n = nobetNotu(e);
+    return [el('span', { class: 'nobet-ad', text: e.ad }), e.bolge ? ` · ${e.bolge}` : '',
+      n.yazi ? el('span', { class: 'nobet-uyari', text: n.yazi }) : null, el('span', { class: 'nobet-adres', text: e.adres })];
+  }
+  function nobetCiz() {
+    const kap = $('#nobet'), t = nobetTanimi();
+    const goster = !!t && nobet.durum !== 'bos';
+    kap.hidden = !goster;
+    if (!goster || !nobetGecerli()) {
+      if (nobet.katman) { nobet.katman.remove(); nobet.katman = null; }
+      nobet.imza = '';
+      kap.replaceChildren();
+      if (goster) kap.append(el('h3', { text: `${t.il} nöbetçi eczaneleri` }), el('p', { class: 'nobet-not', text: nobet.durum === 'yukleniyor' ? 'Yükleniyor…'
+        : 'Şu an geçerli nöbet listesi alınamadı. Aşağıdaki e-Devlet sorgusunu kullan.' }));
+      return;
+    }
+    // İğneler: liste değişince ya da bir eczanenin nöbeti bitince yeniden çizilir (açık balon boşuna kapanmasın diye yalnız o zaman).
+    const imza = `${nobet.zaman}|${nobet.veri.map(e => (nobetNotu(e).yazi)).join('|')}`;
+    if (!nobet.katman || nobet.imza !== imza) {
+      if (nobet.katman) nobet.katman.remove();
+      nobet.katman = L.layerGroup(); nobet.imza = imza;
+      for (const e of nobet.veri) {
+        e.igne = null;
+        if (e.lat == null) continue;
+        const bitti = nobetNotu(e).bitti;
+        e.igne = L.marker([e.lat, e.lng], { icon: igneIkonu('N', false, `nobetci${bitti ? ' bitti' : ''}`), zIndexOffset: 1500, title: `${bitti ? 'Nöbeti bitti' : 'Nöbetçi'}: ${e.ad}`, alt: `${bitti ? 'Nöbeti bitti' : 'Nöbetçi eczane'}: ${e.ad}` });
+        e.igne.bindPopup(() => el('div', { class: 'nobet-balon' }, nobetIcerigi(e), nobetEylemleri(e, false)), { offset: [0, -34], maxWidth: 260, autoPanPaddingTopLeft: [10, 72], autoPanPaddingBottomRight: [60, 10] });
+        nobet.katman.addLayer(e.igne);
+      }
+      nobet.katman.addTo(harita);
+    }
+    // Konum açıksa (ve bu ildeyse) kullanıcıya, değilse harita ortasına en yakınlar; nöbeti bitenler sonda.
+    const [G, B, K, D] = t.kutu, [g, b, k, d] = hkKutu();
+    const ben = konum.son && konum.son.lat >= G && konum.son.lat <= K && konum.son.lng >= B && konum.son.lng <= D ? konum.son : null;
+    const orta = ben || { lat: (g + k) / 2, lng: (b + d) / 2 };
+    const sirali = nobet.veri.map(e => ({ e, m: e.lat == null ? Infinity : uzaklik(orta, e), bitti: nobetNotu(e).bitti }))
+      .sort((x, y) => (x.bitti - y.bitti) || (x.m - y.m));
+    const gosterilen = nobet.hepsi ? sirali : sirali.slice(0, 5);
+    const gun = x => new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', weekday: 'long', timeZone: 'Europe/Istanbul' }).format(x);
+    const daha = el('button', { class: 'dugme', type: 'button', text: nobet.hepsi ? 'Daha az göster' : `Hepsini göster (${nobet.veri.length})`, 'aria-expanded': String(nobet.hepsi) });
+    daha.addEventListener('click', () => { nobet.hepsi = !nobet.hepsi; nobetCiz(); $('#nobet .dugme').focus({ preventScroll: true }); });
+    kap.replaceChildren(
+      el('h3', { text: `${t.il} nöbetçi eczaneleri` }),
+      el('p', { class: 'nobet-not', text: `${gun(nobet.bas)} listesi, ertesi sabaha kadar. ${ben ? 'Sana' : 'Haritanın ortasına'} en yakın olanlar önce. Nöbet değişebilir: gitmeden önce ara.` }),
+      el('ul', null, gosterilen.map(({ e, m }) => el('li', null, nobetIcerigi(e),
+        ben && Number.isFinite(m) ? el('span', { class: 'nobet-adres', text: `Uzaklık: ${uzaklikYaz(m)}` }) : null, nobetEylemleri(e, true)))),
+      sirali.length > 5 ? daha : '',
+      el('p', { class: 'nobet-not', text: `Kaynak: ${t.kaynak}` }));
+  }
+  function nobetKontrol() {
+    const t = nobetTanimi();
+    if (t) nobetGetir(t);
+    nobetCiz();
   }
 
   function baglamiYaz(listedekiler) {
