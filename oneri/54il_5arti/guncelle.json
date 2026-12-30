@@ -5229,23 +5229,6 @@
 "adres": "Beş Minare, 13000 Küllüce/Bitlis Merkez/Bitlis"
 },
 {
-"id": "fsq-653d956643b7c236d15da76c",
-"satir": 11521,
-"ad": "Kervansaray Restaurant",
-"google": "Kervansaray Restaurant",
-"mes": 1226,
-"konum_degisti": true,
-"telefon_degisti": true,
-"gecici_kapali": false,
-"liste": 7,
-"lat": 38.5002235,
-"lng": 43.3942588,
-"telefon": "(0432) 215 94 82",
-"adres": "Bahçıvan, Cumhuriyet Cd. 84/A D:1, 65130 İpekyolu/Van",
-"web": "https://kervansarayrestaurant.com.tr/",
-"saat": "Salı10:00–23:00 ; Çarşamba10:00–23:00 ; Perşembe10:00–23:00 ; Cuma(Yılbaşı)10:00–23:00 Çalışma saatleri farklı olabilir ; Cumartesi10:00–23:00 ; Pazar10:00–23:00 ; Pazartesi10:00–23:00"
-},
-{
 "id": "fsq-4bad21b8f964a520dd303be3",
 "satir": 19,
 "ad": "Göksu Parkı",
@@ -8466,22 +8449,6 @@
 "adres": "Fındıklı Ağılı, 67852 Gümeli/Alaplı/Zonguldak"
 },
 {
-"id": "fsq-56b7e167498ee5c5121abcad",
-"satir": 3757,
-"ad": "Deniz Feneri",
-"google": "Deniz Feneri",
-"mes": 2343,
-"konum_degisti": true,
-"telefon_degisti": false,
-"gecici_kapali": false,
-"liste": 5,
-"lat": 41.4646888,
-"lng": 31.7876684,
-"adres": "Yayla, 100. Yıl Gezi Yolu Sk. No:13, 67030 Zonguldak Merkez/Zonguldak",
-"web": "https://www.denizfeneri.org.tr/haberlerarsiv/deniz-feneri-zonguldak-ta_2407/",
-"saat": "Çarşamba08:00–00:00 ; Perşembe08:00–00:00 ; Cuma(Yılbaşı)08:00–00:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–00:00 ; Pazar08:00–00:00 ; Pazartesi08:00–00:00 ; Salı08:00–00:00"
-},
-{
 "id": "diger-ov-b7e95f470bcf4542aa80f83295e58759",
 "satir": 3758,
 "ad": "Çayır Magrasi Demirler",
@@ -9407,22 +9374,6 @@
 "lat": 40.7856638,
 "lng": 41.7469934,
 "adres": "Merkez, 08890 İşhan/Yusufeli/Artvin"
-},
-{
-"id": "fsq-5968cbd20d8a0f7f002d649e",
-"satir": 7383,
-"ad": "Helva Köyü Buz Mağarası",
-"google": "HELVA KÖYÜ BUZ MAĞARASI",
-"mes": 2780,
-"konum_degisti": true,
-"telefon_degisti": true,
-"gecici_kapali": false,
-"liste": 5,
-"lat": 40.1481514,
-"lng": 40.5203797,
-"telefon": "0532 548 60 69",
-"adres": "69000 Helva/Bayburt Merkez/Bayburt",
-"web": "http://haceganevleri.com/"
 },
 {
 "id": "diger-w131285391",
