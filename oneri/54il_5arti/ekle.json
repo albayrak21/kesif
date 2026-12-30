@@ -779,25 +779,6 @@
 "adres": "Cumhuriyet, 51710 Bahçeli/Bor/Niğde"
 },
 {
-"id": "oneri2-2523",
-"satir": 2523,
-"ad": "Madenşehri Ören Yeri",
-"google": "Madenşehri",
-"il": "Karaman",
-"kategori": "tarihi",
-"liste": 8,
-"gecici_kapali": false,
-"lat": 37.439586,
-"lng": 33.164415,
-"benzer": [
-[
-"Madenşehri Mahallesi Camii",
-"ibadet",
-49
-]
-]
-},
-{
 "id": "oneri2-3539",
 "satir": 3539,
 "ad": "Prusias ad Hypium Antik Kenti",
@@ -1017,18 +998,6 @@
 "lng": 33.6062232,
 "adres": "Ortacami, 70000 Taşkale/Karaman Merkez/Karaman",
 "web": "https://www.kulturportali.gov.tr/turkiye/karaman/gezilecekyer/taskale-tahil-ambarlari"
-},
-{
-"id": "oneri2-2705",
-"satir": 2705,
-"ad": "Ceritkale Kaya Mezarları",
-"google": "Ceritkale",
-"il": "Kırıkkale",
-"kategori": "tarihi",
-"liste": 7,
-"gecici_kapali": false,
-"lat": 39.582899,
-"lng": 33.5838489
 },
 {
 "id": "oneri2-2951",
@@ -1556,35 +1525,6 @@
 "lat": 39.7425283,
 "lng": 35.8378674,
 "adres": "PRVQ+24, 66302 Muşalikalesi/Akdağmadeni/Yozgat"
-},
-{
-"id": "oneri2-3079",
-"satir": 3079,
-"ad": "Eğri Köprü",
-"google": "Eğriköprü",
-"il": "Sivas",
-"kategori": "tarihi",
-"liste": 6,
-"gecici_kapali": false,
-"lat": 39.7330589,
-"lng": 37.0578351,
-"benzer": [
-[
-"Eğri Köprü Net City - Koç Platform Durağı",
-"diger",
-1487
-],
-[
-"Yıltaş Egri Köprü Konakları",
-"konaklama",
-1560
-],
-[
-"Tarihi Fadlum Köprüsü Turanoğlu Twıns Eğri Köprü Camii Durağı",
-"diger",
-1585
-]
-]
 },
 {
 "id": "oneri2-4167",

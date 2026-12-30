@@ -418,23 +418,6 @@
 "saat": "Salı08:00–18:00 ; Çarşamba08:00–18:00 ; Perşembe08:00–18:00 ; Cuma(Yılbaşı)08:00–18:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–18:00 ; Pazar08:00–18:00 ; Pazartesi08:00–18:00"
 },
 {
-"id": "diger-ov-803c52dee17e492ea7b7b21868b668e5",
-"satir": 11509,
-"ad": "Van Kalesi̇",
-"google": "VAN KALESİ TURİZM",
-"mes": 1726,
-"konum_degisti": true,
-"telefon_degisti": true,
-"gecici_kapali": false,
-"liste": 13,
-"lat": 38.5133148,
-"lng": 43.3782406,
-"telefon": "0850 888 6565",
-"adres": "şehirler arası otobüs terminali, İstasyon, Van Otogarı, 65030 Tuşba/Van",
-"web": "https://vankalesiturizm.com/",
-"saat": "Salı24 saat açık ; Çarşamba24 saat açık ; Perşembe24 saat açık ; Cuma(Yılbaşı)24 saat açık Çalışma saatleri farklı olabilir ; Cumartesi24 saat açık ; Pazar24 saat açık ; Pazartesi24 saat açık"
-},
-{
 "id": "diger-w273507558",
 "satir": 710,
 "ad": "Eti Arkeoloji Müzesi",
@@ -668,21 +651,6 @@
 "lat": 37.91085,
 "lng": 40.238794,
 "adres": "Savaş, Göçmen Sk. No:17, 21200 Sur/Diyarbakır"
-},
-{
-"id": "restoran-ov-22107899e6654455a7428fb0812acca5",
-"satir": 7773,
-"ad": "Kebapçı Halil Usta",
-"google": "Kebapçı Halil Usta'nın Yeri",
-"mes": 1055,
-"konum_degisti": true,
-"telefon_degisti": false,
-"gecici_kapali": false,
-"liste": 12,
-"lat": 37.074328,
-"lng": 37.336595,
-"adres": "Batıkent, 9025. Sk. No:1, 27560 Şehitkamil/Gaziantep",
-"saat": "Salı09:00–21:30 ; Çarşamba09:00–21:30 ; Perşembe09:00–21:30 ; Cuma(Yılbaşı)08:00–21:00 Çalışma saatleri farklı olabilir ; Cumartesi09:00–21:30 ; Pazar09:00–21:30 ; Pazartesi09:00–21:30"
 },
 {
 "id": "diger-r5694256",
@@ -1564,19 +1532,6 @@
 "saat": "Salı08:30–17:30 ; Çarşamba08:30–17:30 ; Perşembe08:30–17:30 ; Cuma(Yılbaşı)08:30–17:30 Çalışma saatleri farklı olabilir ; Cumartesi08:30–17:30 ; Pazar08:30–17:30 ; Pazartesi08:30–17:30"
 },
 {
-"id": "diger-w175789839",
-"satir": 2519,
-"ad": "Binbir Kilise",
-"google": "Binbirkilise",
-"mes": 1988,
-"konum_degisti": true,
-"telefon_degisti": false,
-"gecici_kapali": false,
-"liste": 10,
-"lat": 37.4379156,
-"lng": 33.1385276
-},
-{
 "id": "fsq-57a63916498e9bea9fb20118",
 "satir": 2520,
 "ad": "Karaman Kalesi",
@@ -1812,20 +1767,6 @@
 "lat": 41.1337424,
 "lng": 37.6823957,
 "adres": "Çaytepe, 52750 Perşembe/Ordu"
-},
-{
-"id": "fsq-4e60f1201495676d5512b7ca",
-"satir": 6971,
-"ad": "Cehennem Deresi Kanyonu",
-"google": "Cehennem Deresi",
-"mes": 1728,
-"konum_degisti": true,
-"telefon_degisti": false,
-"gecici_kapali": false,
-"liste": 10,
-"lat": 41.132768,
-"lng": 42.0483719,
-"adres": "Derebağlar, 08390 Naldöken/Ardanuç/Artvin"
 },
 {
 "id": "diger-w643162671",
@@ -3258,22 +3199,6 @@
 "saat": "Salı24 saat açık ; Çarşamba24 saat açık ; Perşembe24 saat açık ; Cuma(Yılbaşı)24 saat açık Çalışma saatleri farklı olabilir ; Cumartesi24 saat açık ; Pazar24 saat açık ; Pazartesi24 saat açık"
 },
 {
-"id": "diger-ov-44a0c3207f1544bf821ef9c08468980c",
-"satir": 2949,
-"ad": "Kazankaya Kanyonu",
-"google": "Aydıncık Kazankaya Kanyonu",
-"mes": 1951,
-"konum_degisti": true,
-"telefon_degisti": true,
-"gecici_kapali": false,
-"liste": 8,
-"lat": 40.223162,
-"lng": 35.3256271,
-"telefon": "(0354) 487 12 81",
-"adres": "Bentbaşı, 66512 Kazankaya/Aydıncık/Yozgat",
-"web": "http://yozgataydincik.bel.tr/"
-},
-{
 "id": "fsq-53f058b5498e649a7c13ee96",
 "satir": 2950,
 "ad": "Yozgat Müzesi",
@@ -3424,20 +3349,6 @@
 "lng": 32.1801953,
 "adres": "Hisar, 74110 Güzelcehisar/Bartın Merkez/Bartın",
 "saat": "Salı24 saat açık ; Çarşamba24 saat açık ; Perşembe24 saat açık ; Cuma(Yılbaşı)24 saat açık Çalışma saatleri farklı olabilir ; Cumartesi24 saat açık ; Pazar24 saat açık ; Pazartesi24 saat açık"
-},
-{
-"id": "fsq-55929075498ef620805bd50f",
-"satir": 3978,
-"ad": "Mugada Plajı",
-"google": "Mugada Sahili",
-"mes": 3823,
-"konum_degisti": true,
-"telefon_degisti": false,
-"gecici_kapali": false,
-"liste": 8,
-"lat": 41.6115445,
-"lng": 32.1564768,
-"adres": "Mugada Sahil, 74110 Arıönü/Bartın Merkez/Bartın"
 },
 {
 "id": "restoran-n3745553877",
@@ -4204,19 +4115,6 @@
 "telefon": "(0332) 353 13 43",
 "adres": "Aziziye, Mengüc Cd. No:49, 42050 Karatay/Konya",
 "saat": "Salı08:30–22:00 ; Çarşamba08:30–22:00 ; Perşembe08:30–22:00 ; Cuma(Yılbaşı)08:30–22:00 Çalışma saatleri farklı olabilir ; Cumartesi08:30–22:00 ; Pazar08:30–22:00 ; Pazartesi08:30–22:00"
-},
-{
-"id": "diger-ov-14ab8926450f4881b66723cfdb6816e0",
-"satir": 1491,
-"ad": "Kapuzbaşı Şelaleleri Yahyalı/KAYSERİ",
-"google": "Kapuzbaşı şelaleri",
-"mes": 1077,
-"konum_degisti": true,
-"telefon_degisti": false,
-"gecici_kapali": false,
-"liste": 7,
-"lat": 37.7828,
-"lng": 35.3891885
 },
 {
 "id": "diger-w537125574",
@@ -7336,22 +7234,6 @@
 "saat": "Çarşamba24 saat açık ; Perşembe24 saat açık ; Cuma(Yılbaşı)24 saat açık Çalışma saatleri farklı olabilir ; Cumartesi24 saat açık ; Pazar24 saat açık ; Pazartesi24 saat açık ; Salı24 saat açık"
 },
 {
-"id": "diger-w126594984",
-"satir": 10713,
-"ad": "Ağrı Dağı Millî Parkı",
-"google": "Ağrı Dağı",
-"mes": 2340,
-"konum_degisti": true,
-"telefon_degisti": false,
-"gecici_kapali": false,
-"liste": 6,
-"lat": 39.7036405,
-"lng": 44.2993084,
-"adres": "Türkmen, 04400 Çiftlik/Doğubayazıt/Ağrı",
-"web": "https://www.extremetur.com/mount-ararat/",
-"saat": "Çarşamba24 saat açık ; Perşembe24 saat açık ; Cuma(Yılbaşı)24 saat açık Çalışma saatleri farklı olabilir ; Cumartesi24 saat açık ; Pazar24 saat açık ; Pazartesi24 saat açık ; Salı24 saat açık"
-},
-{
 "id": "diger-w344737956",
 "satir": 11243,
 "ad": "Bitlis Kalesi",
@@ -7664,22 +7546,6 @@
 "adres": "Arifiye, Özger Sk. No:12 D:B, 26010 Odunpazarı/Eskişehir",
 "web": "http://www.balabankebap.com.tr/",
 "saat": "Çarşamba11:00–21:00 ; Perşembe11:00–21:00 ; Cuma(Yılbaşı)11:00–21:00 Çalışma saatleri farklı olabilir ; Cumartesi11:00–21:00 ; Pazar11:00–21:00 ; Pazartesi11:00–21:00 ; Salı11:00–21:00"
-},
-{
-"id": "fsq-554e2b0f498e4393b78da746",
-"satir": 731,
-"ad": "Eti Sualtı Dünyası",
-"google": "Eskişehir Büyükşehir Belediyesi ETİ Sualtı Dünyası",
-"mes": 1803,
-"konum_degisti": true,
-"telefon_degisti": true,
-"gecici_kapali": false,
-"liste": 5,
-"lat": 39.7674579,
-"lng": 30.4741365,
-"telefon": "(0222) 300 00 66",
-"adres": "Tepebaşı Mah, Sazova, Sazova Cd., 26010 Tepebaşı",
-"saat": "Çarşamba10:00–18:00 ; Perşembe10:00–18:00 ; Cuma(Yılbaşı)10:00–18:00 Çalışma saatleri farklı olabilir ; Cumartesi10:00–18:00 ; Pazar10:00–18:00 ; PazartesiKapalı ; Salı10:00–18:00"
 },
 {
 "id": "diger-w271072740",
@@ -8896,22 +8762,6 @@
 "saat": "Çarşamba09:00–22:00 ; Perşembe09:00–22:00 ; Cuma(Yılbaşı)09:00–20:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–20:00 ; Pazar08:00–20:00 ; Pazartesi09:00–20:00 ; Salı09:00–20:00"
 },
 {
-"id": "diger-ov-fa2041aed2584d11b9c49244ada1f505",
-"satir": 4429,
-"ad": "Küre Dağları Millî Parkı",
-"google": "🇹🇷 Küre Dağları Milli Parkı Ilıca Şelalesi 🇹🇷",
-"mes": 1516,
-"konum_degisti": true,
-"telefon_degisti": false,
-"gecici_kapali": false,
-"liste": 5,
-"lat": 41.6541157,
-"lng": 33.1416925,
-"telefon": "(0378) 227 18 44",
-"adres": "Aşağı Ilıca, 37770 Ilıca/Pınarbaşı/Kastamonu",
-"saat": "Salı08:30–18:30 ; Çarşamba08:30–18:30 ; Perşembe08:30–18:30 ; Cuma(Yılbaşı)08:30–18:30 Çalışma saatleri farklı olabilir ; Cumartesi08:30–18:30 ; Pazar08:30–18:30 ; Pazartesi08:30–18:30"
-},
-{
 "id": "restoran-ov-eaaa029f2e894729a8ea218eb9133cc6",
 "satir": 4430,
 "ad": "Memiş Etli Ekmek ve Pide Salonu",
@@ -9149,19 +8999,6 @@
 "lng": 35.8232898,
 "adres": "Gökmedrese, Torumtay Sk. No:144, 05100 Amasya Merkez/Amasya",
 "web": "https://www.kulturportali.gov.tr/turkiye/amasya/gezilecekyer/halfet-gaz-turbes"
-},
-{
-"id": "diger-w742822933",
-"satir": 5437,
-"ad": "Abide Hatun Camii",
-"google": "Abidehatun",
-"mes": 1723,
-"konum_degisti": true,
-"telefon_degisti": false,
-"gecici_kapali": false,
-"liste": 5,
-"lat": 40.8824577,
-"lng": 35.4765076
 },
 {
 "id": "restoran-n9862517327",
@@ -9919,20 +9756,6 @@
 "saat": "Çarşamba24 saat açık ; Perşembe24 saat açık ; Cuma(Yılbaşı)24 saat açık Çalışma saatleri farklı olabilir ; Cumartesi24 saat açık ; Pazar24 saat açık ; Pazartesi24 saat açık ; Salı24 saat açık"
 },
 {
-"id": "diger-n5449037740",
-"satir": 8825,
-"ad": "Mor Aho Manastırı",
-"google": "Kefre Moraho manastırı",
-"mes": 1012,
-"konum_degisti": true,
-"telefon_degisti": false,
-"gecici_kapali": false,
-"liste": 5,
-"lat": 37.517092,
-"lng": 41.4383309,
-"adres": "72302 Arıca/Gercüş/Batman"
-},
-{
 "id": "diger-w743690981",
 "satir": 8826,
 "ad": "İmam Abdullah Zaviyesi",
@@ -10056,20 +9879,6 @@
 "saat": "Çarşamba08:00–19:00 ; Perşembe08:00–19:00 ; Cuma(Yılbaşı)08:00–19:00 Çalışma saatleri farklı olabilir ; Cumartesi08:00–19:00 ; Pazar08:00–19:00 ; Pazartesi08:00–19:00 ; Salı08:00–19:00"
 },
 {
-"id": "fsq-5d5c7fd9b2db460008e9440d",
-"satir": 9473,
-"ad": "Kültür Park",
-"google": "Kültür Park Çocuk Oyun Alanı",
-"mes": 2291,
-"konum_degisti": true,
-"telefon_degisti": false,
-"gecici_kapali": false,
-"liste": 5,
-"lat": 38.6713057,
-"lng": 39.2008023,
-"adres": "Kültür, 23100 Elazığ Merkez/Elazığ"
-},
-{
 "id": "diger-n13495587101",
 "satir": 9475,
 "ad": "Şefik gül kültür evi",
@@ -10113,20 +9922,6 @@
 "adres": "Yaylabaşı Beldesi, 24002 Erzincan Merkez/Erzincan",
 "web": "https://www.erganextreme.com/",
 "saat": "Çarşamba09:00–16:00 ; Perşembe09:00–16:00 ; Cuma(Yılbaşı)09:00–16:00 Çalışma saatleri farklı olabilir ; Cumartesi09:00–16:30 ; Pazar09:00–16:30 ; Pazartesi09:00–16:00 ; Salı09:00–16:00"
-},
-{
-"id": "diger-ov-a3db5b8256154690ae7a281092193a36",
-"satir": 9822,
-"ad": "Kemaliye(Eğin)",
-"google": "Kemaliye",
-"mes": 1972,
-"konum_degisti": true,
-"telefon_degisti": false,
-"gecici_kapali": false,
-"liste": 5,
-"lat": 39.280617,
-"lng": 38.492167,
-"adres": "Sandıkbağı, 24600 Yaka/Kemaliye/Erzincan"
 },
 {
 "id": "diger-ov-7f2b8e3962034304ba70cea32636b9cc",
