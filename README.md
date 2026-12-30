@@ -90,7 +90,7 @@ Yönetim: https://albayrak21.github.io/kesif/yonetim.html (yalnızca yönetici h
 - "İşletmeci" filtresi: İSPARK, İlçe belediyesi, Özel ve diğer. Belli bir belediyenin otoparkları için ilçeyi seçip "İlçe belediyesi"ni işaretle.
 - Diğer filtreler: tür (kapalı/katlı, açık alan, yol üstü), ücret, 7/24, ilk dakikalar ücretsiz, aylık abonelik.
 - Tarife, kapasite, çalışma saatleri ve işleten kurum "bilgi" alanlarıdır (`kategoriler.json`'da `bilgiler`): süzmede kullanılmaz, işletme sayfasında gösterilir, yönetimden düzenlenir.
-- Anlık doluluk henüz yok. İSPARK'ın servisi tarayıcıdan doğrudan okunamıyor; ileride sunucu tarafında bir ara katmanla eklenebilir.
+- Anlık doluluk: İSPARK otoparklarının boş yer sayısı, kullanıcının tarayıcısından doğrudan İBB'nin açık servisinden okunur (`kategoriler.json`'da `canli_doluluk`). Veritabanına istek gitmez, kayıt tutulmaz. Yalnız bir İSPARK kaydı ekrandayken, en çok 5 dakikada bir yenilenir; 15 dakikadan eski veri gösterilmez. "Şu an boş yer var" filtresi tarayıcıda süzer.
 
 ## Eczaneler
 

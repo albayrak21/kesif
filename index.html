@@ -982,6 +982,18 @@ body { height: 100%; margin: 0; background: var(--zemin); color: var(--murekkep)
 .igne.secili .levha { background: var(--secim); color: var(--secim-ustu); transform: scale(1.2); box-shadow: 0 0 0 2px var(--yuzey-2), 0 3px 10px rgb(0 0 0 / .35); }
 .igne:focus-visible { outline: 0; }
 /* Listede üzerine gelinen kaydın iğnesi (ve haritada üzerine gelinen iğnenin kartı) işaretlenir. */
+/* Canlı doluluk (İSPARK): renk iğnede kısa ipucu; sayı her zaman yazıyla da verilir (kart, sayfa, iğne ipucu). */
+.igne.canli-var:not(.secili):not(.vurgu) .levha { background: #1C7248; color: #fff; }
+.igne.canli-az:not(.secili):not(.vurgu) .levha { background: #F2B632; color: #111; }
+.igne.canli-yok:not(.secili):not(.vurgu) .levha { background: #B3261E; color: #fff; }
+.canli { font-weight: 600; }
+.canli::before { content: ""; width: 9px; height: 9px; margin-right: 2px; border-radius: 50%; background: var(--soluk); flex: none; }
+.canli.canli-var::before { background: #2E9E66; }
+.canli.canli-az::before { background: #F2B632; }
+.canli.canli-yok::before { background: #D0433A; }
+.ms-canli { margin: 8px 0 0; }
+.ms-canli .canli { font-size: 16px; }
+.ms-canli-not { display: block; margin-top: 2px; color: var(--soluk); font-size: 13px; line-height: 1.4; }
 .igne.vurgu .levha { background: var(--secim); color: var(--secim-ustu); }
 .kume.vurgu span { transform: scale(1.18); box-shadow: 0 0 0 3px var(--yuzey-2), 0 0 0 6px var(--secim), 0 2px 8px rgb(0 0 0 / .35); }
 .kart.vurgu { border-color: var(--cizgi-koyu); box-shadow: 0 0 0 1px var(--cizgi-koyu); }
@@ -1816,6 +1828,99 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       if (v.grup === 'Yeme-içme') v.filtreler.unshift(f); else v.filtreler.push(f);
     }
   }
+
+  /* ---------- canlı doluluk (ör. İSPARK) ---------- */
+  // Kategori tanımında "canli_doluluk" varsa anlık boş yer bilgisi kaynağın kendi servisinden, doğrudan tarayıcıyla okunur.
+  // Veritabanımıza istek gitmez, hiçbir şey kaydedilmez. Tek istek bütün otoparkları getirir; yalnız böyle bir kayıt
+  // ekrandayken ve sekme öndeyken, en çok 5 dakikada bir yenilenir. Yenilenemeyen veri 15 dakika sonra gösterilmez.
+  const CANLI_ALANI = 'canli_bos_yer';
+  const CANLI_ARALIK = 5 * 60e3, CANLI_OMUR = 15 * 60e3, CANLI_HATA_BEKLE = 60e3;
+  const canli = { veri: new Map(), zaman: 0, durum: 'bos', deneme: 0, gerek: false };
+  const canliTanim = kat => (kategoriler && kategoriler[kat] && kategoriler[kat].canli_doluluk) || null;
+  const canliKayitMi = m => { const t = m && canliTanim(m.kategori); return !!t && m.id.startsWith(t.on_ek); };
+  function canliFiltreleriniKur() {
+    for (const v of Object.values(kategoriler)) {
+      if (!v || !v.canli_doluluk || v.filtreler.some(f => f.alan === CANLI_ALANI)) continue;
+      v.filtreler.unshift({ alan: CANLI_ALANI, etiket: 'Şu an boş yer var', tip: 'evet_hayir', seyrek: true, canli: true });
+    }
+  }
+  const canliSuzuluyor = () => !durum.gorunum && !!canliTanim(durum.kategori) && durum.secimler[CANLI_ALANI] === true;
+  // Kaydın güncel doluluğu ya da null (veri yok, eski ya da kayıt serviste yok).
+  const canliBilgi = m => (canliKayitMi(m) && Date.now() - canli.zaman < CANLI_OMUR && canli.veri.get(m.id)) || null;
+  const canliBosVar = m => { const c = canliBilgi(m); return c ? c.acik && c.bos > 0 : null; };
+  function canliSinif(m) {
+    const c = canliBilgi(m);
+    if (!c || !c.acik) return '';
+    return c.bos <= 0 ? 'canli-yok' : c.bos / c.kapasite < 0.15 ? 'canli-az' : 'canli-var';
+  }
+  function canliYazi(m) {
+    const c = canliBilgi(m);
+    if (!c) return '';
+    // 0 "dolu" diye kesin yazılmaz: bazı otoparklarda sayım çalışmıyor olabilir.
+    return !c.acik ? 'Şu an kapalı' : c.bos <= 0 ? 'Boş yer görünmüyor' : `${sayiBicim.format(c.bos)} boş yer / ${sayiBicim.format(c.kapasite)}`;
+  }
+  function canliDoldur(e, m) {
+    const y = canliYazi(m);
+    e.className = `olgu canli ${canliSinif(m)}`.trim();
+    e.textContent = y;
+    e.hidden = !y;
+    return e;
+  }
+  function canliSayfaDoldur(kap, m) {
+    const c = canliBilgi(m);
+    kap.hidden = !c;
+    kap.replaceChildren(...(c ? [canliDoldur(el('span'), m), el('span', { class: 'ms-canli-not',
+      text: `Saat ${new Date(canli.zaman).toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Istanbul' })} itibarıyla. Kaynak: ${canliTanim(m.kategori).kaynak}. Bazı otoparklarda sayım güncel olmayabilir.` })] : []));
+    return kap;
+  }
+  // Yeni veri gelince: filtre açıksa liste yeniden süzülür; değilse yalnız ekrandaki yazılar ve iğneler yerinde değişir.
+  function canliyiYansit() {
+    if (canliSuzuluyor()) guncelle();
+    for (const e of kok.querySelectorAll('[data-canli]')) {
+      const m = bolge.dizin.get(e.dataset.canli);
+      if (m) (e.classList.contains('ms-canli') ? canliSayfaDoldur : canliDoldur)(e, m);
+    }
+    for (const k of igneler.values()) igneCanli(k);
+  }
+  async function canliGetir() {
+    const t = Object.values(kategoriler || {}).map(v => v && v.canli_doluluk).find(Boolean);
+    const simdi = Date.now();
+    if (!t || document.hidden || canli.durum === 'yukleniyor' || simdi - canli.zaman < CANLI_ARALIK - 1000) return;
+    if (canli.durum === 'hata' && simdi - canli.deneme < CANLI_HATA_BEKLE) return;
+    canli.durum = 'yukleniyor'; canli.deneme = simdi;
+    const kes = new AbortController(), sure = setTimeout(() => kes.abort(), 12000);
+    try {
+      const y = await fetch(t.adres, { signal: kes.signal, credentials: 'omit', cache: 'no-store', referrerPolicy: 'no-referrer' });
+      if (!y.ok) throw new Error(String(y.status));
+      const liste = await y.json();
+      const yeni = new Map();
+      for (const p of Array.isArray(liste) ? liste : []) {
+        const bos = p.emptyCapacity, kapasite = p.capacity;
+        if (p.parkID == null || !Number.isFinite(bos) || !Number.isFinite(kapasite) || kapasite <= 0) continue;
+        yeni.set(t.on_ek + p.parkID, { bos: Math.max(0, Math.min(bos, kapasite)), kapasite, acik: Number(p.isOpen) === 1 });
+      }
+      if (!yeni.size) throw new Error('boş yanıt');
+      canli.veri = yeni; canli.zaman = Date.now(); canli.durum = 'tamam';
+    } catch (hata) {
+      console.warn('Canlı doluluk alınamadı', hata);
+      canli.durum = 'hata';
+    } finally { clearTimeout(sure); }
+    canliyiYansit();
+  }
+  // Ekranda canlı bilgisi olan kayıt var mı? Varsa (ve veri eskiyse) istek yapılır.
+  function canliKontrol(tum) {
+    const s = durum.sayfa && bolge.dizin.get(durum.sayfa);
+    canli.gerek = canliSuzuluyor() || (!!s && canliKayitMi(s)) || (durum.sekme === 'harita' && (tum || []).some(canliKayitMi));
+    if (canli.gerek) canliGetir();
+  }
+  function canliKur() {
+    setInterval(() => {
+      if (document.hidden || !canli.gerek) return;
+      if (canli.durum === 'hata' && canli.zaman && Date.now() - canli.zaman >= CANLI_OMUR) canliyiYansit();   // eskiyen sayı kalkar
+      canliGetir();
+    }, 60e3);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden && canli.gerek) canliGetir(); });
+  }
   const etiketAdi = kod => (ETIKETLER.get(kod) || {}).ad || kod;
   // Aramanın eşleştiği etiketler (sunucudaki harita_getir ile aynı kural): her kelime (en az birinde ≥3 harf) etiket adında
   // ya da bir eş anlamlısında bir kelimenin başında geçmeli. Eşleşen etiketi taşıyanlar listede en üstte, etiket sırasıyla.
@@ -2051,7 +2156,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
   function hkIzgara() {
     const sz = harita.getContainer().offsetWidth ? harita.getSize() : (hkIzgara.son || harita.getSize()), z = harita.getZoom();
     if (harita.getContainer().offsetWidth) hkIzgara.son = sz;
-    const [h, k] = hkGezinme() ? (!hkYakin() ? [150, 1] : z >= 18 ? [40, 50] : z >= 17 ? [60, 5] : z >= 16 ? [80, 2] : [110, 1]) : z >= 16 ? [60, 50] : z >= 15 ? [70, 3] : z >= 13 ? [90, 2] : [110, 1];
+    const [h, k] = canliSuzuluyor() ? [60, 50] : hkGezinme() ? (!hkYakin() ? [150, 1] : z >= 18 ? [40, 50] : z >= 17 ? [60, 5] : z >= 16 ? [80, 2] : [110, 1]) : z >= 16 ? [60, 50] : z >= 15 ? [70, 3] : z >= 13 ? [90, 2] : [110, 1];
     return [Math.max(1, Math.round(sz.x / h)), Math.max(1, Math.round(sz.y / h)), k];
   }
   function hkFiltre() {
@@ -2060,6 +2165,8 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     for (const x of filtreler()) {
       const s = durum.secimler[x.alan];
       if (!aktifMi(x, s)) continue;
+      // Doluluk sunucuda bilinmez: yalnız kaynağın otoparkları istenir, boş yer süzmesi tarayıcıda yapılır.
+      if (x.canli) { f.push({ tip: 'coklu', eslesme: 'herhangi', ...canliTanim(durum.kategori).sunucu_filtre }); continue; }
       f.push({ alan: x.alan, tip: x.tip, eslesme: x.eslesme || 'hepsi', s: x.tip === 'coklu' ? [...s] : x.tip === 'evet_hayir' ? true : s });
     }
     return f.length ? f : null;
@@ -2098,7 +2205,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
   function hkHazirla() {
     const temel = JSON.stringify(hkTemel());
     const igneAnahtar = JSON.stringify([temel, hkIzgara()]);
-    const alanlar = durum.kategori === TUMU ? [] : filtreler().map(f => f.alan);
+    const alanlar = durum.kategori === TUMU ? [] : filtreler().filter(f => !f.canli).map(f => f.alan);
     if (hk.liste.anahtar !== temel) {
       hk.liste = { anahtar: temel, durum: 'bekliyor', ids: [], toplam: null, bitti: false };
     }
@@ -2133,6 +2240,8 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       }, 200);
     }
     const l = hk.liste;
+    // Boş yer filtresi tarayıcıda çalıştığı için alandaki bütün otoparklar gerekir (en çok birkaç sayfa).
+    if (canliSuzuluyor() && l.durum === 'tamam' && !l.bitti) hkListeSayfasi();
     if (l.durum === 'hata' && !l.ids.length) return { durum: 'hata' };
     if (!l.ids.length && l.durum !== 'tamam') return { durum: 'yukleniyor' };
     return { durum: 'tamam', toplam: l.toplam };
@@ -2756,7 +2865,8 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     for (const f of filtreler()) {
       const s = secimler[f.alan];
       if (!aktifMi(f, s)) continue;
-      const v = f.alan === 'tur' && ekOlarakMi(mekan) ? null : mekan.ozellikler[f.alan];   // tür kodları ana kategoriye ait
+      if (f.canli && !canliKayitMi(mekan)) { uymaz = true; continue; }
+      const v = f.canli ? canliBosVar(mekan) : f.alan === 'tur' && ekOlarakMi(mekan) ? null : mekan.ozellikler[f.alan];   // tür kodları ana kategoriye ait
       if (v == null && f.alan === ETIKET_ALANI) { uymaz = true; continue; }   // etiketi olmayan, etiket filtresine uymaz
       if (v == null) { eksik.push(f); continue; }
       if (f.tip === 'secim') uymaz = uymaz || v !== s;
@@ -2896,6 +3006,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
   /* ---------- sonuç listesi ---------- */
   function ozetOgeleri(m) {
     const ogeler = etiketCipleri(m);
+    if (canliKayitMi(m)) ogeler.unshift(canliDoldur(el('li', { 'data-canli': m.id }), m));
     const p = puanOzeti(m);
     if (p && p.sayi) ogeler.push(el('li', { class: 'olgu puan-cip', title: `${p.sayi} puan, ortalama ${virgul(p.ort)}` },
       simge('yildiz'), el('span', { class: 'gorunmez', text: 'Puan: ' }), virgul(p.ort), el('span', { class: 'puan-sayi', text: ` (${p.sayi})` })));
@@ -2915,6 +3026,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       else if (f.tip === 'coklu') ogeler.push(el('li', { class: 'olgu', text: `${f.etiket}: ${v.length}` }));
     }
     for (const b of bilgiler(m.kategori)) {
+      if (b.alan === 'kapasite' && canliYazi(m).includes('/')) continue;   // canlı bilgi kapasiteyi de yazıyor
       const y = b.kartta && b.tip !== 'liste' ? bilgiYaz(b, m.ozellikler[b.alan]) : null;
       if (y) ogeler.push(el('li', { class: 'olgu', title: b.etiket }, el('span', { class: 'gorunmez', text: `${b.etiket}: ` }), y));
     }
@@ -2967,7 +3079,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     const aktif = aktifler();
     const bb = bolgeBilgi;
     const hm = haritaModu();
-    const hmToplam = hm && typeof hk.liste.toplam === 'number' ? hk.liste.toplam : null;
+    const hmToplam = hm && !canliSuzuluyor() && typeof hk.liste.toplam === 'number' ? hk.liste.toplam : null;
     $('#sonucSayi').textContent = bb.durum === 'yukleniyor' ? 'Yükleniyor…'
       : hmToplam != null ? (hmToplam > 10000 ? '10.000+ sonuç' : `${sayiBicim.format(hmToplam)} sonuç`)
       : bb.durum === 'secim' ? `${sayiBicim.format(bb.toplam || 0)} kayıt` : `${uyan.length} sonuç`;
@@ -2976,7 +3088,9 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       if (hkYakin()) notlar.push(harita.getZoom() >= 18 ? 'Bu yakınlıkta alandaki her yer gösteriliyor. Daraltmak için bir şey ara ya da kategori seç.'
         : 'Haritada öne çıkan ve popüler yerler; yakınlaştıkça daha fazlası görünür. Listede alandaki her yer var.');
       else if (hkGezinme()) notlar.push('Haritadaki alanda öne çıkan yerler. Yaklaşınca ya da bir şey arayınca, kategori seçince alandaki her şey listelenir.');
-      else if (hk.igne.durum === 'tamam' && typeof hk.igne.toplam === 'number' && hk.igne.ids.length < hk.igne.toplam) notlar.push('Haritada en öne çıkanlar gösteriliyor, yaklaştıkça hepsi görünür. Listede hepsi var.');
+      else if (!canliSuzuluyor() && hk.igne.durum === 'tamam' && typeof hk.igne.toplam === 'number' && hk.igne.ids.length < hk.igne.toplam) notlar.push('Haritada en öne çıkanlar gösteriliyor, yaklaştıkça hepsi görünür. Listede hepsi var.');
+      if (canliSuzuluyor()) notlar.push(!canli.zaman || Date.now() - canli.zaman >= CANLI_OMUR
+        ? (canli.durum === 'hata' ? 'Canlı doluluk şu an alınamadı' : 'Canlı doluluk alınıyor…') : `Yalnız canlı bilgisi olan otoparklar (${canliTanim(durum.kategori).kaynak})`);
       if (hk.igne.durum === 'hata' || hk.liste.durum === 'hata') notlar.push('bazı sonuçlar şu an alınamadı');
     } else if (aktif.length && !durum.gorunum) notlar.push(`${tum.length} kayıt içinden`);
     if (durum.gorunum && tum.length) notlar.push('bütün kategoriler ve şehirler');
@@ -3016,7 +3130,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     const liste = $('#liste');
     if (uyan.length) {
       liste.replaceChildren(...uyan.map(m => kart(m)));
-      if (hm && !hk.liste.bitti && hk.liste.ids.length) {
+      if (hm && !canliSuzuluyor() && !hk.liste.bitti && hk.liste.ids.length) {
         const daha = el('button', { class: 'dugme', type: 'button',
           text: hk.liste.durum === 'yukleniyor' ? 'Yükleniyor…' : `Daha fazla göster (${sayiBicim.format(hk.liste.ids.length)} / ${hmToplam > 10000 ? '10.000+' : sayiBicim.format(hmToplam || 0)})` });
         daha.disabled = hk.liste.durum === 'yukleniyor';
@@ -3352,10 +3466,19 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
   const harfi = () => kategoriler[durum.kategori].simge || kategoriler[durum.kategori].ad.trim().charAt(0).toLocaleUpperCase(TR);
   const igneIkonu = (harf, secili, ek) => L.divIcon({ className: ['igne', secili ? 'secili' : '', ek || ''].filter(Boolean).join(' '), html: el('span', { class: 'levha', text: harf }), iconSize: [30, 40], iconAnchor: [15, 40] });
   // İğne öğesi kümeden çıkınca yeniden yaratılır; erişilebilirlik bilgisi her seferinde yeniden yazılır.
+  const igneSinifi = m => (kisiselMi(m) ? 'kisisel' : canliSinif(m));
+  const igneYazisi = m => { const y = canliYazi(m); return y ? `${m.ad} · ${y}` : m.ad; };
+  function igneCanli(k) {
+    if (!canliKayitMi(k.m)) return;
+    const ek = igneSinifi(k.m);
+    if (ek !== k.ek) { k.ek = ek; k.igne.setIcon(igneIkonu(k.harf, k.secili, ek)); }
+    k.igne.setTooltipContent(igneYazisi(k.m));
+    igneyiEtiketle(k);
+  }
   function igneyiEtiketle(k) {
     const e = k.igne.getElement();
     if (!e) return;
-    e.setAttribute('aria-label', k.m.ad);
+    e.setAttribute('aria-label', igneYazisi(k.m));
     e.dataset.id = k.m.id;
     e.classList.toggle('vurgu', vurgu.id === k.m.id);
   }
@@ -3409,10 +3532,10 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     const eklenen = [];
     for (const [id, m] of olmali) {
       if (igneler.has(id)) continue;
-      const harf = kategoriHarfi(ekOlarakMi(m) ? durum.kategori : m.kategori), ek = kisiselMi(m) ? 'kisisel' : '';
+      const harf = kategoriHarfi(ekOlarakMi(m) ? durum.kategori : m.kategori), ek = igneSinifi(m);
       const igne = L.marker([m.konum.lat, m.konum.lng], { keyboard: true, riseOnHover: true, icon: igneIkonu(harf, false, ek) });
       const k = { igne, m, harf, ek, secili: false };
-      igne.bindTooltip(m.ad, { direction: 'top', offset: [0, -42] });
+      igne.bindTooltip(igneYazisi(m), { direction: 'top', offset: [0, -42] });
       igne.on('click', () => mekanSayfasiniAc(m, { kaynak: 'harita' }));
       igne.on('add', () => igneyiEtiketle(k));
       igne.on('mouseover', () => kartiVurgula(id));
@@ -3634,6 +3757,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     igneleriCiz(haritaModu() ? hkIgneler() : uyan);
     alaniCiz();
     seciliyiUygula();
+    canliKontrol(tum);
     if (durum.sekme === 'kesfet') kesfetCiz();
     if (durum.sayfa) {   // açık sayfadaki liste ve favori düğmeleri güncel kalsın (ör. liste penceresi kapanınca)
       const m = mekanBul(durum.sayfa), yer = $('#msEylem');
@@ -5779,6 +5903,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     if (dar.matches && panel.classList.contains('acik')) paneliAyarla(false, false);
     seciliyiUygula();
     mekanSayfasiniCiz(m);
+    if (canliKayitMi(m)) { canli.gerek = true; canliGetir(); }
     // derinlik: bu sayfa zincirinde kaçıncı sayfa (sekmeye basınca hepsi birden kapatılabilsin diye).
     if (gecmis && mekanHashi() !== m.id) history.pushState({ kesifMekan: m.id, derinlik: ((history.state && history.state.derinlik) || 0) + 1 }, '', `#mekan=${m.id}`);
     document.title = `${m.ad} · Keşif`;
@@ -5863,6 +5988,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       el('p', { class: 'ms-yer' },
         uzak != null ? el('span', { class: 'uzaklik', title: 'Kuş uçuşu uzaklık' }, el('span', { class: 'gorunmez', text: 'Uzaklık: ' }), uzaklikYaz(uzak)) : null,
         `${m.ilce}, ${m.il}`),
+      canliKayitMi(m) ? canliSayfaDoldur(el('div', { class: 'ms-canli', 'data-canli': m.id }), m) : null,
       puanOzetSatiri(m),
       (c => c.length ? el('ul', { class: 'ms-etiketler', 'aria-label': 'Etiketler' }, c) : null)(etiketCipleri(m)),
       /^\d{4}-\d{2}-\d{2}$/.test((m.ozellikler || {}).isletme_guncelleme || '')
@@ -6208,7 +6334,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     saat.value = typeof oz.calisma_saatleri === 'string' ? oz.calisma_saatleri : '';
     const KRITIK_SAGLIK = ['kurum_tipi', 'acil_servis', 'sgk_anlasmasi'];
     // Kategori filtre alanları (etiket hariç; çok seçenekli marka gibi listeler hariç).
-    const alanlar = filtreler(m.kategori).filter(f => f.alan !== ETIKET_ALANI && !(f.tip === 'coklu' && (f.secenekler || []).length > 60)).map(f => {
+    const alanlar = filtreler(m.kategori).filter(f => !f.canli && f.alan !== ETIKET_ALANI && !(f.tip === 'coklu' && (f.secenekler || []).length > 60)).map(f => {
       const v = oz[f.alan];
       const kritik = m.kategori === 'saglik' && KRITIK_SAGLIK.includes(f.alan);
       let giris, oku;
@@ -6762,6 +6888,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       ({ kategoriler, mekanlar, sinirlar, sayilar, secenekler, etiketler } = await veriyiGetir());
       kategoriler = { [TUMU]: TUMU_TANIM, ...kategoriler };   // "Tümü" listenin başında ve açılışta seçili
       etiketFiltreleriniKur(etiketler);
+      canliFiltreleriniKur();
       for (const m of mekanlar) bolge.dizin.set(m.id, m);
       sayimlariKur(sayilar, secenekler);
       // Favorilerde, listelerde, paylaşılan listede ve bağlantıda geçen ama büyük kategoride olduğu için yüklenmemiş kayıtlar.
@@ -6927,6 +7054,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     baglamiYaz();
     filtreleriCiz();
     haritaKur();
+    canliKur();
     guncelle();
     sayacGetir(sayac.puan);   // puanlar gelince liste puana göre yeniden sıralanır
     // Bağlantıyla gelindiyse (#mekan=<kimlik>) işletme sayfası açılır; kimlik bilinmiyorsa adres temizlenir.
