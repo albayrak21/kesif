@@ -2899,7 +2899,6 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       if (f.canli && !canliKayitMi(mekan)) { uymaz = true; continue; }
       const v = f.canli ? canliBosVar(mekan) : f.alan === 'tur' && ekOlarakMi(mekan) ? null : mekan.ozellikler[f.alan];   // tür kodları ana kategoriye ait
       if (v == null && f.alan === ETIKET_ALANI) { uymaz = true; continue; }   // etiketi olmayan, etiket filtresine uymaz
-      if (v == null && f.yoksa === 'uymaz') { uymaz = true; continue; }   // değer yazılmamışsa yok sayılır (ör. sinema zinciri, IMAX salonu)
       if (v == null) { eksik.push(f); continue; }
       if (f.tip === 'secim') uymaz = uymaz || v !== s;
       else if (f.tip === 'evet_hayir') uymaz = uymaz || v !== true;
@@ -6206,7 +6205,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       if (t) deger.append(t);
       return el('li', { class: 'ms-satir' }, el('span', { class: 'ms-satir-ad', text: b.etiket }), deger);
     }).filter(Boolean);
-    const satirlar = bilgiSatirlari.concat(filtreler(m.kategori).filter(f => f.alan !== ETIKET_ALANI && !(f.seyrek && m.ozellikler[f.alan] == null)).map(f => {
+    const satirlar = bilgiSatirlari.concat(filtreler(m.kategori).filter(f => f.alan !== ETIKET_ALANI && !(f.seyrek && (m.ozellikler[f.alan] == null || (f.tip === 'coklu' && !m.ozellikler[f.alan].length)))).map(f => {
       const v = m.ozellikler[f.alan];
       if (f.tip === 'coklu' && v != null && v.length) {
         const aranan = durum.secimler[f.alan] || new Set();
