@@ -92,6 +92,10 @@ Yönetim: https://albayrak21.github.io/kesif/yonetim.html (yalnızca yönetici h
 - Tarife, kapasite, çalışma saatleri ve işleten kurum "bilgi" alanlarıdır (`kategoriler.json`'da `bilgiler`): süzmede kullanılmaz, işletme sayfasında gösterilir, yönetimden düzenlenir.
 - Anlık doluluk: İSPARK otoparklarının boş yer sayısı, kullanıcının tarayıcısından doğrudan İBB'nin açık servisinden okunur (`kategoriler.json`'da `canli_doluluk`). Veritabanına istek gitmez, kayıt tutulmaz. Yalnız bir İSPARK kaydı ekrandayken, en çok 5 dakikada bir yenilenir; 15 dakikadan eski veri gösterilmez. "Şu an boş yer var" filtresi tarayıcıda süzer.
 
+## Sinemalar
+
+- Yalnız açık olduğu doğrulanan sinemalar (şimdilik Maltepe). Filtreler: zincir, özel salonlar (IMAX, 4DX, ScreenX…), gösterim, lazer projeksiyon, AVM içinde, otopark, tekerlekli sandalyeye uygunluk. Seans tutulmaz; mekan sayfasındaki web bağlantısı sinemanın kendi seans sayfasına gider.
+
 ## Eczaneler
 
 - İstanbul'un bütün ilçelerinde, OpenStreetMap'te kayıtlı eczaneler. Adsız kayıtlar, il dışında kalanlar, medikal/ortopedi mağazaları ve ecza depoları ile aynı yerdeki çift kayıtlar ayıklandı.

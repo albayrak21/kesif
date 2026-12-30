@@ -3053,7 +3053,8 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       // Az seçenekli çoklu alan (ör. otopark işletmecisi) adlarıyla, uzun olan (ör. dersler) sayısıyla gösterilir.
       // Kayıtta en çok iki değer varsa da adları yazılır (ör. restoranın mutfağı, tarihi yerin türü).
       else if (f.tip === 'coklu' && f.alan === 'manzara') ogeler.push(el('li', { class: 'tip', text: `Manzara: ${v.map(d => secenekEtiketi(f, d)).join(', ')}` }));
-      else if (f.tip === 'coklu' && (f.secenekler.length <= 3 || v.length <= 2)) for (const d of v) ogeler.push(el('li', { class: 'tip', text: secenekEtiketi(f, d) }));
+      // "kartta": "adlar" → kaç değer olursa olsun adları yazılır (ör. sinemada IMAX, 4DX, Gold Class).
+      else if (f.tip === 'coklu' && (f.kartta === 'adlar' || f.secenekler.length <= 3 || v.length <= 2)) for (const d of v) ogeler.push(el('li', { class: 'tip', text: secenekEtiketi(f, d) }));
       else if (f.tip === 'coklu') ogeler.push(el('li', { class: 'olgu', text: `${f.etiket}: ${v.length}` }));
     }
     for (const b of bilgiler(m.kategori)) {
