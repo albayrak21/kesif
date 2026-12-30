@@ -1847,17 +1847,17 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
   const canliSuzuluyor = () => !durum.gorunum && !!canliTanim(durum.kategori) && durum.secimler[CANLI_ALANI] === true;
   // Kaydın güncel doluluğu ya da null (veri yok, eski ya da kayıt serviste yok).
   const canliBilgi = m => (canliKayitMi(m) && Date.now() - canli.zaman < CANLI_OMUR && canli.veri.get(m.id)) || null;
-  const canliBosVar = m => { const c = canliBilgi(m); return c ? c.acik && c.bos > 0 : null; };
+  const canliBosVar = m => { const c = canliBilgi(m); return !c ? null : !c.acik ? false : c.sayim ? c.bos > 0 : null; };
   function canliSinif(m) {
     const c = canliBilgi(m);
-    if (!c || !c.acik) return '';
+    if (!c || !c.acik || !c.sayim) return '';
     return c.bos <= 0 ? 'canli-yok' : c.bos / c.kapasite < 0.15 ? 'canli-az' : 'canli-var';
   }
   function canliYazi(m) {
     const c = canliBilgi(m);
     if (!c) return '';
     // 0 "dolu" diye kesin yazılmaz: bazı otoparklarda sayım çalışmıyor olabilir.
-    return !c.acik ? 'Şu an kapalı' : c.bos <= 0 ? 'Boş yer görünmüyor' : `${sayiBicim.format(c.bos)} boş yer / ${sayiBicim.format(c.kapasite)}`;
+    return !c.acik ? 'Şu an kapalı' : !c.sayim ? '' : c.bos <= 0 ? 'Boş yer görünmüyor' : `${sayiBicim.format(c.bos)} boş yer / ${sayiBicim.format(c.kapasite)}`;
   }
   function canliDoldur(e, m) {
     const y = canliYazi(m);
@@ -1868,8 +1868,8 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
   }
   function canliSayfaDoldur(kap, m) {
     const c = canliBilgi(m);
-    kap.hidden = !c;
-    kap.replaceChildren(...(c ? [canliDoldur(el('span'), m), el('span', { class: 'ms-canli-not',
+    kap.hidden = !canliYazi(m);
+    kap.replaceChildren(...(!kap.hidden ? [canliDoldur(el('span'), m), el('span', { class: 'ms-canli-not',
       text: `Saat ${new Date(canli.zaman).toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Istanbul' })} itibarıyla. Kaynak: ${canliTanim(m.kategori).kaynak}. Bazı otoparklarda sayım güncel olmayabilir.` })] : []));
     return kap;
   }
@@ -1897,7 +1897,9 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       for (const p of Array.isArray(liste) ? liste : []) {
         const bos = p.emptyCapacity, kapasite = p.capacity;
         if (p.parkID == null || !Number.isFinite(bos) || !Number.isFinite(kapasite) || kapasite <= 0) continue;
-        yeni.set(t.on_ek + p.parkID, { bos: Math.max(0, Math.min(bos, kapasite)), kapasite, acik: Number(p.isOpen) === 1 });
+        yeni.set(t.on_ek + p.parkID, { bos: Math.max(0, Math.min(bos, kapasite)), kapasite, acik: Number(p.isOpen) === 1,
+          // Ölçümü olmayan otoparklarda servis listede hep 1 yazıyor (30.12.2026: 48 kayıt, ölçüm saati de yok): sayı sayılmaz.
+          sayim: bos !== 1 });
       }
       if (!yeni.size) throw new Error('boş yanıt');
       canli.veri = yeni; canli.zaman = Date.now(); canli.durum = 'tamam';
