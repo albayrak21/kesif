@@ -94,7 +94,7 @@ Yönetim: https://albayrak21.github.io/kesif/yonetim.html (yalnızca yönetici h
 
 ## Sinemalar
 
-- Yalnız açık olduğu doğrulanan sinemalar (şimdilik İstanbul). Filtreler: zincir, özel salonlar (IMAX, 4DX, ScreenX…), ses sistemi, program, gösterim, lazer projeksiyon, AVM içinde, otopark, tekerlekli sandalyeye uygunluk. Seans tutulmaz; mekan sayfasındaki web bağlantısı sinemanın kendi seans sayfasına gider.
+- Yalnız açık olduğu doğrulanan sinemalar (şimdilik İstanbul). Filtreler: zincir, özel salonlar (IMAX, 4DX, ScreenX…), ses sistemi, program, gösterim, lazer projeksiyon, AVM içinde, otopark, tekerlekli sandalyeye uygunluk. Zinciri olmayana `bagimsiz`, özel salonu bulunmayana `[]` yazılır; boş bırakılırsa filtrede "bilgisi eksik" sayılır. Seans tutulmaz; mekan sayfasındaki web bağlantısı sinemanın kendi seans sayfasına gider.
 
 ## Eczaneler
 
