@@ -2260,7 +2260,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     if (harita.getContainer().offsetWidth) hkIzgara.son = sz;
     // Sonuç azsa (seçili bölge ya da filtre) hepsi iğne olur; sık yerlerde kümelenir.
     const az = !hkGezinme() && hk.liste.durum === 'tamam' && typeof hk.liste.toplam === 'number' && hk.liste.toplam <= 600;
-    const [h, k] = canliSuzuluyor() || az ? [60, 50] : hkGezinme() ? (!hkYakin() ? [150, 1] : z >= 18 ? [40, 50] : z >= 17 ? [60, 5] : z >= 16 ? [80, 2] : [110, 1]) : z >= 16 ? [60, 50] : z >= 15 ? [70, 3] : z >= 13 ? [90, 2] : [110, 1];
+    const [h, k] = az ? [60, 600] : canliSuzuluyor() ? [60, 50] : hkGezinme() ? (!hkYakin() ? [150, 1] : z >= 18 ? [40, 50] : z >= 17 ? [60, 5] : z >= 16 ? [80, 2] : [110, 1]) : z >= 16 ? [60, 50] : z >= 15 ? [70, 3] : z >= 13 ? [90, 2] : [110, 1];
     return [Math.max(1, Math.round(sz.x / h)), Math.max(1, Math.round(sz.y / h)), k];
   }
   function hkFiltre() {
