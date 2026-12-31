@@ -14,6 +14,13 @@
 --          ağırlığı; sql/populer.sql). Kaç tanesinin iğne olacağını sitenin ızgarası belirler (yakınlaştıkça artar).
 --          Yalnız küçük alanda (< 0,01 derece²) geçerli.
 drop function if exists public.harita_getir(float8[], text, text, text[], text[], jsonb, jsonb, int[], int, int, jsonb);
+create or replace function public.bolge_siniri(p_il text, p_ilce text default null) returns extensions.geometry
+language sql stable security definer set search_path = public, extensions as $f$
+  select geom from sinir_tr where il = p_il and case when p_ilce is null then tur = 'il' else tur = 'ilce' and ad = p_ilce end limit 1
+$f$;
+revoke all on function public.bolge_siniri(text, text) from public;
+grant execute on function public.bolge_siniri(text, text) to anon, authenticated, service_role;
+
 create or replace function public.harita_getir(
   p_kutu float8[],
   p_ne text default 'igne',
@@ -26,7 +33,9 @@ create or replace function public.harita_getir(
   p_limit int default 100,
   p_offset int default 0,
   p_alanlar jsonb default null,
-  p_yakin boolean default false
+  p_yakin boolean default false,
+  p_il text default null, p_ilce text default null,   -- seçili bölge: yalnız sınırın içi (bolge_siniri)
+  p_kesin boolean default false                       -- true: filtre alanının bilgisi olmayan yerler elenir
 ) returns jsonb
 language plpgsql stable
 set search_path = public, extensions
@@ -93,7 +102,7 @@ begin
         select array_agg(x) into f_etk from jsonb_array_elements_text(f->'s') x;
       end if;
       -- Etiketlerde "bilgisi yok" diye bir durum yok: etiketi olmayan kayıt etiket filtresinde elenir.
-      parca := case when alan = 'etiket' then format(' and (%s)', esle)
+      parca := case when alan = 'etiket' or coalesce(p_kesin, false) then format(' and coalesce((%s), false)', esle)
                     else format(' and (coalesce(jsonb_typeof(m.ozellikler->%L), ''null'') = ''null'' or %s)', alan, esle) end;
       filtre_k := filtre_k || parca;
       -- "herhangi" çoklu ve tekli seçimde alanın kendi sayıları kendi seçimi olmadan hesaplanır.
@@ -167,6 +176,10 @@ begin
     end if;
   end if;
 
+  -- Seçili il / ilçe: yalnız sınırın içindeki yerler (sınır tek kez okunur, noktalar ona karşı sınanır).
+  if p_il is not null then
+    taban := format('select b.* from (%s) b where st_covers((select public.bolge_siniri(%L, %L)), st_setsrid(st_makepoint(b.lng, b.lat), 4326))', taban, p_il, p_ilce);
+  end if;
   taban0 := taban;
   if filtre_k <> '' then
     taban := format('select b.* from (%s) b join mekan m on m.id = b.id where true%s', taban, filtre_k);
@@ -262,5 +275,5 @@ begin
   return jsonb_build_object('hata', 'ne');
 end $$;
 
-grant execute on function public.harita_getir(float8[], text, text, text[], text[], jsonb, jsonb, int[], int, int, jsonb, boolean) to anon, authenticated;
+grant execute on function public.harita_getir(float8[], text, text, text[], text[], jsonb, jsonb, int[], int, int, jsonb, boolean, text, text, boolean) to anon, authenticated;
 notify pgrst, 'reload schema';
