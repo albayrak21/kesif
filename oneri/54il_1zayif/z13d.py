@@ -13,7 +13,7 @@ assert len(eY)+len(eV)+len(eE)==343
 ekle=[T[s] for s in sorted(eY)];vr=[T[s] for s in sorted(eV)];el=[T[s] for s in sorted(eE)]
 for y in ekle:y.pop('anahtar',None);y.pop('bizde',None);y.pop('bizde_id',None)
 for y in el:y['neden']='bizde benzer adlı kayıt var, aynı yer mi belli değil'
-gz=N("346 637 2202 3222 8063");O=z13c.O;W=z13c.W;J=z13c.J;gizle=[];kap=[];K={k['satir'] for k in J['kapali']}
+gz=N("346 637 2202 3222 8063 11447");O=z13c.O;W=z13c.W;J=z13c.J;gizle=[];kap=[];K={k['satir'] for k in J['kapali']}
 aday=set(T)
 for i,r,C in O:
     s=int(i[1:])

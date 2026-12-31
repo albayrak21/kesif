@@ -3,7 +3,7 @@ from karar12 import *
 def oku(s):
     t=json.load(open(glob.glob(f'/tmp/claude-tool-results/*/*{s}.txt')[0]))['result'];return json.JSONDecoder().raw_decode(t[t.index('\n[{')+1:])[0][0]
 B={**oku('f737a8e2')['r'],**oku('f24e102b')['r']};W={w[0]:w for w in oku('95baf222')['w']}
-J=json.load(open('dal/oneri/54il_1zayif/aday.json'));O,_=pickle.load(open('oa13.pkl','rb'));mes=lambda a,b,c,d:round(111320*math.hypot(a-c,(b-d)*math.cos(math.radians(a))))
+J=json.load(open('aday13.json'));O,_=pickle.load(open('oa13.pkl','rb'));mes=lambda a,b,c,d:round(111320*math.hypot(a-c,(b-d)*math.cos(math.radians(a))))
 YE={'restoran','kafe','bar','meyhane','kahvalti','magaza'};KOTU={'ulasim','konaklama','egitim','otopark','market','arac','hizmet','kamu','saglik','diger','magaza'}
 var=[];yeni=[];sor=[]
 for y in J['aday']:
