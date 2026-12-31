@@ -1373,6 +1373,58 @@ body { height: 100%; margin: 0; background: var(--zemin); color: var(--murekkep)
 .fk-sonraki .simge { transform: scaleX(-1); }
 .fk-yazi { position: absolute; left: 0; right: 0; bottom: 12px; margin: 0; padding: 0 16px; text-align: center; font: 500 14px/1.2 var(--yazi-dar); color: rgb(255 255 255 / .85); }
 .fk-yazi a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.ms-takip { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+.ms-takip .dugme { min-height: 36px; padding: 6px 16px; }
+.yorumlar { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.yorum { padding-bottom: 12px; border-bottom: 1px solid var(--cizgi); }
+.yorum:last-child { border-bottom: 0; padding-bottom: 0; }
+.yorum-bas { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.yorum-metin { margin: 6px 0 0; font-size: 15.5px; line-height: 1.45; white-space: pre-line; overflow-wrap: anywhere; }
+.yorum-alt { display: flex; gap: 12px; margin-top: 4px; }
+.yorum-alan { width: 100%; min-height: 0; resize: vertical; font: 400 16px/1.4 var(--yazi); }
+.soluk-bag { color: var(--soluk); font-weight: 500; font-size: 13px; }
+.kisi-ust { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px 18px; align-items: center; }
+.kisi-ust > .kisi-bio, .kisi-ust > .kisi-sosyal, .kisi-ust > .profil-eylem { grid-column: 1 / -1; }
+.levha.avatar.kisi-buyuk { width: 92px; height: 92px; border-radius: 50%; font-size: 40px; overflow: hidden; }
+.levha.avatar.kisi-buyuk img { width: 100%; height: 100%; object-fit: cover; }
+.kisi-sayilar { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 10px 0 0; padding: 0; }
+.kisi-sayilar li, .kisi-sayac { display: flex; flex-direction: column; align-items: flex-start; padding: 0; border: 0; background: none; color: inherit; font: 500 13px/1.25 var(--yazi-dar); cursor: pointer; }
+.kisi-sayilar strong { font: 700 18px/1.2 var(--yazi-dar); font-variant-numeric: tabular-nums; }
+.kisi-sayac:hover span { text-decoration: underline; }
+.kisi-bio { margin: 0; font-size: 15.5px; line-height: 1.45; white-space: pre-line; overflow-wrap: anywhere; }
+.kisi-sosyal { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; }
+.sosyal-bag { display: inline-block; padding: 6px 12px; border-radius: 999px; background: var(--vurgu-soluk); color: var(--murekkep); font: 600 13.5px/1.2 var(--yazi-dar); text-decoration: none; }
+.sosyal-bag:hover { text-decoration: underline; }
+.takip-dugme.dolu { background: var(--vurgu-dolgu); color: var(--vurgu-ustu); border-color: transparent; }
+.kisi-one ul { list-style: none; display: flex; gap: 10px; margin: 8px 0 0; padding: 0 0 4px; overflow-x: auto; }
+.one-kart { display: flex; flex-direction: column; gap: 3px; width: 116px; padding: 0; border: 0; background: none; color: inherit; text-align: left; cursor: pointer; }
+.one-kart img, .one-harf { width: 116px; height: 116px; border-radius: 16px; object-fit: cover; }
+.one-harf { font-size: 40px; background: var(--vurgu-soluk); color: var(--murekkep); }
+.one-ad { font: 600 14px/1.25 var(--yazi-dar); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.one-yer { color: var(--soluk); font-size: 12.5px; }
+.kisi-sekmeler { display: flex; gap: 2px; overflow-x: auto; border-bottom: 1px solid var(--cizgi); }
+.kisi-sekme { flex: none; min-height: 44px; padding: 8px 12px; border: 0; border-bottom: 2px solid transparent; background: none; color: var(--soluk); font: 600 14.5px/1 var(--yazi-dar); cursor: pointer; }
+.kisi-sekme[aria-selected="true"] { color: var(--murekkep); border-bottom-color: var(--murekkep); }
+.kisi-fotolar { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+.kisi-fotolar.mekanda { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); margin-bottom: 10px; }
+.kisi-fotolar .ms-foto { border-radius: 6px; }
+.kisi-fotolar .ms-foto img { aspect-ratio: 1; }
+.kisi-yorum { padding: 0 14px 12px 56px; margin: -4px 0 0; }
+.kisi-satiri { display: flex; align-items: center; padding-right: 10px; }
+.kisi-satiri .satir-ac { padding-right: 10px; }
+.kisi-satiri .dugme { flex: none; min-height: 34px; padding: 6px 12px; font-size: 14px; }
+.foto-onizleme img { display: block; width: 100%; max-height: 42vh; object-fit: contain; border-radius: 12px; background: var(--vurgu-soluk); }
+.foto-yer .yer-sonuc { margin-top: 6px; max-height: 220px; overflow-y: auto; }
+.foto-alt-baslik { margin: 10px 0 6px; }
+.fk-ic.paylasim { padding-bottom: 128px; }
+.fk-ic.paylasim .fk-resim { max-height: calc(100dvh - 190px); }
+.paylasim-yazi { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 14px; }
+.paylasim-yazi p { flex-basis: 100%; margin: 0; text-align: center; }
+.paylasim-yazi .bag { color: #fff; }
+.onay-satiri { display: flex; align-items: center; gap: 10px; min-height: 36px; font-size: 15px; cursor: pointer; }
+.onay-satiri input { flex: none; width: 18px; height: 18px; accent-color: var(--vurgu-dolgu); }
+.sosyal-alanlar summary { cursor: pointer; font: 600 15px/1.4 var(--yazi-dar); }
+.sosyal-alanlar .alan { margin-top: 10px; }
 .ms-foto-kunye { margin: 8px 0 0; font-size: 12px; color: var(--soluk); }
 
 .tara-alan { fill: var(--vurgu-dolgu); fill-opacity: .05; stroke: var(--vurgu-dolgu); stroke-opacity: .8; stroke-width: 2; stroke-dasharray: 6 5; }
@@ -2544,7 +2596,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
   const PUAN_ANAHTAR = 'kesif.puanlar', PUAN_AGIRLIK = 5, VARSAYILAN_ORT = 3.5;
   const benimPuanlarim = {};
   try { const v = JSON.parse(localStorage.getItem(PUAN_ANAHTAR) || '{}'); for (const [k, n] of Object.entries(v)) if (KIMLIK_KALIBI.test(k) && n >= 1 && n <= 5) benimPuanlarim[k] = n; } catch (e) { /* yok */ }
-  const benimPuanimiKaydet = () => { try { localStorage.setItem(PUAN_ANAHTAR, JSON.stringify(benimPuanlarim)); } catch (e) { /* bellekte */ } };
+  const benimPuanimiKaydet = () => { if (hesapHazir()) return; try { localStorage.setItem(PUAN_ANAHTAR, JSON.stringify(benimPuanlarim)); } catch (e) { /* bellekte */ } };
   const puanlamaAcik = kat => !!kategoriler[kat] && kategoriler[kat].puanlama !== false;
   const puanOzeti = m => (puanlamaAcik(m.kategori) && sayac.puan.harita && sayac.puan.harita.get(m.id)) || null;
   const virgul = n => n.toFixed(1).replace('.', ',');
@@ -2602,15 +2654,15 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
 
   function puanVer(m, n) {
     const durumYaz = metin => { const d = $('#msPuanDurum'); if (d) d.textContent = metin; };
-    const cihaz = cihazNumarasi(true);
+    const cihaz = cihazNumarasi(true) || (hesapHazir() ? hesap.profil.id : null);
     if (!AYAR.veritabani || !cihaz) { durumYaz('Puan vermek için tarayıcının bu siteye veri saklama izni vermesi gerekiyor.'); return; }
     const eski = benimPuanlarim[m.id];
     if (n == null) delete benimPuanlarim[m.id]; else benimPuanlarim[m.id] = n;
     benimPuanimiKaydet();
     puanBolumunuYenile();
     durumYaz('Kaydediliyor…');
-    rpc('puan_ver', { p_cihaz: cihaz, p_mekan: m.id, p_puan: n })
-      .then(() => { durumYaz(n == null ? 'Puanın kaldırıldı.' : 'Puanın kaydedildi.'); sayacGetir(sayac.puan, true); })
+    uyeRpc('puan_ver', { p_cihaz: cihaz, p_mekan: m.id, p_puan: n })
+      .then(() => { durumYaz(n == null ? 'Puanın kaldırıldı.' : 'Puanın kaydedildi.'); sayacGetir(sayac.puan, true); toplulukGetir(m.id, true); })
       .catch(hata => {
         if (eski == null) delete benimPuanlarim[m.id]; else benimPuanlarim[m.id] = eski;
         benimPuanimiKaydet();
@@ -4422,7 +4474,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
   }
   let yuklemeNo = 0;
   async function kendiProfilim() {
-    const { data, error } = await hesap.db.from('profil').select('id,kullanici_adi,ad,foto').maybeSingle();
+    const { data, error } = await hesap.db.from('profil').select(PROFIL_ALANLARI).maybeSingle();
     if (error) throw error;
     return data;
   }
@@ -4431,7 +4483,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     const o = hesap.oturum;
     if (!o) {
       hesap.durum = 'misafir'; hesap.profil = null; hesap.favori = null; hesap.yerel = null;
-      favoriler.clear(); listeler = []; kayitlilar = [];
+      favoriler.clear(); listeler = []; kayitlilar = []; sosyalDurumuBosalt();
       for (const uuid of [...kisiselYerler.keys()]) yerKaydiniKaldir(yerKimligi(uuid));
       kisiselYerler.clear();
       if (typeof secimiBitir === 'function') secimiBitir(true);
@@ -4441,12 +4493,12 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     hesap.durum = 'yukleniyor';
     hesapCizildi();
     try {
-      let { data: profil, error } = await hesap.db.from('profil').select('id,kullanici_adi,ad,foto').maybeSingle();
+      let { data: profil, error } = await hesap.db.from('profil').select(PROFIL_ALANLARI).maybeSingle();
       if (error) throw error;
       // Hesap açılırken seçilen kullanıcı adı (e-posta doğrulamasından sonra ilk girişte profil oluşur)
       const istenen = o.user.user_metadata && o.user.user_metadata.kullanici_adi;
       if (!profil && typeof istenen === 'string' && kaGecerli(istenen)) {
-        const r = await hesap.db.from('profil').insert({ id: o.user.id, kullanici_adi: istenen }).select('id,kullanici_adi,ad,foto').maybeSingle();
+        const r = await hesap.db.from('profil').insert({ id: o.user.id, kullanici_adi: istenen }).select(PROFIL_ALANLARI).maybeSingle();
         if (!r.error) profil = r.data;
         // Aynı anda iki yükleme olursa ikincisi "zaten var" (profil_pkey) alır: profil oluşmuştur, yeniden okunur.
         else if (r.error.code === '23505') profil = await kendiProfilim();
@@ -4457,6 +4509,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       await yerleriYukle();
       await listeleriYukle();
       try { await kayitlilariYukle(); } catch (h) { console.warn('Kaydedilen listeler alınamadı', h); }
+      try { await sosyalDurumuYukle(); } catch (h) { console.warn('Takip ve puanlar alınamadı', h); }
       if (no !== yuklemeNo) return;
       hesap.durum = 'hazir';
       hesap.yerel = yerelVeriOku();
@@ -4548,7 +4601,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       if (durum.sayfa && hesap.durum !== 'yukleniyor') sahiplikGetir(durum.sayfa);
     }
     if (!mekanlar) return;
-    if (durum.sayfa) etiketDurumunuGetir(durum.sayfa, true);   // "ben ekledim" işaretleri oturuma göre
+    if (durum.sayfa) { etiketDurumunuGetir(durum.sayfa, true); toplulukGetir(durum.sayfa, true); puanBolumunuYenile(); }   // "ben ekledim" işaretleri oturuma göre
     gorunumuYaz();
     guncelle();
     if (durum.sekme === 'sayfam') sayfamCiz();
@@ -4824,8 +4877,10 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     const ad = el('input', { type: 'text', maxlength: 40, autocomplete: 'name', value: (p && p.ad) || '' });
     const hata = el('p', { class: 'form-hata', role: 'alert' });
     const gonder = el('button', { class: 'dugme dugme-dolu', type: 'submit', text: p ? 'Kaydet' : 'Devam et' });
+    const ek = p ? profilEkAlanlari(p) : null;
     const form = el('form', { class: 'form-dikey', novalidate: true }, p ? profilFotoAlani() : null, ka.kap,
       alan('Görünen ad (isteğe bağlı)', ad, el('p', { class: 'alan-not', text: 'Profil sayfanda kullanıcı adının yanında görünür.' })),
+      ek ? ek.ogeler : null,
       p ? el('p', { class: 'alan-not', text: 'Kullanıcı adını değiştirirsen eski profil bağlantın çalışmaz; liste bağlantıların çalışmaya devam eder.' }) : null,
       hata, gonder);
     form.addEventListener('submit', async e => {
@@ -4836,10 +4891,12 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
         const s = await ka.denetle();
         if (s !== 'uygun') { hata.textContent = s === 'alinmis' ? 'Bu kullanıcı adı alınmış; başka bir ad seç.' : s ? 'Kullanıcı adını kurallara göre düzelt.' : 'Kullanıcı adı denetlenemedi. Yeniden dene.'; ka.giris.focus(); return; }
         const gorunen = ad.value.replace(/\s+/g, ' ').trim().slice(0, 40) || null;
+        const ekDeger = ek ? ek.oku() : {};
+        if (ekDeger.hata) { hata.textContent = ekDeger.hata; return; }
         const t = hesap.db.from('profil');
         const { data, error } = p
-          ? await t.update({ kullanici_adi: ka.giris.value, ad: gorunen }).eq('id', p.id).select('id,kullanici_adi,ad,foto').single()
-          : await t.insert({ id: hesap.oturum.user.id, kullanici_adi: ka.giris.value, ad: gorunen }).select('id,kullanici_adi,ad,foto').single();
+          ? await t.update({ kullanici_adi: ka.giris.value, ad: gorunen, ...ekDeger }).eq('id', p.id).select(PROFIL_ALANLARI).single()
+          : await t.insert({ id: hesap.oturum.user.id, kullanici_adi: ka.giris.value, ad: gorunen }).select(PROFIL_ALANLARI).single();
         if (error) {
           const metin = `${error.message || ''} ${error.details || ''}`;
           if (!p && error.code === '23505' && !/kullanici_adi/.test(metin)) {
@@ -4850,7 +4907,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
           hata.textContent = error.code === '23514' ? 'Kullanıcı adını ya da görünen adı kurallara göre düzelt.' : hataMetni(error);
           return;
         }
-        if (p) { hesap.profil = data; bildir('Profilin kaydedildi.'); if (sonra) sonra(); hesapCizildi(); }
+        if (p) { hesap.profil = data; if (kesfetAlt && kesfetAlt.tur === 'kisi') kesfetAlt = null; bildir('Profilin kaydedildi.'); if (sonra) sonra(); hesapCizildi(); }
         else { if (sonra) sonra(); hesapYukle(); }   // profil oluşunca favori listesi de oluşur: listeler yeniden okunur
       } finally { gonder.disabled = false; }
     });
@@ -4870,7 +4927,8 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
   }
 
   /* ---------- profil fotoğrafı (herkes görür), sağ üst hesap menüsü, ayarlar ---------- */
-  const DEPO_PROFIL = 'profil-foto';
+  const DEPO_PROFIL = 'profil-foto', DEPO_KULLANICI = 'kullanici-foto';
+  const PROFIL_ALANLARI = 'id,kullanici_adi,ad,foto,bio,sosyal,one_cikan,puan_gizli,takip_gizli';
   const profilFotoAdresi = yol => yol ? `${AYAR.veritabani.url}/storage/v1/object/public/${DEPO_PROFIL}/${yol.split('/').map(encodeURIComponent).join('/')}` : null;
   // Kişi simgesi: fotoğraf varsa fotoğraf, yoksa (ya da yüklenemezse) kullanıcı adının baş harfi.
   function avatar(kullaniciAdi, foto, sinif) {
@@ -4913,7 +4971,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     const depo = hesap.db.storage.from(DEPO_PROFIL);
     const r = await depo.upload(yol, blob, { contentType: 'image/webp', cacheControl: '31536000', upsert: false });
     if (r.error) throw r.error;
-    const { data, error } = await hesap.db.from('profil').update({ foto: yol }).eq('id', p.id).select('id,kullanici_adi,ad,foto').single();
+    const { data, error } = await hesap.db.from('profil').update({ foto: yol }).eq('id', p.id).select(PROFIL_ALANLARI).single();
     if (error) { depo.remove([yol]).catch(() => {}); throw error; }
     if (eski) depo.remove([eski]).catch(() => {});
     hesap.profil = data;
@@ -4923,7 +4981,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
   async function profilFotoKaldir() {
     const p = hesap.profil, eski = p.foto;
     if (!eski) return;
-    const { data, error } = await hesap.db.from('profil').update({ foto: null }).eq('id', p.id).select('id,kullanici_adi,ad,foto').single();
+    const { data, error } = await hesap.db.from('profil').update({ foto: null }).eq('id', p.id).select(PROFIL_ALANLARI).single();
     if (error) throw error;
     hesap.db.storage.from(DEPO_PROFIL).remove([eski]).catch(() => {});
     hesap.profil = data;
@@ -5134,6 +5192,11 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
   async function hesabiSil() {
     const p = hesap.profil;
     if (p && p.foto) { try { await hesap.db.storage.from(DEPO_PROFIL).remove([p.foto]); } catch (e) { /* dosya kalırsa sorun değil */ } }
+    try {   // paylaşılan fotoğrafların dosyaları da silinir
+      const { data } = await hesap.db.from('paylasim').select('yol,kucuk_yol');
+      const yollar = (data || []).flatMap(f => [f.yol, f.kucuk_yol]);
+      for (let i = 0; i < yollar.length; i += 100) await hesap.db.storage.from(DEPO_KULLANICI).remove(yollar.slice(i, i + 100));
+    } catch (e) { /* dosya kalırsa sorun değil */ }
     await uyeRpc('hesabimi_sil');
     try { await hesap.db.auth.signOut({ scope: 'local' }); } catch (e) { /* oturum zaten geçersiz */ }
     if ($('#diyalog').open) $('#diyalog').close();
@@ -5202,6 +5265,8 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       profilDuzenleniyor ? profilFormu(() => { profilDuzenleniyor = false; }) : null,
       // Profilimi gör, Ayarlar ve Çıkış sağ üstteki hesap menüsünde; burada yalnız profile özgü iki eylem.
       el('div', { class: 'profil-eylem' },
+        eylem('Profilimi gör', () => altGorunumeGit(`#@${p.kullanici_adi}`), 'dugme secili-dugme'),
+        eylem('Fotoğraf paylaş', () => fotoPaylasDiyalogu(null)),
         eylem(profilDuzenleniyor ? 'Vazgeç' : 'Profili düzenle', () => { profilDuzenleniyor = !profilDuzenleniyor; sayfamCiz(); }),
         eylem('Profili paylaş', () => baglantiPaylas(profilBaglantisi(p.kullanici_adi), `@${p.kullanici_adi} · Keşif`))),
       el('p', { class: 'ipucu', text: 'E-posta adresin yalnızca sana görünür.' }));
@@ -5410,7 +5475,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
               l.idler = listeIdleri(l, veri.kullanici_adi);
               l.kayitBaz = (Number(l.kayit_sayisi) || 0) - (l.kaydettim ? 1 : 0);   // benim kaydım hariç sayı
             }
-            await kimlikleriYukle(ls.flatMap(l => l.idler));
+            await kimlikleriYukle([...ls.flatMap(l => l.idler), ...(a.tur === 'kisi' ? [...(veri.one_cikan || []), ...(veri.mekanlar || []), ...[...(veri.puanlar || []), ...(veri.yorumlar || []), ...(veri.fotolar || [])].map(x => x.mekan)].filter(Boolean) : [])]);
             if (kesfetAlt !== bu) return;
             bu.veri = veri; bu.durum = 'tamam';
           }
@@ -5489,23 +5554,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     } else if (a.durum === 'yok') {
       ogeler.push(el('p', { class: 'raf-bos', text: a.tur === 'kisi' ? `@${a.deger} adında bir kullanıcı yok.` : 'Liste bulunamadı. Silinmiş ya da sahibi tarafından gizlenmiş olabilir.' }));
     } else if (a.tur === 'kisi') {
-      const v = a.veri;
-      const sayi = v.listeler.length;
-      ogeler.push(el('div', { class: 'kutu' },
-        el('div', { class: 'profil-bas' }, avatar(v.kullanici_adi, v.foto),
-          el('div', null, el('h2', { class: 'profil-ad', text: `@${v.kullanici_adi}` }),
-            el('p', { class: 'profil-alt', text: [v.ad, sayi ? `${sayi} herkese açık liste` : null].filter(Boolean).join(' · ') }))),
-        (() => {
-          const b = el('button', { class: 'dugme', type: 'button', text: 'Profil bağlantısı' });
-          b.addEventListener('click', () => baglantiPaylas(profilBaglantisi(v.kullanici_adi), `@${v.kullanici_adi} · Keşif`));
-          const kendi = v.benim ? el('button', { class: 'dugme', type: 'button', text: 'Sayfam\'a git' }) : null;
-          if (kendi) kendi.addEventListener('click', () => sekmeyeGec('sayfam'));
-          return el('div', { class: 'profil-eylem' }, b, kendi);
-        })()));
-      if (v.benim) ogeler.push(el('p', { class: 'kutu vurgulu', text: 'Başkaları sayfanı böyle görür. Gizli ve yalnız bağlantıyla paylaşılan listelerin burada görünmez.' }));
-      else if (sayi) ogeler.push(el('p', { class: 'ipucu', text: KAYDET_KOPYALA_NOTU }));
-      ogeler.push(sayi ? v.listeler.map(l => digerListeBolumu(l, v.kullanici_adi, v.benim, false))
-        : el('p', { class: 'raf-bos', text: v.benim ? 'Herkese açık listen yok. Sayfam\'dan bir listenin görünürlüğünü "Herkese açık" yapabilirsin.' : 'Herkese açık listesi yok.' }));
+      ogeler.push(...kisiSayfasi(a));
     } else {
       const v = a.veri;
       const kisi = v.secki ? sahipEtiketi(SECKI_AD) : el('button', { class: 'bag kisi-bag', type: 'button' }, avatar(v.kullanici_adi, v.sahip_foto, 'mini'), `@${v.kullanici_adi}`);
@@ -5516,6 +5565,370 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       if (!v.benim) ogeler.push(el('p', { class: 'ipucu', text: KAYDET_KOPYALA_NOTU }));
     }
     $('#raflar').replaceChildren(...ogeler.flat());
+  }
+
+  /* ---------- kullanıcı sayfaları, takip, yorum, fotoğraf paylaşımı ---------- */
+  // Veri: takip, mekan_takip, yorum, paylasim, puan (sql/sosyal_profil.sql). Herkes yalnız kendininkini yazar; başkasını
+  // okuma profil_getir / takip_listesi / mekan_topluluk fonksiyonlarıyla. Gizlenen içerik (yönetim) hiç dönmez.
+  const SOSYAL = [
+    ['instagram', 'Instagram', u => `https://www.instagram.com/${u}`, 'kullanıcı adın'],
+    ['x', 'X (Twitter)', u => `https://x.com/${u}`, 'kullanıcı adın'],
+    ['facebook', 'Facebook', u => `https://www.facebook.com/${u}`, 'kullanıcı adın ya da sayfan'],
+    ['snapchat', 'Snapchat', u => `https://www.snapchat.com/add/${u}`, 'kullanıcı adın'],
+    ['tiktok', 'TikTok', u => `https://www.tiktok.com/@${u}`, 'kullanıcı adın'],
+    ['youtube', 'YouTube', u => `https://www.youtube.com/@${u}`, 'kanal adın'],
+    ['web', 'Web sitesi', u => u, 'https://…'],
+  ];
+  const mekanTakibi = new Set();
+  const topluluk = new Map();   // mekan kimliği → { durum, veri }
+  const toplulukVeri = id => (topluluk.get(id) || {}).veri || {};
+  const kullaniciFotoAdresi = yol => `${AYAR.veritabani.url}/storage/v1/object/public/${DEPO_KULLANICI}/${yol.split('/').map(encodeURIComponent).join('/')}`;
+  const girisliyken = (neden, is) => { if (hesapHazir()) is(); else girisIste(neden, is); };
+  const metinDugmesi = (metin, is, sinif = 'dugme') => { const b = el('button', { class: sinif, type: 'button', text: metin }); b.addEventListener('click', is); return b; };
+  const zamanYaz = z => { const t = new Date(z), g = Math.floor((Date.now() - t) / 864e5); return g < 1 ? 'bugün' : g < 7 ? `${g} gün önce` : kisaTarih(t.getTime()); };
+  let misafirPuanlari = null;
+  async function sosyalDurumuYukle() {
+    const v = await uyeRpc('sosyal_durumum');
+    mekanTakibi.clear();
+    for (const id of (v && v.mekanlar) || []) mekanTakibi.add(id);
+    if (!misafirPuanlari) misafirPuanlari = { ...benimPuanlarim };
+    for (const k of Object.keys(benimPuanlarim)) delete benimPuanlarim[k];
+    Object.assign(benimPuanlarim, (v && v.puanlar) || {});
+  }
+  function sosyalDurumuBosalt() {
+    mekanTakibi.clear(); topluluk.clear();
+    if (misafirPuanlari) { for (const k of Object.keys(benimPuanlarim)) delete benimPuanlarim[k]; Object.assign(benimPuanlarim, misafirPuanlari); misafirPuanlari = null; }
+  }
+  async function toplulukGetir(id, zorla) {
+    const var_ = topluluk.get(id);
+    if (!AYAR.veritabani || String(id).startsWith('yer-') || (var_ && (var_.durum === 'yukleniyor' || (var_.durum === 'tamam' && !zorla)))) return;
+    topluluk.set(id, { durum: 'yukleniyor', veri: var_ && var_.veri });
+    try { topluluk.set(id, { durum: 'tamam', veri: await uyeRpc('mekan_topluluk', { p_mekan: id }) || {} }); }
+    catch (h) { console.warn('Yorumlar alınamadı', h); topluluk.set(id, { durum: 'hata', veri: var_ && var_.veri }); }
+    if (durum.sayfa !== id) return;
+    const m = mekanBul(id);
+    if (!m) return;
+    fotoBolumunuYenile(id);
+    const y = $('#msYorum'), yazi = $('#yorumMetin');
+    if (y && !(yazi && yazi === document.activeElement)) y.replaceWith(yorumBolumu(m));
+    const t = $('#msTakip');
+    if (t) t.replaceWith(takipSatiri(m));
+  }
+
+  // --- mekan sayfası: takip et / profilimde öne çıkar
+  function takipSatiri(m) {
+    if (kisiselMi(m)) return null;
+    const ediyor = mekanTakibi.has(m.id), n = toplulukVeri(m.id).takipci || 0;
+    const one = hesapHazir() && (hesap.profil.one_cikan || []).includes(m.id);
+    const takip = metinDugmesi(ediyor ? 'Takiptesin ✓' : 'Takip et', () => girisliyken(`${m.ad} yerini takip etmek için giriş yap.`, () => mekanTakipEt(m, !mekanTakibi.has(m.id))), ediyor ? 'dugme secili-dugme' : 'dugme');
+    takip.setAttribute('aria-pressed', String(ediyor));
+    const oneD = metinDugmesi(one ? 'Profilimde öne çıkıyor ✓' : 'Profilimde öne çıkar', () => girisliyken('Yeri profilinde öne çıkarmak için giriş yap.', () => oneCikar(m)), 'bag');
+    return el('div', { class: 'ms-takip', id: 'msTakip' }, takip, n ? el('span', { class: 'ms-not', text: `${sayiBicim.format(n)} takipçi` }) : null, oneD);
+  }
+  async function mekanTakipEt(m, ekle) {
+    const t = hesap.db.from('mekan_takip');
+    const { error } = ekle ? await t.insert({ mekan_id: m.id }) : await t.delete().eq('mekan_id', m.id).eq('kullanici', hesap.profil.id);
+    if (error && error.code !== '23505') { bildir(hataMetni(error)); return; }
+    if (ekle) mekanTakibi.add(m.id); else mekanTakibi.delete(m.id);
+    bildir(ekle ? `${m.ad} takip ediliyor. Profilinde "Mekanlar"da görünür.` : `${m.ad} takipten çıkarıldı.`);
+    toplulukGetir(m.id, true);
+  }
+  async function oneCikar(m) {
+    const simdi = hesap.profil.one_cikan || [], var_ = simdi.includes(m.id);
+    if (!var_ && simdi.length >= 6) { bildir('En çok 6 yer öne çıkarabilirsin. Önce birini kaldır.'); return; }
+    const yeni = var_ ? simdi.filter(x => x !== m.id) : [...simdi, m.id];
+    const { data, error } = await hesap.db.from('profil').update({ one_cikan: yeni }).eq('id', hesap.profil.id).select(PROFIL_ALANLARI).single();
+    if (error) { bildir(hataMetni(error)); return; }
+    hesap.profil = data;
+    bildir(var_ ? 'Öne çıkanlardan kaldırıldı.' : `${m.ad} profilinde öne çıkıyor.`);
+    const t = $('#msTakip');
+    if (t) t.replaceWith(takipSatiri(m));
+  }
+
+  // --- mekan sayfası: yorumlar
+  const kisiDugmesi = (k, sinif = 'bag kisi-bag') => { const b = el('button', { class: sinif, type: 'button' }, avatar(k.kullanici_adi, k.foto, 'mini'), `@${k.kullanici_adi}`); b.addEventListener('click', () => sayfayiKapat(() => altGorunumeGit(`#@${k.kullanici_adi}`), true)); return b; };
+  function yorumBolumu(m) {
+    if (kisiselMi(m)) return null;
+    const k = topluluk.get(m.id) || { durum: 'yukleniyor' }, v = k.veri || {};
+    const liste = v.yorumlar || [], benim = liste.find(y => y.benim);
+    const yazAc = () => {
+      const alan_ = el('textarea', { class: 'ara yorum-alan', id: 'yorumMetin', maxlength: 1000, rows: 4, placeholder: 'Nasıl buldun? Gidecek olana ne söylersin?', 'aria-label': 'Yorumun' });
+      alan_.value = benim ? benim.metin : '';
+      const hata = el('p', { class: 'form-hata', role: 'alert' });
+      const gonder = el('button', { class: 'dugme dugme-dolu', type: 'submit', text: benim ? 'Kaydet' : 'Yorumu paylaş' });
+      const form = el('form', { class: 'form-dikey' }, alan_, el('p', { class: 'alan-not', text: `Kullanıcı adınla (@${hesap.profil.kullanici_adi}) herkese görünür.` }), hata, el('div', { class: 'profil-eylem' }, gonder, metinDugmesi('Vazgeç', () => { alan_.blur(); $('#msYorum').replaceWith(yorumBolumu(m)); })));
+      form.addEventListener('submit', async e => {
+        e.preventDefault();
+        const metin = alan_.value.trim();
+        if (metin.length < 2) { hata.textContent = 'Biraz daha yaz.'; return; }
+        gonder.disabled = true;
+        const t = hesap.db.from('yorum');
+        const { error } = benim ? await t.update({ metin }).eq('id', benim.id) : await t.insert({ mekan_id: m.id, metin });
+        gonder.disabled = false;
+        if (error) { hata.textContent = error.code === '23505' ? 'Bu yere zaten yorum yazdın; sayfayı yenileyip düzenleyebilirsin.' : hataMetni(error); return; }
+        alan_.blur();
+        bildir(benim ? 'Yorumun güncellendi.' : 'Yorumun paylaşıldı.');
+        await toplulukGetir(m.id, true);
+      });
+      $('#msYorumYaz').replaceChildren(form);
+      alan_.focus();
+    };
+    const satirlar = liste.map(y => el('li', { class: 'yorum' },
+      el('div', { class: 'yorum-bas' }, kisiDugmesi(y), y.puan ? el('span', { class: 'satir-puan', 'aria-label': `${y.puan} yıldız` }, simge('yildiz'), String(y.puan)) : null, el('span', { class: 'ms-not', text: `${zamanYaz(y.zaman)}${y.duzenlendi ? ' · düzenlendi' : ''}` })),
+      el('p', { class: 'yorum-metin', text: y.metin }),
+      el('div', { class: 'yorum-alt' }, y.benim ? [metinDugmesi('Düzenle', yazAc, 'bag'), metinDugmesi('Sil', async () => {
+        const { error } = await hesap.db.from('yorum').delete().eq('id', y.id);
+        if (error) { bildir(hataMetni(error)); return; }
+        bildir('Yorumun silindi.'); toplulukGetir(m.id, true);
+      }, 'bag tehlike')] : metinDugmesi('Bildir', () => bildirDiyalogu('yorum', y.id), 'bag soluk-bag'))));
+    return el('section', { class: 'ms-bolum', id: 'msYorum', 'aria-label': 'Yorumlar' },
+      el('div', { class: 'ms-bolum-bas' }, el('h3', { text: 'Yorumlar' }), v.yorum_sayisi ? el('span', { class: 'ms-etiket', text: `${v.yorum_sayisi} yorum` }) : null),
+      k.durum === 'yukleniyor' && !k.veri ? el('p', { class: 'ms-bos', text: 'Yorumlar yükleniyor…' }) : k.durum === 'hata' && !k.veri ? el('p', { class: 'ms-bos', text: 'Yorumlar şu an alınamadı.' })
+        : satirlar.length ? el('ul', { class: 'yorumlar' }, satirlar) : el('p', { class: 'ms-bos', text: 'Henüz yorum yok. İlk yorumu sen yaz.' }),
+      el('div', { id: 'msYorumYaz' }, benim ? null : metinDugmesi('Yorum yaz', () => girisliyken('Yorum yazmak için giriş yap.', yazAc))));
+  }
+  function bildirDiyalogu(tur, hedef) {
+    girisliyken('Bildirmek için giriş yap.', () => {
+      const sec = el('select', { 'aria-label': 'Neden' }, ['Uygunsuz ya da rahatsız edici', 'Spam ya da reklam', 'Bana ya da bir başkasına ait, izinsiz', 'Yanlış yer / yanıltıcı', 'Diğer'].map(x => el('option', { value: x, text: x })));
+      const gonder = metinDugmesi('Bildir', async () => {
+        gonder.disabled = true;
+        const { error } = await hesap.db.from('icerik_bildirim').insert({ tur, hedef, neden: sec.value });
+        $('#diyalog').close();
+        bildir(!error || error.code === '23505' ? 'Bildirimin alındı. İnceleyeceğiz.' : hataMetni(error));
+      }, 'dugme dugme-dolu');
+      if ($('#fotoKutusu').open) $('#fotoKutusu').close();
+      diyalogAc('İçeriği bildir', el('div', { class: 'form-dikey' }, el('p', { class: 'ipucu', text: 'Bildirdiğin kişi bunu senin yaptığını görmez.' }), sec, gonder));
+    });
+  }
+
+  // --- fotoğraflar
+  function fotoIzgarasi(liste, baglam) {
+    return el('ul', { class: `kisi-fotolar${baglam ? ` ${baglam}` : ''}` }, liste.map((f, i) => {
+      const b = el('button', { class: 'ms-foto', type: 'button', 'aria-label': f.aciklama || `${i + 1}. fotoğraf` }, el('img', { src: kullaniciFotoAdresi(f.kucuk_yol), alt: '', loading: 'lazy', decoding: 'async' }));
+      b.addEventListener('click', () => paylasimAc(liste, i));
+      return el('li', null, b);
+    }));
+  }
+  function ziyaretciFotolari(m) {
+    if (kisiselMi(m)) return [];
+    const f = toplulukVeri(m.id).fotolar || [];
+    return [f.length ? el('p', { class: 'ms-not foto-alt-baslik', text: `Ziyaretçilerden · ${f.length} fotoğraf` }) : null, f.length ? fotoIzgarasi(f, 'mekanda') : null,
+      metinDugmesi('Fotoğraf ekle', () => girisliyken('Fotoğraf paylaşmak için giriş yap.', () => fotoPaylasDiyalogu(m)))].filter(Boolean);
+  }
+  function paylasimAc(liste, i) {
+    const kutu = $('#fotoKutusu');
+    let sira = i;
+    const resim = el('img', { class: 'fk-resim', alt: '' }), yazi = el('div', { class: 'fk-yazi paylasim-yazi', role: 'status', 'aria-live': 'polite' });
+    const git = n => {
+      sira = (n + liste.length) % liste.length;
+      const f = liste[sira], m = f.mekan && mekanBul(f.mekan);
+      resim.src = kullaniciFotoAdresi(f.yol); resim.alt = f.aciklama || 'Fotoğraf';
+      if (f.genislik && f.yukseklik) { resim.width = f.genislik; resim.height = f.yukseklik; }
+      const kim = f.kullanici_adi || (kesfetAlt && kesfetAlt.veri && kesfetAlt.veri.kullanici_adi);
+      yazi.replaceChildren(...[
+        kim ? metinDugmesi(`@${kim}`, () => { kutu.close(); sayfayiKapat(() => altGorunumeGit(`#@${kim}`), true); }, 'bag') : null,
+        m ? metinDugmesi(m.ad, () => { kutu.close(); if (durum.sayfa !== m.id) mekanSayfasiniAc(m, { kaynak: 'kesfet' }); }, 'bag') : null,
+        f.aciklama ? el('p', { text: f.aciklama }) : null,
+        el('span', { text: `${zamanYaz(f.zaman)}${liste.length > 1 ? ` · ${sira + 1} / ${liste.length}` : ''}` }),
+        f.benim ? metinDugmesi('Sil', () => fotoSil(f), 'bag') : metinDugmesi('Bildir', () => bildirDiyalogu('foto', f.id), 'bag')].filter(Boolean));
+    };
+    const dugme = (sinif, etiket, ad, is) => { const b = el('button', { class: `fk-dugme ${sinif}`, type: 'button', 'aria-label': etiket, title: etiket }, simge(ad)); b.addEventListener('click', is); return b; };
+    kutu.replaceChildren(el('div', { class: 'fk-ic paylasim' }, dugme('fk-kapat', 'Kapat', 'yok', () => kutu.close()), resim,
+      liste.length > 1 ? dugme('fk-onceki', 'Önceki', 'geri', () => git(sira - 1)) : null, liste.length > 1 ? dugme('fk-sonraki', 'Sonraki', 'geri', () => git(sira + 1)) : null, yazi));
+    kutu.onkeydown = e => { if (e.key === 'ArrowLeft') git(sira - 1); if (e.key === 'ArrowRight') git(sira + 1); };
+    git(i);
+    if (!kutu.open) kutu.showModal();
+  }
+  async function fotoSil(f) {
+    const { error } = await hesap.db.from('paylasim').delete().eq('id', f.id);
+    if (error) { bildir(hataMetni(error)); return; }
+    hesap.db.storage.from(DEPO_KULLANICI).remove([f.yol, f.kucuk_yol]).catch(() => {});
+    if ($('#fotoKutusu').open) $('#fotoKutusu').close();
+    bildir('Fotoğrafın silindi.');
+    if (f.mekan) toplulukGetir(f.mekan, true);
+    kisiSayfasiniTazele();
+  }
+  function fotoPaylasDiyalogu(m) {
+    let dosya = null, yer = m || null, adres = null;
+    const secici = el('input', { type: 'file', accept: 'image/*', hidden: true, 'aria-label': 'Fotoğraf seç' });
+    const onizleme = el('div', { class: 'foto-onizleme' });
+    const sec = metinDugmesi('Fotoğraf seç', () => secici.click());
+    secici.addEventListener('change', () => {
+      const d = secici.files && secici.files[0]; secici.value = '';
+      if (!d) return;
+      if (!/^image\//.test(d.type) || d.size > 20 * 1024 * 1024) { hata.textContent = 'En çok 20 MB\'lık bir fotoğraf seç.'; return; }
+      hata.textContent = ''; dosya = d;
+      if (adres) URL.revokeObjectURL(adres);
+      adres = URL.createObjectURL(d);
+      onizleme.replaceChildren(el('img', { src: adres, alt: 'Seçtiğin fotoğraf' })); sec.textContent = 'Başka fotoğraf seç'; paylas.disabled = false;
+    });
+    const yerKap = el('div', { class: 'foto-yer' });
+    const yerCiz = () => {
+      if (yer) { yerKap.replaceChildren(el('span', { class: 'cip' }, el('span', { class: 'cip-ad', text: `${yer.ad} · ${yerYazisi(yer)}` }), (b => { b.setAttribute('aria-label', 'Yeri kaldır'); b.append(simge('yok')); return b; })(metinDugmesi('', () => { yer = null; yerCiz(); }, '')))); return; }
+      const giris = el('input', { type: 'search', class: 'ara', placeholder: 'Neresi? Yer adı yaz (isteğe bağlı)', 'aria-label': 'Yer ara', autocomplete: 'off' });
+      const sonuc = el('ul', { class: 'satirlar yer-sonuc', hidden: true });
+      let bekle = null, no = 0;
+      giris.addEventListener('input', () => {
+        clearTimeout(bekle); const q = duz(giris.value.trim()); const bu = ++no;
+        if (q.length < 3) { sonuc.hidden = true; return; }
+        bekle = setTimeout(async () => {
+          let l = [];
+          try { l = await sunucudaAra(JSON.stringify({ q, kats: Object.keys(kategoriler).filter(k => k !== TUMU), sinir: 8, il: null, ilce: null, kutu: null })); } catch (e) { /* sonuç yok */ }
+          if (bu !== no) return;
+          mekanlariEkle(l);
+          sonuc.replaceChildren(...(l.length ? l.slice(0, 8).map(x => { const b = metinDugmesi('', () => { yer = bolge.dizin.get(x.id) || x; yerCiz(); }, 'satir-ac'); b.append(levhaSol(kategoriHarfi(x.kategori), 'harf'), el('span', { class: 'satir-govde' }, el('span', { class: 'satir-ad', text: x.ad }), el('span', { class: 'satir-alt', text: yerYazisi(x) }))); return el('li', { class: 'satir' }, b); }) : [el('li', { class: 'raf-bos', text: 'Bu adla bir yer yok.' })]));
+          sonuc.hidden = false;
+        }, 300);
+      });
+      yerKap.replaceChildren(giris, sonuc);
+    };
+    const aciklama = el('textarea', { class: 'ara yorum-alan', rows: 2, maxlength: 300, placeholder: 'Açıklama yaz (isteğe bağlı)', 'aria-label': 'Açıklama' });
+    const hata = el('p', { class: 'form-hata', role: 'alert' });
+    const paylas = metinDugmesi('Paylaş', async () => {
+      if (!dosya) return;
+      paylas.disabled = true; paylas.textContent = 'Yükleniyor…'; hata.textContent = '';
+      const depo = hesap.db.storage.from(DEPO_KULLANICI), kok_ = `${hesap.oturum.user.id}/${crypto.randomUUID()}`, yol = `${kok_}.webp`, kucuk = `${kok_}-k.webp`;
+      try {
+        let b = await fotoHazirlaSahip(dosya, 1600, 0.82);
+        if (b.blob.size > 1000 * 1024) b = await fotoHazirlaSahip(dosya, 1280, 0.7);
+        const kk = await fotoKare(dosya, 480, 0.78);
+        for (const [y, x] of [[yol, b.blob], [kucuk, kk]]) { const r_ = await depo.upload(y, x, { contentType: 'image/webp', cacheControl: '31536000', upsert: false }); if (r_.error) throw r_.error; }
+        const { error } = await hesap.db.from('paylasim').insert({ mekan_id: yer ? yer.id : null, yol, kucuk_yol: kucuk, genislik: b.w, yukseklik: b.h, aciklama: aciklama.value.trim() || null });
+        if (error) throw error;
+        $('#diyalog').close();
+        bildir('Fotoğrafın paylaşıldı.');
+        if (yer) toplulukGetir(yer.id, true);
+        kisiSayfasiniTazele();
+      } catch (h) {
+        depo.remove([yol, kucuk]).catch(() => {});
+        console.warn(h); hata.textContent = h && ['acilamadi', 'webp'].includes(h.message) ? 'Bu fotoğraf açılamadı. Başka bir dosya dene.' : hataMetni(h, 'Fotoğraf yüklenemedi. Yeniden dene.');
+        paylas.disabled = false; paylas.textContent = 'Paylaş';
+      }
+    }, 'dugme dugme-dolu');
+    paylas.disabled = true;
+    yerCiz();
+    diyalogAc('Fotoğraf paylaş', el('div', { class: 'form-dikey' }, onizleme, sec, secici, yerKap, aciklama,
+      el('p', { class: 'alan-not', text: 'Herkes görür. Fotoğraftaki konum bilgisi (EXIF) silinir. Başkalarının izinsiz fotoğrafını paylaşma.' }), hata, paylas));
+  }
+
+  // --- profil: ek alanlar
+  function sosyalAyikla(k, ham) {
+    let v = ham.trim();
+    if (!v) return '';
+    if (k === 'web') return /^https?:\/\//i.test(v) ? v.replace(/^http:/i, 'https:') : `https://${v}`;
+    const id = v.match(/profile\.php\?id=(\d+)/);
+    if (id) return id[1];
+    v = v.replace(/^https?:\/\//i, '').replace(/^(www\.|m\.)?[a-z]+\.com\/(add\/|c\/|channel\/)?/i, '').replace(/[/?#].*$/, '').replace(/^@/, '');
+    return v;
+  }
+  function profilEkAlanlari(p) {
+    const bio = el('textarea', { class: 'ara yorum-alan', rows: 3, maxlength: 160, placeholder: 'Kendini kısaca anlat' });
+    bio.value = p.bio || '';
+    const g = SOSYAL.map(([k, ad, , yer]) => [k, ad, el('input', { type: 'text', maxlength: 200, autocomplete: 'off', autocapitalize: 'none', placeholder: yer, value: (p.sosyal || {})[k] || '' })]);
+    const kutu = (metin, acik) => { const i = el('input', { type: 'checkbox' }); i.checked = acik; return [i, el('label', { class: 'onay-satiri' }, i, metin)]; };
+    const [puan, puanS] = kutu('Verdiğim puanlar profilimde görünsün', !p.puan_gizli), [takip, takipS] = kutu('Takip ettiklerim ve takipçilerim listesi görünsün', !p.takip_gizli);
+    return {
+      ogeler: [alan('Hakkında', bio), el('details', { class: 'sosyal-alanlar', open: Object.keys(p.sosyal || {}).length > 0 }, el('summary', { text: 'Sosyal medya hesapların' }), g.map(([, ad, i]) => alan(ad, i))),
+        el('div', { class: 'alan' }, el('span', { class: 'alan-etiket', text: 'Gizlilik' }), puanS, takipS, el('p', { class: 'alan-not', text: 'Yorumların ve paylaştığın fotoğraflar herkese görünür. Takipçi sayısı her zaman görünür.' }))],
+      oku() {
+        const sosyal = {};
+        for (const [k, ad, i] of g) {
+          const v = sosyalAyikla(k, i.value);
+          if (!v) continue;
+          if (k === 'web' ? !/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}([/?#][^\s<>"']*)?$/i.test(v) || v.length > 200 : !/^[A-Za-z0-9._-]{1,60}$/.test(v)) { i.focus(); return { hata: `${ad}: yalnız kullanıcı adını ya da bağlantısını yaz.` }; }
+          sosyal[k] = v;
+        }
+        return { bio: bio.value.trim() || null, sosyal, puan_gizli: !puan.checked, takip_gizli: !takip.checked };
+      },
+    };
+  }
+
+  // --- kişi sayfası
+  function kisiSayfasiniTazele() {
+    if (!kesfetAlt || kesfetAlt.tur !== 'kisi') return;
+    const a = { anahtar: kesfetAlt.anahtar, tur: 'kisi', deger: kesfetAlt.deger, sekme: kesfetAlt.sekme };
+    const kaydir = $('#kesfet').scrollTop, gorunur = durum.sekme === 'kesfet' && !durum.sayfa;
+    kesfetAlt = null;
+    if (gorunur) altGorunumAc(a).then(() => { $('#kesfet').scrollTop = kaydir; });
+  }
+  async function kisiyiTakipEt(k, ekle) {
+    const t = hesap.db.from('takip');
+    const { error } = ekle ? await t.insert({ takip_edilen: k.id }) : await t.delete().eq('takip_edilen', k.id).eq('takip_eden', hesap.profil.id);
+    if (error && error.code !== '23505') { bildir(hataMetni(error)); return false; }
+    k.takip_ediyorum = ekle;
+    return true;
+  }
+  function takipDugmesi(k, sonra) {
+    const b = metinDugmesi('', () => girisliyken(`@${k.kullanici_adi} kullanıcısını takip etmek için giriş yap.`, async () => {
+      if (k.id === hesap.profil.id) return;
+      b.disabled = true;
+      const ok = await kisiyiTakipEt(k, !k.takip_ediyorum);
+      b.disabled = false;
+      if (ok) { yaz(); if (sonra) sonra(k.takip_ediyorum); }
+    }));
+    const yaz = () => { b.textContent = k.takip_ediyorum ? 'Takiptesin ✓' : k.beni_takip ? 'Sen de takip et' : 'Takip et'; b.className = `dugme takip-dugme${k.takip_ediyorum ? ' secili-dugme' : ' dolu'}`; b.setAttribute('aria-pressed', String(!!k.takip_ediyorum)); };
+    yaz();
+    return b;
+  }
+  async function takipListesiAc(v, tur) {
+    const kap = el('div', null, el('p', { class: 'raf-bos', text: 'Yükleniyor…' }));
+    diyalogAc(tur === 'takipci' ? `@${v.kullanici_adi} · takipçiler` : `@${v.kullanici_adi} · takip ettikleri`, kap);
+    const liste = el('ul', { class: 'satirlar' });
+    const getir = async bas => {
+      try {
+        const d = await uyeRpc('takip_listesi', { p_kullanici_adi: v.kullanici_adi, p_tur: tur, p_offset: bas });
+        if (d.gizli) { kap.replaceChildren(el('p', { class: 'raf-bos', text: 'Bu liste gizli.' })); return; }
+        liste.append(...d.kisiler.map(k => {
+          const ac = metinDugmesi('', () => { $('#diyalog').close(); altGorunumeGit(`#@${k.kullanici_adi}`); }, 'satir-ac');
+          ac.append(avatar(k.kullanici_adi, k.foto, 'satir-sol harf'), el('span', { class: 'satir-govde' }, el('span', { class: 'satir-ad', text: `@${k.kullanici_adi}` }), k.ad ? el('span', { class: 'satir-alt', text: k.ad }) : null));
+          return el('li', { class: 'satir kisi-satiri' }, ac, k.benim ? null : takipDugmesi(k));
+        }));
+        kap.replaceChildren(liste.children.length ? liste : el('p', { class: 'raf-bos', text: tur === 'takipci' ? 'Henüz takipçisi yok.' : 'Henüz kimseyi takip etmiyor.' }),
+          ...(d.kisiler.length === 50 ? [metinDugmesi('Daha fazla göster', () => getir(liste.children.length))] : []));
+      } catch (h) { kap.replaceChildren(el('p', { class: 'raf-bos', text: 'Liste şu an alınamadı.' })); }
+    };
+    getir(0);
+  }
+  function kisiSayfasi(a) {
+    const v = a.veri, n = v.sayilar || {};
+    const yerSatiri = (id, olcu, alt) => {
+      const m = bolge.dizin.get(id);
+      if (!m || !katOf(m.kategori)) return null;
+      const s_ = satir(m, levhaSol(kategoriHarfi(m.kategori), 'harf'), olcu, 'kisi');
+      if (alt) s_.append(alt);
+      return s_;
+    };
+    const sayac_ = (sayi, ad, is) => { const g = [el('strong', { text: sayiBicim.format(sayi || 0) }), el('span', { text: ad })]; if (!is) return el('li', null, g); const b = metinDugmesi('', is, 'kisi-sayac'); b.append(...g); return el('li', null, b); };
+    const sekmeyeAl = k => { a.sekme = k; kesfetCiz(); };
+    const takipciYazi = el('ul', { class: 'kisi-sayilar' }, sayac_(n.foto, 'fotoğraf', () => sekmeyeAl('foto')), sayac_(n.takipci, 'takipçi', () => takipListesiAc(v, 'takipci')), sayac_(n.takip, 'takip', () => takipListesiAc(v, 'takip')), sayac_(n.mekan, 'mekan', () => sekmeyeAl('mekan')));
+    const eylemler = v.benim
+      ? [metinDugmesi('Fotoğraf paylaş', () => fotoPaylasDiyalogu(null), 'dugme takip-dugme dolu'), metinDugmesi('Profili düzenle', () => { profilDuzenleniyor = true; sekmeyeGec('sayfam'); })]
+      : [takipDugmesi(v, ediyor => { n.takipci = Math.max(0, (n.takipci || 0) + (ediyor ? 1 : -1)); kesfetCiz(); })];
+    eylemler.push(metinDugmesi('Paylaş', () => baglantiPaylas(profilBaglantisi(v.kullanici_adi), `@${v.kullanici_adi} · Keşif`)));
+    const sosyal = SOSYAL.filter(([k]) => (v.sosyal || {})[k]).map(([k, ad, u]) => el('li', null, el('a', { class: 'sosyal-bag', href: u(k === 'web' ? v.sosyal[k] : encodeURIComponent(v.sosyal[k])), target: '_blank', rel: 'noopener noreferrer nofollow ugc', text: k === 'web' ? v.sosyal[k].replace(/^https:\/\/(www\.)?/, '').replace(/\/$/, '').slice(0, 40) : ad })));
+    const ust = el('div', { class: 'kisi-ust' }, avatar(v.kullanici_adi, v.foto, 'kisi-buyuk'),
+      el('div', { class: 'kisi-bilgi' }, el('h2', { class: 'profil-ad', text: v.ad || `@${v.kullanici_adi}` }), v.ad ? el('p', { class: 'profil-alt', text: `@${v.kullanici_adi}` }) : null, takipciYazi),
+      v.bio ? el('p', { class: 'kisi-bio', text: v.bio }) : null, sosyal.length ? el('ul', { class: 'kisi-sosyal', 'aria-label': 'Sosyal medya' }, sosyal) : null,
+      el('div', { class: 'profil-eylem' }, eylemler));
+    const one = (v.one_cikan || []).map(id => bolge.dizin.get(id)).filter(m => m && katOf(m.kategori));
+    const oneF = m => (v.fotolar || []).find(f => f.mekan === m.id);
+    const oneB = one.length ? el('section', { class: 'kisi-one', 'aria-label': 'Öne çıkardığı yerler' }, el('h3', { class: 'baslik-kucuk', text: 'Öne çıkardığı yerler' }), el('ul', null, one.map(m => {
+      const f = oneF(m), b = metinDugmesi('', () => mekanSayfasiniAc(m, { kaynak: 'kesfet' }), 'one-kart');
+      b.append(f ? el('img', { src: kullaniciFotoAdresi(f.kucuk_yol), alt: '', loading: 'lazy' }) : el('span', { class: 'levha one-harf', 'aria-hidden': 'true', text: kategoriHarfi(m.kategori) }), el('span', { class: 'one-ad', text: m.ad }), el('span', { class: 'one-yer', text: m.ilce || m.il || '' }));
+      return el('li', null, b);
+    }))) : null;
+    const sekmeler = [['foto', 'Fotoğraflar', (v.fotolar || []).length], ['liste', 'Listeler', v.listeler.length], ['puan', 'Puanlar', (v.puanlar || []).length], ['yorum', 'Yorumlar', (v.yorumlar || []).length], ['mekan', 'Mekanlar', (v.mekanlar || []).length]];
+    if (!a.sekme) a.sekme = (sekmeler.find(x => x[2]) || sekmeler[0])[0];
+    const cubuk = el('div', { class: 'kisi-sekmeler', role: 'tablist' }, sekmeler.map(([k, ad, c]) => { const b = metinDugmesi(c ? `${ad} ${c}` : ad, () => sekmeyeAl(k), 'kisi-sekme'); b.setAttribute('role', 'tab'); b.setAttribute('aria-selected', String(a.sekme === k)); return b; }));
+    const bos = metin => el('p', { class: 'raf-bos', text: metin });
+    let govde;
+    if (a.sekme === 'foto') govde = v.fotolar.length ? fotoIzgarasi(v.fotolar) : bos(v.benim ? 'Gittiğin yerlerden fotoğraf paylaş; burada görünür.' : 'Henüz fotoğraf paylaşmadı.');
+    else if (a.sekme === 'liste') govde = v.listeler.length ? [v.benim ? null : el('p', { class: 'ipucu', text: KAYDET_KOPYALA_NOTU }), ...v.listeler.map(l => digerListeBolumu(l, v.kullanici_adi, v.benim, false))] : bos(v.benim ? 'Herkese açık listen yok. Sayfam\'dan bir listenin görünürlüğünü "Herkese açık" yapabilirsin.' : 'Herkese açık listesi yok.');
+    else if (a.sekme === 'puan') govde = v.puanlar.length ? el('ul', { class: 'satirlar' }, v.puanlar.map(p => yerSatiri(p.mekan, el('span', { class: 'satir-puan', 'aria-label': `${p.puan} yıldız verdi` }, simge('yildiz'), String(p.puan))))) : bos(v.puan_gizli && !v.benim ? 'Puanlarını gizli tutuyor.' : 'Henüz puan vermedi.');
+    else if (a.sekme === 'yorum') govde = v.yorumlar.length ? el('ul', { class: 'satirlar' }, v.yorumlar.map(y => yerSatiri(y.mekan, null, el('p', { class: 'yorum-metin kisi-yorum' }, y.metin, el('span', { class: 'ms-not', text: ` · ${zamanYaz(y.zaman)}` }))))) : bos('Henüz yorum yazmadı.');
+    else govde = v.mekanlar.length ? el('ul', { class: 'satirlar' }, v.mekanlar.map(id => yerSatiri(id))) : bos(v.takip_gizli && !v.benim ? 'Takip ettiği mekanları gizli tutuyor.' : 'Henüz bir mekanı takip etmiyor.');
+    const bildirB = v.benim ? el('p', { class: 'ipucu', text: 'Başkaları sayfanı böyle görür. Gizli ve yalnız bağlantıyla paylaşılan listelerin burada görünmez.' }) : metinDugmesi('Bu profili bildir', () => bildirDiyalogu('profil', v.id), 'bag soluk-bag');
+    return [ust, oneB, cubuk, govde, bildirB].flat().filter(Boolean);
   }
 
   /* ---------- Keşfet aramasında kişiler ---------- */
@@ -5545,7 +5958,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     return raf('Kişiler', null, el('ul', { class: 'satirlar' }, s.sonuc.map(k => {
       const ac = el('button', { class: 'satir-ac', type: 'button' }, avatar(k.kullanici_adi, k.foto, 'satir-sol harf'),
         el('span', { class: 'satir-govde' }, el('span', { class: 'satir-ad', text: `@${k.kullanici_adi}` }),
-          el('span', { class: 'satir-alt', text: [k.ad, k.liste_sayisi ? `${k.liste_sayisi} herkese açık liste` : 'Herkese açık listesi yok'].filter(Boolean).join(' · ') })));
+          el('span', { class: 'satir-alt', text: [k.ad, k.takipci ? `${sayiBicim.format(k.takipci)} takipçi` : null, k.liste_sayisi ? `${k.liste_sayisi} herkese açık liste` : 'Herkese açık listesi yok'].filter(Boolean).join(' · ') })));
       ac.addEventListener('click', () => altGorunumeGit(`#@${k.kullanici_adi}`));
       return el('li', { class: 'satir' }, ac);
     })));
@@ -6436,12 +6849,13 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     $('#mekanSayfa').replaceChildren(ust, el('div', { class: 'ms-govde' },
       bas, hizli.length ? el('div', { class: 'ms-hizli' }, hizli) : null, duyuruBolumu(m),
       (b => b.length ? el('div', { class: 'kat-baglanti' }, b) : null)(kategoriBaglantilari(m.kategori, m.il)),
-      fotoBolumu(m), puanBolumu(m), etiketBolumu(m),
+      takipSatiri(m), fotoBolumu(m), puanBolumu(m), yorumBolumu(m), etiketBolumu(m),
       beyanBolumu, ozellikler, iletisimBolumu, sahipBolumu(m), yakinBolumu, kaynak));
     fotolariGetir(m.id);
     sahiplikGetir(m.id);
     duyurulariGetir(m.id);
     etiketDurumunuGetir(m.id);
+    toplulukGetir(m.id);
     sayacGetir(sayac.puan);
   }
 
@@ -6939,7 +7353,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
         el('div', { class: 'puan-dugmeler', role: 'radiogroup', 'aria-labelledby': 'msPuanEtiket' }, dugmeler),
         kaldir),
       el('p', { class: 'ms-not', id: 'msPuanDurum', role: 'status', 'aria-live': 'polite' }),
-      el('p', { class: 'ms-not', text: 'Puanlar adsız bir cihaz numarasıyla tutulur; her cihaz bir yere bir puan verir, sonradan değiştirebilir.' }));
+      el('p', { class: 'ms-not', text: hesapHazir() ? (hesap.profil.puan_gizli ? 'Puanın hesabına kaydedilir; profilinde gizli.' : 'Puanın hesabına kaydedilir ve profilinde görünür.') : 'Giriş yapmadan verdiğin puan adsız tutulur; giriş yaparsan profilinde de görünür.' }));
   }
   // Puan özeti gelince ya da puan verilince sayfadaki puan bölümü yerinde yenilenir (odak ve durum iletisi korunur).
   function puanBolumunuYenile() {
@@ -7112,7 +7526,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     let govde;
     if (f.durum === 'yukleniyor') govde = el('p', { class: 'ms-bos', text: 'Fotoğraflar yükleniyor…' });
     else if (f.durum === 'hata') govde = el('p', { class: 'ms-bos', text: 'Fotoğraflar şu an alınamadı.' });
-    else if (!f.liste.length) govde = el('p', { class: 'ms-bos', text: 'Henüz fotoğraf yok.' });
+    else if (!f.liste.length) govde = (toplulukVeri(m.id).fotolar || []).length ? null : el('p', { class: 'ms-bos', text: 'Henüz fotoğraf yok. İlkini sen ekle.' });
     else govde = el('ul', { class: 'ms-fotolar' }, f.liste.map((x, i) => {
       const b = el('button', { class: 'ms-foto', type: 'button', 'aria-label': `${i + 1}. fotoğrafı büyüt` },
         el('img', { src: fotoAdresi(x.kucuk_yol), alt: '', loading: 'lazy', decoding: 'async', width: 480, height: 360 }));
@@ -7122,7 +7536,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     const etiket = f.liste.length ? el('span', { class: 'ms-etiket', text: `${f.liste.length} fotoğraf` }) : null;
     const kunye = f.liste.some(x => x.lisans) ? el('p', { class: 'ms-foto-kunye', text: 'Açık lisanslı fotoğraflar Wikimedia Commons\'tan; fotoğrafçı ve lisans büyük görünümde.' }) : null;
     return el('section', { class: 'ms-bolum', id: 'msFoto', 'aria-label': 'Fotoğraflar' },
-      el('div', { class: 'ms-bolum-bas' }, el('h3', { text: 'Fotoğraflar' }), etiket), govde, kunye);
+      el('div', { class: 'ms-bolum-bas' }, el('h3', { text: 'Fotoğraflar' }), etiket), govde, kunye, ...ziyaretciFotolari(m));
   }
   // Büyük görünüm: önceki/sonraki (ok tuşları da), Esc ya da dışına tıklayınca kapanır.
   function fotoKutusunuAc(m, i) {

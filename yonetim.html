@@ -990,6 +990,7 @@ dialog.diyalog.genis { width: min(720px, calc(100% - 32px)); max-height: calc(10
 @media (prefers-reduced-motion: reduce) {
   .ynt *, .ynt *::before, .ynt *::after { transition: none !important; }
 }
+#bildirimBolumu[hidden] { display: none !important; }
 </style>
 </head>
 <body>
@@ -1000,6 +1001,7 @@ dialog.diyalog.genis { width: min(720px, calc(100% - 32px)); max-height: calc(10
     <nav class="ust-sekme" id="ustSekme" aria-label="Bölümler" hidden>
       <button type="button" data-bolum="calisma" aria-current="true">Mekanlar</button>
       <button type="button" data-bolum="secki"><span class="uzun">Öne çıkan </span>Listeler</button>
+      <button type="button" data-bolum="bildirim">Bildirimler<span id="bildirimSayi"></span></button>
       <button type="button" data-bolum="konum" hidden>Konum<span class="uzun">lar</span></button>
     </nav>
     <div class="ust-sag">
@@ -1036,6 +1038,7 @@ dialog.diyalog.genis { width: min(720px, calc(100% - 32px)); max-height: calc(10
     </section>
 
     <!-- GEÇİCİ (test dönemi): ziyaretçi konumları. Yayından önce kaldırılacak (sql/konum_kayit.sql). -->
+    <div class="kb" id="bildirimBolumu" style="display:block;overflow-y:auto;padding:20px;max-width:760px" hidden></div>
     <div class="kb" id="konumBolumu" hidden>
       <aside class="kb-panel" aria-label="Ziyaretçi konumları">
         <div class="kb-bas">
@@ -1477,10 +1480,10 @@ window.KESIF_AYAR = {"veriYolu":"","altliklar":[{"ad":"osm","url":"https://tile.
   let kaydediliyor = false;
 
   /* ---------- görünümler ---------- */
-  const BOLUMLER = { yukleniyor: '#yukleniyor', giris: '#girisBolumu', mesaj: '#mesajBolumu', calisma: '#calisma', secki: '#seckiBolumu', konum: '#konumBolumu' };
+  const BOLUMLER = { yukleniyor: '#yukleniyor', giris: '#girisBolumu', mesaj: '#mesajBolumu', calisma: '#calisma', secki: '#seckiBolumu', konum: '#konumBolumu', bildirim: '#bildirimBolumu' };
   function goster(ad) {
     for (const [k, s] of Object.entries(BOLUMLER)) $(s).hidden = k !== ad;
-    $('#ustSekme').hidden = !(ad === 'calisma' || ad === 'secki' || ad === 'konum');
+    $('#ustSekme').hidden = !(ad === 'calisma' || ad === 'secki' || ad === 'konum' || ad === 'bildirim');
     for (const b of $('#ustSekme').querySelectorAll('button')) b.setAttribute('aria-current', String(b.dataset.bolum === ad));
     $('#kullanici').textContent = kullanici ? kullanici.email || '' : '';
     $('#kullanici').hidden = !kullanici;
@@ -1585,6 +1588,41 @@ window.KESIF_AYAR = {"veriYolu":"","altliklar":[{"ad":"osm","url":"https://tile.
     $('#ustSekme button[data-bolum="konum"]').hidden = data.seviye !== 1;
     await mekanlariYukle();
     isletmeSayisiniYaz();
+    bildirimSay();
+  }
+
+  /* ---------- bildirimler: kullanıcıların bildirdiği yorum, fotoğraf ve profiller ---------- */
+  const BILDIRIM_TUR = { yorum: 'Yorum', foto: 'Fotoğraf', profil: 'Profil' };
+  async function bildirimSay() {
+    const { data } = await db.rpc('bildirim_listele');
+    $('#bildirimSayi').textContent = data && data.length ? ` (${data.length})` : '';
+    return data;
+  }
+  async function bildirimleriAc() {
+    const kap = $('#bildirimBolumu');
+    goster('bildirim');
+    kap.replaceChildren(el('p', { text: 'Yükleniyor…' }));
+    const { data, error } = await db.rpc('bildirim_listele');
+    if (error) { kap.replaceChildren(el('p', { text: hataMetni(error) })); return; }
+    $('#bildirimSayi').textContent = data.length ? ` (${data.length})` : '';
+    const karar = async (b, gizle, kart) => {
+      const { error: h } = await db.rpc('bildirim_karar', { p_tur: b.tur, p_hedef: b.hedef, p_gizle: gizle });
+      if (h) { alert(hataMetni(h)); return; }
+      kart.remove(); bildirimSay();
+    };
+    const dugme = (metin, is) => { const d = el('button', { class: 'dugme ince', type: 'button', text: metin }); d.addEventListener('click', is); return d; };
+    kap.replaceChildren(el('h2', { text: 'Bildirilen içerikler' }), ...(data.length ? data.map(b => {
+      const i = b.icerik || {};
+      const kart = el('article', { style: 'display:flex;flex-direction:column;gap:8px;padding:14px;margin:10px 0;border:1px solid var(--cizgi);border-radius:12px' },
+        el('strong', { text: `${BILDIRIM_TUR[b.tur]} · @${i.kullanici_adi || 'silinmiş'} · ${b.sayi} bildirim` }),
+        el('span', { text: `Neden: ${(b.nedenler || []).join(', ')}` }),
+        i.yol ? el('img', { alt: '', style: 'width:180px;border-radius:8px', src: `${AYAR.veritabani.url}/storage/v1/object/public/kullanici-foto/${i.yol.split('/').map(encodeURIComponent).join('/')}` }) : null,
+        i.metin ? el('p', { style: 'margin:0;white-space:pre-line', text: i.metin }) : null);
+      kart.append(el('div', { style: 'display:flex;gap:8px;flex-wrap:wrap' },
+        dugme(b.tur === 'profil' ? 'Profil bilgilerini temizle' : 'Gizle', () => { if (confirm(b.tur === 'profil' ? 'Hakkında yazısı, sosyal hesapları ve fotoğrafı kaldırılsın mı?' : 'Bu içerik herkesten gizlensin mi?')) karar(b, true, kart); }),
+        dugme('Sorun yok, kapat', () => karar(b, false, kart))));
+      return kart;
+    }) : [el('p', { text: 'Bekleyen bildirim yok.' })]));
   }
 
   async function cikisYap(neden) {
@@ -1617,11 +1655,12 @@ window.KESIF_AYAR = {"veriYolu":"","altliklar":[{"ad":"osm","url":"https://tile.
     if (ad === 'secki' && !$('#seckiBolumu').hidden) return;
     if (ad === 'calisma' && !$('#calisma').hidden) return;
     if (ad === 'konum' && !$('#konumBolumu').hidden) return;
-    if ((ad === 'secki' || ad === 'konum') && !$('#calisma').hidden && !(await ayrilabilirMi())) return;
+    if ((ad === 'secki' || ad === 'konum' || ad === 'bildirim') && !$('#calisma').hidden && !(await ayrilabilirMi())) return;
     if (ad !== 'secki' && !$('#seckiBolumu').hidden && skKirli() && !confirm('Listede kaydedilmemiş değişiklik var. Yine de çıkılsın mı?')) return;
     goster(ad);
     if (ad === 'secki') await skYukle();
     if (ad === 'konum') await kbYukle();
+    if (ad === 'bildirim') await bildirimleriAc();
   }
 
   /* ---------- GEÇİCİ (test dönemi): ziyaretçi konumları ---------- */
