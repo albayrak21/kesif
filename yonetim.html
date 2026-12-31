@@ -1155,8 +1155,9 @@ dialog.diyalog.genis { width: min(720px, calc(100% - 32px)); max-height: calc(10
                       <label class="hap"><input type="radio" name="durum" value="acik" id="durum-acik"><span class="hap-yuz">Açık</span></label>
                       <label class="hap"><input type="radio" name="durum" value="kapali" id="durum-kapali"><span class="hap-yuz">Kapalı</span></label>
                       <label class="hap"><input type="radio" name="durum" value="inceleme" id="durum-inceleme"><span class="hap-yuz">İncelemede</span></label>
+                      <label class="hap"><input type="radio" name="durum" value="beklemede" id="durum-beklemede"><span class="hap-yuz">Beklemede</span></label>
                     </div>
-                    <p class="ipucu" id="ipucu-durum">Kapalı ve incelemedeki mekanlar sitede görünmez. Silmek yerine bunu kullan; geçmiş korunur. "İncelemede": sınıflandırmada adı kategorisiyle çelişen kayıtlar; kontrol edince Açık ya da Kapalı yap.</p>
+                    <p class="ipucu" id="ipucu-durum">Kapalı ve incelemedeki mekanlar sitede görünmez. Silmek yerine bunu kullan; geçmiş korunur. "Beklemede": 31.12.2026 temizliğinde toplu gizlenen kayıtlar. "İncelemede": sınıflandırmada adı kategorisiyle çelişen kayıtlar; kontrol edince Açık ya da Kapalı yap.</p>
                   </div>
                   <div class="alan genis">
                     <div class="alan-bas"><label for="adres">Adres</label><label class="teyit-sec"><input type="checkbox" data-teyit="adres" id="teyit-adres">Teyit bekliyor</label></div>
@@ -1735,7 +1736,7 @@ window.KESIF_AYAR = {"veriYolu":"","altliklar":[{"ad":"osm","url":"https://tile.
     $('#skYerBaslik').textContent = n ? `Yerler (${n})` : 'Yerler';
     $('#skYerler').replaceChildren(...(n ? ys.map((m, i) => {
       const kat = kategoriler[m.kategori];
-      const bilgi = [kat ? kat.ad : m.kategori, [m.ilce, m.il].filter(Boolean).join(', '), m.durum && m.durum !== 'acik' ? (m.durum === 'kapali' ? 'Kapalı' : 'İncelemede — sitede görünmez') : null].filter(Boolean);
+      const bilgi = [kat ? kat.ad : m.kategori, [m.ilce, m.il].filter(Boolean).join(', '), m.durum && m.durum !== 'acik' ? (m.durum === 'kapali' ? 'Kapalı' : m.durum === 'beklemede' ? 'Beklemede — sitede görünmez' : 'İncelemede — sitede görünmez') : null].filter(Boolean);
       const ok = (metin, baslik, kapali, is) => { const b = el('button', { class: 'sk-ok', type: 'button', text: metin, title: baslik, 'aria-label': `${m.ad}: ${baslik}`, disabled: kapali ? '' : null }); b.addEventListener('click', is); return b; };
       return el('li', { class: 'sk-yer' }, el('span', { class: 'sk-no', text: String(i + 1) }),
         el('span', { class: 'sk-govde' }, el('span', { class: 'oge-ad', text: m.ad }),
@@ -1892,6 +1893,7 @@ window.KESIF_AYAR = {"veriYolu":"","altliklar":[{"ad":"osm","url":"https://tile.
     const p = [{ yazi: kat ? kat.ad : `Tanımsız kategori: ${m.kategori}`, uyari: !kat }];
     if (m.durum === 'kapali') p.push({ yazi: 'Kapalı', uyari: true });
     if (m.durum === 'inceleme') p.push({ yazi: 'İncelemede', uyari: true });
+    if (m.durum === 'beklemede') p.push({ yazi: 'Beklemede', uyari: true });
     if (m.lat == null) p.push({ yazi: 'Konum yok', uyari: true });
     const bilinmeyen = kat ? kat.filtreler.filter(f => (m.ozellikler || {})[f.alan] == null).length : 0;
     if (bilinmeyen) p.push({ yazi: `${bilinmeyen} bilinmiyor`, uyari: true });
@@ -1988,7 +1990,7 @@ window.KESIF_AYAR = {"veriYolu":"","altliklar":[{"ad":"osm","url":"https://tile.
     kategori.value = m.kategori;
     kategori.disabled = !yeni;
     $('#ipucu-kategori').textContent = yeni ? 'Özellik alanları kategoriye göre değişir.' : 'Kayıtlı mekanın kategorisi değiştirilemez.';
-    $(`#durum-${['kapali', 'inceleme'].includes(m.durum) ? m.durum : 'acik'}`).checked = true;
+    $(`#durum-${['kapali', 'inceleme', 'beklemede'].includes(m.durum) ? m.durum : 'acik'}`).checked = true;
     $('#adres').value = m.adres || '';
     $('#il').value = m.il || '';
     $('#ilce').value = m.ilce || '';
@@ -2028,6 +2030,7 @@ window.KESIF_AYAR = {"veriYolu":"","altliklar":[{"ad":"osm","url":"https://tile.
     if (d.yeni) { r.textContent = 'Kaydedilmedi'; r.classList.add('yeni'); r.hidden = false; }
     else if (d.ham.durum === 'kapali') { r.textContent = 'Kapalı · sitede görünmüyor'; r.classList.add('kapali'); r.hidden = false; }
     else if (d.ham.durum === 'inceleme') { r.textContent = 'İncelemede · sitede görünmüyor'; r.classList.add('kapali'); r.hidden = false; }
+    else if (d.ham.durum === 'beklemede') { r.textContent = 'Beklemede · sitede görünmüyor'; r.classList.add('kapali'); r.hidden = false; }
     else r.hidden = true;
   }
 

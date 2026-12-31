@@ -1793,7 +1793,9 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       if (!y.ok) throw new Error(`${ad}: ${y.status}`);
       return y.json();
     };
-    const [kategoriler, sinirlar] = await Promise.all([oku('kategoriler'), oku('sinirlar')]);
+    const [tumKategoriler, sinirlar] = await Promise.all([oku('kategoriler'), oku('sinirlar')]);
+    // "gizli": true olan kategoriler (şu an hiç açık kaydı olmayanlar) sitede gösterilmez; yönetim sayfasında durur.
+    const kategoriler = Object.fromEntries(Object.entries(tumKategoriler).filter(([, v]) => !(v && v.gizli)));
     const bolgesel = bolgeselKategoriler(kategoriler);
     let mekanlar = null, sayilar = null, secenekler = null;
     if (AYAR.veritabani) {
