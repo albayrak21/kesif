@@ -2223,7 +2223,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     igne: { anahtar: null, durum: 'bos', ids: [], toplam: null },
     liste: { anahtar: null, durum: 'bos', ids: [], toplam: null, bitti: false },
     sayi: { anahtar: null, durum: 'bos', veri: null },
-    zamanlayici: null,
+    zamanlayici: null, sigdir: false,
   };
   const LISTE_SAYFA = 100;
   const haritaModu = () => !durum.gorunum && !!harita && !!AYAR.veritabani;
@@ -2259,8 +2259,8 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     const sz = harita.getContainer().offsetWidth ? harita.getSize() : (hkIzgara.son || harita.getSize()), z = harita.getZoom();
     if (harita.getContainer().offsetWidth) hkIzgara.son = sz;
     // Sonuç azsa (seçili bölge ya da filtre) hepsi iğne olur; sık yerlerde kümelenir.
-    const az = !hkGezinme() && hk.liste.durum === 'tamam' && typeof hk.liste.toplam === 'number' && hk.liste.toplam <= 600;
-    const [h, k] = az ? [60, 600] : canliSuzuluyor() ? [60, 50] : hkGezinme() ? (!hkYakin() ? [150, 1] : z >= 18 ? [40, 50] : z >= 17 ? [60, 5] : z >= 16 ? [80, 2] : [110, 1]) : z >= 16 ? [60, 50] : z >= 15 ? [70, 3] : z >= 13 ? [90, 2] : [110, 1];
+    if (hkAz()) return [1, 1, 600];
+    const [h, k] = canliSuzuluyor() ? [60, 50] : hkGezinme() ? (!hkYakin() ? [150, 1] : z >= 18 ? [40, 50] : z >= 17 ? [60, 5] : z >= 16 ? [80, 2] : [110, 1]) : z >= 16 ? [60, 50] : z >= 15 ? [70, 3] : z >= 13 ? [90, 2] : [110, 1];
     return [Math.max(1, Math.round(sz.x / h)), Math.max(1, Math.round(sz.y / h)), k];
   }
   function hkFiltre() {
@@ -2275,18 +2275,27 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     }
     return f.length ? f : null;
   }
+  const kilitAdi = () => (durum.kilit.kutu ? 'Haritadaki alan' : durum.kilit.ilce || durum.kilit.il);
+  function kilitKutusu() {
+    if (!durum.kilit) return null;
+    if (durum.kilit.kutu) return durum.kilit.kutu;
+    const b = ilKutusu(durum.kilit.il, 0.02);
+    return b ? [b.getSouth(), b.getWest(), b.getNorth(), b.getEast()].map(v => Math.round(v * 1e5) / 1e5) : [35.5, 25.5, 42.5, 45];   // il kutusu bilinmiyorsa Türkiye (p_il yine süzer)
+  }
+  // Sonuç azsa hepsi iğne olur ve harita kaydırılınca yeniden istenmez.
+  const hkAz = () => !hkGezinme() && hk.liste.durum === 'tamam' && typeof hk.liste.toplam === 'number' && hk.liste.toplam <= 600;
   function hkTemel() {
     const es = aramaEslesmeleri(durum.adAra);
     const kats = durum.kategori === TUMU ? null : [durum.kategori];
     return {
-      p_kutu: hkKutu(), p_q: durum.adAra || null, p_kats: kats,
+      p_kutu: kilitKutusu() || hkKutu(), p_q: durum.adAra || null, p_kats: kats,
       // Kategori seçiliyse aramanın tür eşleşmeleri yalnız o kategoride anlamlıdır.
       p_q_kats: es.kats.filter(k => !kats || kats.includes(k)).length ? es.kats.filter(k => !kats || kats.includes(k)) : null,
       p_q_turler: es.turler.filter(([k]) => !kats || kats.includes(k)).length ? es.turler.filter(([k]) => !kats || kats.includes(k)) : null,
       p_filtre: hkFiltre(),
-      ...(durum.kilit ? { p_il: durum.kilit.il, ...(durum.kilit.ilce ? { p_ilce: durum.kilit.ilce } : {}) } : {}),
+      ...(durum.kilit && durum.kilit.il ? { p_il: durum.kilit.il, ...(durum.kilit.ilce ? { p_ilce: durum.kilit.ilce } : {}) } : {}),
       ...(hkFiltre() && !durum.eksikDahil ? { p_kesin: true } : {}),
-      ...(hkYakin() ? { p_yakin: true } : {}),
+      ...((durum.kilit ? durum.kilit.yakin && hkGezinme() : hkYakin()) ? { p_yakin: true } : {}),
     };
   }
   const hkSatirlar = d => satirdanMekan(Array.isArray(d && d.kayitlar) ? d.kayitlar : []).map(m => { mekanlariEkle([m]); return bolge.dizin.get(m.id) || m; });
@@ -2307,14 +2316,18 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       if (hk.liste.anahtar === anahtar) l.durum = 'hata';
     }).finally(() => { if (hk.liste.anahtar === anahtar && haritaModu()) { puanOrtalamalariniKur(); guncelle(); } });
   }
+  function kutuKesisimi(a, b) {
+    const k = [Math.max(a[0], b[0]), Math.max(a[1], b[1]), Math.min(a[2], b[2]), Math.min(a[3], b[3])];
+    return k[0] < k[2] && k[1] < k[3] ? k : [b[0], b[1], b[0], b[1]];   // ekran, aranan alanın dışında: iğne yok
+  }
   // guncelle() her çağrıldığında: ekrandaki alan / arama / kategori / filtre değiştiyse istekler (kısa beklemeyle) yenilenir.
   function hkHazirla() {
-    const temel = JSON.stringify(hkTemel());
-    const igneAnahtar = JSON.stringify([temel, hkIzgara()]);
+    const t0 = hkTemel(), temel = JSON.stringify(t0);
+    if (hk.liste.anahtar !== temel) hk.liste = { anahtar: temel, durum: 'bekliyor', ids: [], toplam: null, bitti: false };
+    // Liste ve sayılar aramanın alanından; iğneler (sonuç çoksa) o alanın ekranda görünen kısmından seçilir.
+    const igneTemel = !durum.kilit || hkAz() ? temel : JSON.stringify({ ...t0, p_kutu: kutuKesisimi(t0.p_kutu, hkKutu()), ...(hkYakin() ? { p_yakin: true } : {}) });
+    const igneAnahtar = JSON.stringify([igneTemel, hkIzgara()]);
     const alanlar = durum.kategori === TUMU ? [] : filtreler().filter(f => !f.canli).map(f => f.alan);
-    if (hk.liste.anahtar !== temel) {
-      hk.liste = { anahtar: temel, durum: 'bekliyor', ids: [], toplam: null, bitti: false };
-    }
     if (hk.igne.anahtar !== igneAnahtar) { hk.igne.anahtar = igneAnahtar; hk.igne.durum = 'bekliyor'; }
     if (alanlar.length && hk.sayi.anahtar !== temel) { hk.sayi = { anahtar: temel, durum: 'bekliyor', veri: hk.sayi.veri }; }
     if (!alanlar.length) hk.sayi = { anahtar: null, durum: 'bos', veri: null };
@@ -2435,7 +2448,8 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     siralama: 'puan', siralamaElle: false, aramaSiralama: 'eslesme', aramaKapsam: 'bolge', adAra: '',
     kilit: null, eksikDahil: false };   // siralamaElle: ziyaretçi kendisi seçti mi   // sayfa: açık işletme sayfasının kimliği
 
-  // kilit: { il, ilce } — "Ara" ile seçilen bölge. Harita nereye kayarsa kaysın yalnız bu il / ilçenin içi gösterilir.
+  // kilit: aramanın alanı. { il, ilce } — "Ara": filtre bütün il / ilçede aranır. { kutu, sinir } — "Bu alanda ara": filtre
+  // düğmeye basıldığı andaki harita alanında aranır. Harita kaydırılınca ikisi de değişmez. null: serbest gezinme.
   // eksikDahil: filtreye uyup uymadığı bilinmeyen yerler de listelensin mi (haritada hiç gösterilmezler).
   // taslak: sol paneldeki seçimler. "Ara"ya basılınca durum'a geçer; kirli: henüz uygulanmamış değişiklik var.
   const taslak = { il: null, ilce: null, kategori: null, secimler: {}, kirli: false };
@@ -2734,7 +2748,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
   }
   function grubaGit(il, kategori, ciz) {
     durum.il = il; durum.ilce = TUM; durum.kategori = kategori;
-    durum.secimler = {}; durum.secili = null; durum.alan = null; durum.kilit = null; taslak.kirli = false;
+    durum.secimler = {}; durum.secili = null; durum.alan = null; durum.kilit = { il, ilce: null }; hk.sigdir = true; taslak.kirli = false;
     $('#ilSec').value = il; $('#kategoriSec').value = kategori; ilceleriCiz();
     if (ciz) { baglamiYaz(); filtreleriCiz(); bolgeyiCiz(true); guncelle(); }
   }
@@ -2984,7 +2998,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
   const bolgeMekanlari = () => (haritaModu() ? hkListe() : durum.adAra && !durum.gorunum ?adaGoreBolgeMekanlari() : bolgeHazirla().durum !== 'tamam' ? [] : tumuMu() ? tumuGorunenler().sort((a, b) => a.ad.localeCompare(b.ad, TR)) : mekanlar
     .filter(m => kategoride(m, durum.kategori) && m.il === durum.il && (durum.alan ? alanda(m) : (durum.ilce === TUM || m.ilce === durum.ilce)))
     .sort((a, b) => a.ad.localeCompare(b.ad, TR)));
-  const bolgeAdi = () => (durum.alan && !haritaModu() ? 'Haritadaki alan' : durum.ilce === TUM ? durum.il : durum.ilce);
+  const bolgeAdi = () => (durum.kilit && durum.kilit.kutu && !durum.gorunum ? 'Haritadaki alan' : durum.alan && !haritaModu() ? 'Haritadaki alan' : durum.ilce === TUM ? durum.il : durum.ilce);
   const aktifMi = (f, s) => f.tip === 'coklu' ? !!(s && s.size) : s != null && s !== false;
   const secenekEtiketi = (f, deger) => (f.secenekler.find(o => o.deger === deger) || { etiket: deger }).etiket;
 
@@ -3120,26 +3134,25 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     }
     araDugmesiYaz();
   }
-  // "Ara": paneldeki seçimleri uygular. Bölge değiştiyse harita oraya gider ve yalnız o il / ilçenin içi gösterilir.
+  // "Ara": paneldeki seçimleri bütün il / ilçede arar ve sonucu haritaya döker (haritanın o an nereye baktığı önemsizdir).
   function araUygula() {
-    const bolgeDegisti = taslak.il !== durum.il || taslak.ilce !== durum.ilce || (!durum.kilit && taslak.bolgeyeDokundu);
     sayfayiKapat(() => {
       const katDegisti = taslak.kategori !== durum.kategori;
       durum.il = taslak.il; durum.ilce = taslak.ilce; durum.kategori = taslak.kategori; durum.secimler = secimKopya(taslak.secimler);
       durum.secili = null; durum.alan = null; durum.gorunum = ''; durum.eksikDahil = false;
       durum.kilit = { il: durum.il, ilce: durum.ilce === TUM ? null : durum.ilce };
-      taslak.kirli = false; taslak.bolgeyeDokundu = false;
+      taslak.kirli = false;
       $('#ilSec').value = durum.il; $('#kategoriSec').value = durum.kategori;
       ilceleriCiz(); baglamiYaz();
       if (katDegisti) filtreleriCiz();
-      taraGoster(false);
       if (durum.sekme === 'sayfam') sekmeyeGec('harita');
-      bolgeyiCiz(bolgeDegisti);
+      hk.sigdir = true;   // sonuçlar gelince harita onlara yakınlaşır
+      bolgeyiCiz(true);
       guncelle();
       $('#sonuclar').scrollTop = 0;
       if (durum.ilce !== TUM && !ilSiniriYuklu(durum.il)) {   // ilçe sınırı henüz yüklenmediyse gelince sığdırılır
         const { il, ilce } = durum;
-        ilSinirYukle(il).then(() => { if (durum.il === il && durum.ilce === ilce) bolgeyiCiz(bolgeDegisti); });
+        ilSinirYukle(il).then(() => { if (durum.il === il && durum.ilce === ilce && durum.kilit) bolgeyiCiz(true); });
       }
     }, true);
     if (dar.matches) paneliAyarla(false, true);
@@ -3147,7 +3160,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
 
   function aktifler() {
     const a = [];
-    if (durum.kilit && !durum.gorunum) a.push({ etiket: `Yalnız ${durum.kilit.ilce || durum.kilit.il}`, kaldir: () => { bolgeKilidiniAc(); } });
+    if (durum.kilit && !durum.gorunum) a.push({ etiket: durum.kilit.kutu ? 'Haritadaki alan' : `Yalnız ${kilitAdi()}`, kaldir: () => { bolgeKilidiniAc(); } });
     if (durum.gorunum) a.push({ etiket: gorunumAdi(), kaldir: () => { durum.gorunum = ''; } });
     else if (durum.alan) a.push({ etiket: 'Haritadaki alan', kaldir: () => { durum.alan = null; } });
     if (durum.adAra && !durum.gorunum) a.push({ etiket: `Arama: “${$('#haritaAra') ? $('#haritaAra').value.trim() : durum.adAra}”`, kaldir: () => adAramayiTemizle() });
@@ -3298,8 +3311,8 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       }
     } else if (hm && !tum.length && bb.durum === 'tamam') {
       liste.replaceChildren(el('li', { class: 'bos-durum' },
-        el('p', { text: durum.kilit && aktif.length > 1 ? `${durum.kilit.ilce || durum.kilit.il} içinde bu seçimlere uyan yer bulunamadı.` : hkGezinme() && !hkYakin() ? 'Haritadaki bu alanda öne çıkan bir yer yok.' : 'Haritadaki bu alanda sonuç yok.' }),
-        el('p', { text: durum.kilit ? 'Filtreleri azaltabilir ya da soldan başka bir bölge seçip "Ara"ya basabilirsin.' : 'Haritayı kaydırabilir ya da uzaklaşabilirsin.' })));
+        el('p', { text: durum.kilit ? (durum.kilit.kutu ? 'Aradığın alanda bu seçimlere uyan yer yok.' : `${kilitAdi()} genelinde bu seçimlere uyan yer yok.`) : hkGezinme() && !hkYakin() ? 'Haritadaki bu alanda öne çıkan bir yer yok.' : 'Haritadaki bu alanda sonuç yok.' }),
+        el('p', { text: durum.kilit ? (durum.kilit.kutu ? 'Haritayı uzaklaştırıp yeniden "Bu alanda ara"ya basabilir ya da filtreleri azaltabilirsin.' : 'Filtreleri azaltabilir ya da soldan başka bir bölge seçip "Ara"ya basabilirsin.') : 'Haritayı kaydırabilir ya da uzaklaşabilirsin.' })));
     } else if (!tum.length && durum.gorunum) {
       const hepsi = el('button', { class: 'dugme', type: 'button', text: 'Tüm kayıtları göster' });
       hepsi.addEventListener('click', () => { durum.gorunum = ''; guncelle(); });
@@ -3729,6 +3742,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
   let kullaniciAni = 0, taraDugmesi = null, alanKatmani = null, bekleyenOrta = null;
   function taraKur() {
     taraDugmesi = el('button', { class: 'tara-dugme', type: 'button', hidden: true }, simge('ara'), 'Bu alanda ara');
+    taraDugmesi.title = 'Soldaki seçimleri haritada görünen alanda ara';
     taraDugmesi.addEventListener('click', alaniTara);
     $('.harita-kap').append(taraDugmesi);
     const kap = harita.getContainer();
@@ -3757,15 +3771,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
   }
   function merkezIliniUygula(yer) {
     if (durum.gorunum) return;
-    // Bölge seçiliyken harita dışarı kaydırılırsa seçim değişmez; "Bu alanda ara" düğmesi çıkar.
-    if (durum.kilit) {
-      const kutu = durum.kilit.ilce && bolgeKatmani ? bolgeKatmani.getBounds() : ilKutusu(durum.kilit.il);
-      const cerceveDisi = !!kutu && !kutu.contains(harita.getCenter());   // denizde / sınırı bilinmeyen yerde çerçeveye bakılır
-      const disarida = !yer || !yer.il ? cerceveDisi : yer.il !== durum.kilit.il ? true
-        : !durum.kilit.ilce ? false : yer.ilce ? yer.ilce !== durum.kilit.ilce : cerceveDisi;
-      if (!disarida) taraGoster(false); else if (Date.now() - kullaniciAni < 2500) taraGoster(true);
-      return;
-    }
+    if (durum.kilit) return;   // arama yapılmış: harita kaydırılınca seçimler ve sonuçlar değişmez
     if (!yer || !yer.il) return;
     const ilSec = $('#ilSec');
     if (yer.il !== durum.il) {
@@ -3777,7 +3783,19 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
       baglamiYaz(); bolgeyiCiz(false);
     }
   }
-  function taraGoster(goster) { if (taraDugmesi) taraDugmesi.hidden = !goster; }
+  function taraGoster(goster) { if (taraDugmesi) taraDugmesi.hidden = !(goster || haritaModu()); }   // harita modunda hep köşede durur
+  // "Ara"dan sonra: il genelinde sonuç azsa harita sonuçların bulunduğu yere yakınlaşır.
+  function sonucaSigdir() {
+    if (!hk.sigdir) return;
+    if (!durum.kilit || !durum.kilit.il || durum.kilit.ilce) { hk.sigdir = false; return; }
+    if (hk.liste.durum !== 'tamam' || hk.igne.durum !== 'tamam') return;
+    hk.sigdir = false;
+    if (!hkAz()) return;
+    const k = hkIgneler().map(m => [m.konum.lat, m.konum.lng]);
+    if (!k.length || !harita.getContainer().offsetWidth) return;
+    kullaniciAni = 0;
+    harita.fitBounds(L.latLngBounds(k), { padding: [50, 60], maxZoom: 14, animate: !azHareket });
+  }
   function bolgeKilidiniAc() {
     if (!durum.kilit) return;
     durum.kilit = null; durum.ilce = TUM; taslak.kirli = false;
@@ -3813,8 +3831,32 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     durum.adAra = ''; haritaArama.anahtar = null;
     guncelle();
   }
+  // "Bu alanda ara": soldaki kategori ve filtreleri (Ara'ya basılmamış olanlar dahil) haritada görünen alanda arar.
+  function alandaAra() {
+    sayfayiKapat(() => {
+      const katDegisti = taslak.kategori !== durum.kategori;
+      durum.kategori = taslak.kategori; durum.secimler = secimKopya(taslak.secimler); durum.ilce = TUM;
+      durum.secili = null; durum.alan = null; durum.eksikDahil = false; hk.sigdir = false;
+      const kutu = hkKutu(), kilit = { kutu, yakin: harita.getZoom() >= YAKIN_Z, sinir: L.latLngBounds([[kutu[0], kutu[1]], [kutu[2], kutu[3]]]) };
+      durum.kilit = kilit; taslak.kirli = false;
+      $('#kategoriSec').value = durum.kategori;
+      const yaz = () => { ilceleriCiz(); baglamiYaz(); };
+      yaz();
+      if (katDegisti) filtreleriCiz();
+      bolgeyiCiz(false);
+      guncelle();
+      $('#sonuclar').scrollTop = 0;
+      // Paneldeki il, aranan alanın ortasındaki il olur.
+      const c = harita.getCenter();
+      yerBulKesin(c.lat, c.lng).then(yer => {
+        if (durum.kilit !== kilit || taslak.kirli || !yer || !yer.il || yer.il === durum.il || ![...$('#ilSec').options].some(o => o.value === yer.il)) return;
+        durum.il = yer.il; $('#ilSec').value = yer.il; yaz();
+      }).catch(() => {});
+    }, true);
+    if (dar.matches && panel.classList.contains('acik')) paneliAyarla(false, false);
+  }
   function alaniTara() {
-    if (haritaModu()) { bolgeKilidiniAc(); merkezIliniYaz(); guncelle(); $('#sonuclar').scrollTop = 0; return; }
+    if (haritaModu()) { alandaAra(); return; }
     durum.alan = harita.getBounds();
     durum.secili = null;
     taraGoster(false);
@@ -3824,7 +3866,7 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
   // Taranan alan haritada kesik çizgili bir çerçeveyle gösterilir.
   function alaniCiz() {
     if (!harita) return;
-    const istenen = durum.alan && !durum.gorunum ? durum.alan : null;
+    const istenen = durum.gorunum ? null : durum.alan || (durum.kilit && durum.kilit.sinir) || null;
     harita.getContainer().dataset.alan = istenen ? istenen.toBBoxString() : '';   // taranan alan: batı,güney,doğu,kuzey
     if (alanKatmani && alanKatmani.kesifAlan !== istenen) { alanKatmani.remove(); alanKatmani = null; }
     if (istenen && !alanKatmani) {
@@ -3977,9 +4019,11 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
     document.querySelector('.panel-alt').hidden = !!kume;
     listeyiCiz(tum, uyan, belirsiz);
     igneleriCiz(haritaModu() ? hkIgneler() : uyan);
+    sonucaSigdir();
     alaniCiz();
     seciliyiUygula();
     adlariYerlestir();
+    taraGoster(false);
     canliKontrol(tum);
     nobetKontrol();
     if (durum.sekme === 'kesfet') kesfetCiz();
@@ -7655,10 +7699,10 @@ window.KESIF_AYAR = Object.assign({"veriYolu":"","altliklar":[{"ad":"ofm","tur":
 
     // Paneldeki seçimler taslaktır: "Ara"ya basılınca uygulanır (araUygula). Seçilen il / ilçe haritayı ve listeyi o bölgeyle sınırlar.
     ilSec.addEventListener('change', () => {
-      taslak.il = ilSec.value; taslak.ilce = TUM; taslak.bolgeyeDokundu = true;   // il değişince ilçe seçimi sıfırlanır
+      taslak.il = ilSec.value; taslak.ilce = TUM;   // il değişince ilçe seçimi sıfırlanır
       taslakDegisti(); ilceleriCiz(); paneliEsle();
     });
-    ilceSec.addEventListener('change', () => { taslak.ilce = ilceSec.value; taslak.bolgeyeDokundu = true; taslakDegisti(); });
+    ilceSec.addEventListener('change', () => { taslak.ilce = ilceSec.value; taslakDegisti(); });
     kategoriSec.addEventListener('change', () => {
       taslak.kategori = kategoriSec.value; taslak.secimler = {};
       taslakDegisti(); ilceleriCiz(); filtreleriCiz();
