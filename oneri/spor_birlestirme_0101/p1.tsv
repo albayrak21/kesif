@@ -6983,7 +6983,7 @@ diger-ov-6ade1e9af37745a4b30f9d928b0dd8fb	S	spor_okulu	1
 diger-ov-6aef2abc8bc14ceaa4045823d44df816	S	spor_tesisi	0
 diger-ov-6af56562d05e4ba084d2b165d92c37f2	S	yuzme_havuzu	0
 diger-ov-6afb2ecf057341aab67503093e6e12ae	S	dovus	1
-diger-ov-6afce82b3160400b9ae708137d08bee6	H		0
+diger-ov-6afce82b3160400b9ae708137d08bee6	B	gece_kulubu	0
 diger-ov-6afd67a1414a46158325b23cea1cee34	S	yuzme_havuzu	0
 diger-ov-6b041e03ae794884984ec532f684cb75	S	dovus	1
 diger-ov-6b077d8bae3547b7a16f25255e240c8e	B	gece_kulubu	0
@@ -8114,7 +8114,7 @@ diger-ov-7c2222f4550b4373977288b38e70a19f	S	stadyum	0
 diger-ov-7c23a7d503834475a1457c9fad26b930	S	hali_saha	0
 diger-ov-7c264f1b15a44a02818737cc75d76c67	B	gece_kulubu	0
 diger-ov-7c2a8966786b4a36813956638c1c61b9	B	gece_kulubu	0
-diger-ov-7c35fbeee5b64a70af9b30446c5c4009	H		0
+diger-ov-7c35fbeee5b64a70af9b30446c5c4009	B	gece_kulubu	0
 diger-ov-7c3939f899fe45b7ad8bf7e294f71a22	S	spor_merkezi	0
 diger-ov-7c405883efe04e93b9fae3716a22618f	S	dans	1
 diger-ov-7c41f4aef37944dcb8f96a9f2658f58b	S	spor_okulu	0
@@ -12186,7 +12186,7 @@ diger-ov-ba5ce006f9a3405ea3fc3868a1151c23	S	spor_kulubu	0
 diger-ov-ba5f27e497e74b2dae952288b833f169	S	spor_tesisi	0
 diger-ov-ba6104ad87534006bd7f5964a64fbf57	S	spor_sahasi	0
 diger-ov-ba6127db0875450aa1a1052a015d5659	S	spor_kulubu	1
-diger-ov-ba61d99fecf64b4f8f2bc82eb617419f	H		0
+diger-ov-ba61d99fecf64b4f8f2bc82eb617419f	B	bar	0
 diger-ov-ba61f69eb3134d1998b35eb0c294431a	S	spor_kulubu	0
 diger-ov-ba636a1fcfb346c5a3d27e5dd5cd6d8e	S	spor_kulubu	0
 diger-ov-ba6a8c363e8443f284b8fddc70777e4a	S	dovus	1
@@ -13583,7 +13583,7 @@ diger-ov-cf71c936a152461092746424c586695f	S	dans	1
 diger-ov-cf74c5e19b994694a3a775662e78ad0c	S	dovus	1
 diger-ov-cf754f5409444f1fa8d42885879a5928	S	spor_tesisi	0
 diger-ov-cf77ef63f66e4ca1be25c1b7eab60e62	S	kosu_pisti	0
-diger-ov-cf7abaad66c4424c8dbcc90a653f33af	H		0
+diger-ov-cf7abaad66c4424c8dbcc90a653f33af	B	gece_kulubu	0
 diger-ov-cf7cd8459d16469a808295f970dba4a0	S	doga_sporlari	0
 diger-ov-cf7d3d37cc2c41f78a32defb978c7ca3	S	spor_kulubu	1
 diger-ov-cf7f02825f7d41d4a65302b1bf77dd91	S	spor_kulubu	0

@@ -1255,7 +1255,7 @@ diger-ov-e7a88ac61b8e4e7cb07f7cad6b67cc48	S	spor_tesisi	0
 diger-ov-e7aa0ab4215a41e987317ccc2be3480e	S	yuzme_havuzu	0
 diger-ov-e7aaf85200af4b4c8b423098428b7a82	S	dans	1
 diger-ov-e7adcf56d34a4ee383c0d9f82f39c112	S	dovus	1
-diger-ov-e7b1fb9708fe42e69cf25be321d867de	H		0
+diger-ov-e7b1fb9708fe42e69cf25be321d867de	B	gece_kulubu	0
 diger-ov-e7b2dd5bef6e4e44b4d578cb9a92b8ee	S	su_sporlari	0
 diger-ov-e7b5fba3c30a4d8b9ef49886658d3bca	B	gece_kulubu	0
 diger-ov-e7c519d7946a4ceba7dd6c5cf6660d17	S	spor_merkezi	1
@@ -2725,7 +2725,7 @@ diger-ov-fd3681ac147a4489a7fe20c5abe62af3	S	spor_kulubu	1
 diger-ov-fd398f23ce994d8cad54f1dd74308d72	S	spor_kulubu	0
 diger-ov-fd3e4168ff124d1b849d6df37d2733ab	S	spor_kulubu	0
 diger-ov-fd3ed7c9141c4f6f8ca51296cde604e8	S	hali_saha	0
-diger-ov-fd41c114e0534befbb3911e49c65ea2f	H		0
+diger-ov-fd41c114e0534befbb3911e49c65ea2f	B	gece_kulubu	0
 diger-ov-fd443b99ae9245a4a0ed6670d62bb5a1	S	doga_sporlari	0
 diger-ov-fd48eb753e57480f9ef0e7dcf9c12390	S	spor_kulubu	0
 diger-ov-fd4b804a7dfe4bc98ae2dfabbe1f0e32	S	fitness	1
