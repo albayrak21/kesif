@@ -306,7 +306,7 @@ diger-ov-0141bbd5c9b04ba19c3215fc5a5bcad5	S	spor_kulubu	0
 diger-ov-01422a6921fd40ad806a5a4145167605	S	yuzme_havuzu	0
 diger-ov-014671a28a734d9b812071bd35f1fe35	S	spor_tesisi	1
 diger-ov-0147bfaa8d774f11ba499fc9108a6cab	S	spor_kulubu	0
-diger-ov-01480e4bdb3f4200883fdbd47040b7db	S	spor_tesisi	0
+diger-ov-01480e4bdb3f4200883fdbd47040b7db	S	doga_sporlari	0
 diger-ov-014a6ca337204023a009d36fe30c072b	S	yuzme_havuzu	0
 diger-ov-014a8dedae7c442d8c1bbb64be94fc2f	S	aticilik_okculuk	0
 diger-ov-0153a97f8a7d4051a4688f0153840c29	S	su_sporlari	0
@@ -860,7 +860,7 @@ diger-ov-0a1ed7ad6cd440619708dda06a6a88c3	S	spor_kulubu	1
 diger-ov-0a226d43d4124fbf94fe8cfa72ab599d	S	spor_tesisi	0
 diger-ov-0a23009a242a47918fd1828717c2c38b	S	dans	1
 diger-ov-0a26720b98d146fba67667a1b9b06fc8	S	dovus,fitness	1
-diger-ov-0a26d9a404174aa4a4750e95f1c2c214	S	spor_tesisi	0
+diger-ov-0a26d9a404174aa4a4750e95f1c2c214	S	doga_sporlari	0
 diger-ov-0a287ce9747e487381335d07b90eb446	S	su_sporlari	0
 diger-ov-0a3282eadb334331b71330729a3349d3	S	yuzme_havuzu	0
 diger-ov-0a36e6b7a52a46a49b5df836b2464c18	S	yuzme_havuzu	0
@@ -948,7 +948,7 @@ diger-ov-0b78aab6e9da4b1dbc3874258159fab1	S	spor_kulubu	0
 diger-ov-0b7dc2965f074ed7b0bf63b3cfa66833	S	stadyum	0
 diger-ov-0b80e73f94ff420ebc548c6f190517bb	S	stadyum	0
 diger-ov-0b82a92bf27945fba3bf3066260b107e	S	spor_sahasi	0
-diger-ov-0b918caa12774382a385d7a4f582d1cc	S	yuzme_havuzu	0
+diger-ov-0b918caa12774382a385d7a4f582d1cc	S	tenis,yuzme_havuzu	0
 diger-ov-0b91aaee8ea34bcf8a2c8bcfcb800739	S	dovus	1
 diger-ov-0b9200f1e6a448f3b1c4b68acaaf4d07	S	spor_tesisi	0
 diger-ov-0b9cb1700c8c4ebcbc46f3fd5573d156	S	yuzme_havuzu	0
@@ -1319,7 +1319,7 @@ diger-ov-11d787dfee834a6ba46bdce596ef8929	S	spor_kulubu	0
 diger-ov-11d7e3b3adcb46b8833423f64d1a71bf	S	spor_kulubu	0
 diger-ov-11e016668bff4446a78ce5712e71cf9e	S	pt_studyo	1
 diger-ov-11e181c082474690b6ef7754225e7487	S	spor_kulubu	0
-diger-ov-11e1d2dfdab64907ab02ade406687907	H		0
+diger-ov-11e1d2dfdab64907ab02ade406687907	B	gece_kulubu	0
 diger-ov-11e90baa26544adbbd41f3324a42e681	S	bilardo	0
 diger-ov-11ec06338c004f578ce8314753f139d2	S	stadyum	0
 diger-ov-11f02be9aac347198c3cd38476d91c54	S	spor_kulubu	0
@@ -1553,7 +1553,7 @@ diger-ov-15c9e44355ca4c8da89ef93b27408b22	S	spor_sahasi,stadyum	0
 diger-ov-15d6ab686a1d49f4ac9d1624678349cc	S	stadyum	0
 diger-ov-15d805a67eb448caa7e91b5e9b755099	S	spor_kulubu	0
 diger-ov-15ddcde603684dc2a2ad7d6aacc56beb	B	gece_kulubu	0
-diger-ov-15e2eac4085844bc96f120473fe5b561	S	spor_tesisi	0
+diger-ov-15e2eac4085844bc96f120473fe5b561	S	stadyum	0
 diger-ov-15e8156f14774351a9c87ab5ca010643	S	yuzme_havuzu	0
 diger-ov-15f66ebc86c643d09e3c1508b54217a4	S	spor_tesisi	0
 diger-ov-15f67fbae5f24bd1a7ab1ac67d6e3546	S	spor_tesisi	0
@@ -1850,7 +1850,7 @@ diger-ov-1aaadea817be4649aaef1b3d0b07c8b5	S	pilates	1
 diger-ov-1aac886283c64de7943fdb76b2f693dd	S	spor_salonu_kapali	1
 diger-ov-1ab47a4acc23467690f61172c1c11bc0	S	pt_studyo	1
 diger-ov-1ac2ba0819df4b47850df4a7e96e4007	S	spor_salonu_kapali	1
-diger-ov-1ac35906d9dd43099ec787895d61477d	H		0
+diger-ov-1ac35906d9dd43099ec787895d61477d	B	gece_kulubu	0
 diger-ov-1ac3d92e5d914802ab10c75e0cdc4232	S	spor_kulubu	0
 diger-ov-1ac403857b034102a1e3b8425a14df50	S	spor_tesisi	0
 diger-ov-1ac935a3661a44158a527cca90f2cbf6	S	spor_kulubu	0
@@ -2620,7 +2620,7 @@ diger-ov-26f645c84281499dbf4b2aad08ae46a1	S	stadyum	0
 diger-ov-26f64d1d45f74f0c89d715d8793f30b3	S	dovus	1
 diger-ov-26f8ce781ddc4b8eb2530c30d46fb298	S	yuzme_havuzu	0
 diger-ov-26fddcb433fa4eca93befa1642e7ee20	S	fitness	1
-diger-ov-26fdf637a0634c78af3e8116c288832c	S	spor_tesisi	0
+diger-ov-26fdf637a0634c78af3e8116c288832c	S	doga_sporlari	0
 diger-ov-26fee248e9084b7184b1bd56167236d3	S	spor_okulu	0
 diger-ov-27015b4d864143878c571bfeb8322a83	S	spor_okulu,tenis	0
 diger-ov-270473b512c44f9ba4da2d894e4cd192	S	aticilik_okculuk	0
@@ -2878,7 +2878,7 @@ diger-ov-2b34325105544e73bcb4220103f9a588	S	yuzme_havuzu	0
 diger-ov-2b3abe16778049a38da33c3167490fac	S	stadyum	0
 diger-ov-2b3d3d014e5443fbba767cf11db4b92f	B	gece_kulubu	0
 diger-ov-2b3de85763a046ad946d45bce2da0f74	S	spor_tesisi	0
-diger-ov-2b4221d33daf463694cc6611f18fa9ab	S	spor_tesisi	0
+diger-ov-2b4221d33daf463694cc6611f18fa9ab	S	doga_sporlari	0
 diger-ov-2b42a5da4b91493ba731827f20365f7b	S	spor_okulu	0
 diger-ov-2b48a3acf9014bdf82d05efc3387ebcd	S	dovus	1
 diger-ov-2b48ef8a7d1d429e87aa871e7ee9ffaa	S	bilardo	0
@@ -3596,7 +3596,7 @@ diger-ov-36e4935e92b3480e88a02d8150b15185	S	spor_kulubu	0
 diger-ov-36e68a952fe34f048d630dfd0276913b	S	yuzme_havuzu	0
 diger-ov-36e75b1d097d4ddd86af397062483ee9	S	spor_okulu	0
 diger-ov-36e8ef3bf764484d984cf64e36ad889f	S	stadyum	0
-diger-ov-36f818e5ea75499ab6e88c37194062e0	H		0
+diger-ov-36f818e5ea75499ab6e88c37194062e0	B	gece_kulubu	0
 diger-ov-36fa2ba1576f417694f3d6b42e101511	S	spor_kulubu	0
 diger-ov-370093a598974aad852d4735bc402f75	S	yuzme_havuzu	0
 diger-ov-3704702cebf64a1cb9c0e5b02a6c8f59	S	spor_tesisi	0
@@ -4219,7 +4219,7 @@ diger-ov-409658191b18464ab6bd00a236e8d8ca	S	aticilik_okculuk	0
 diger-ov-40965aa81f2a4d76958f9ebe35e398bb	S	stadyum	0
 diger-ov-40989af4b2bb4ba68a3bbf4221ede940	S	paintball	0
 diger-ov-40a70ce74fe849ffba5ba39a2b7538ed	S	spor_tesisi	1
-diger-ov-40a7276e83d74260aa45e0aecf1082fc	S	su_sporlari,doga_sporlari	0
+diger-ov-40a7276e83d74260aa45e0aecf1082fc	S	su_sporlari	0
 diger-ov-40a81b5364594efaa813e31f5479f9c2	S	spor_tesisi	0
 diger-ov-40ab5a4aeed74414bd1a0e38a8ebfaaf	S	spor_tesisi	0
 diger-ov-40adf5b3db9a4514b2a7747d41016a6b	B	gece_kulubu	0
@@ -4615,7 +4615,7 @@ diger-ov-46b17abfc5504d889ee552ce9212e6a9	S	spor_kulubu	0
 diger-ov-46b207e09f194493a52625caf86e623d	S	kosu_pisti	0
 diger-ov-46b274f51d7e486da4adc20047f05ddd	S	spor_kulubu	0
 diger-ov-46baf3c670f448cf9b580ea07ac8d370	S	stadyum	0
-diger-ov-46bcfefdbc7048ac9e9ba2136ea3cffc	S	spor_tesisi	0
+diger-ov-46bcfefdbc7048ac9e9ba2136ea3cffc	S	doga_sporlari	0
 diger-ov-46bda4ce661e4cffb8048b66921c5417	S	stadyum	0
 diger-ov-46c1f4a3081a4e10b7002371025583e5	S	hali_saha	0
 diger-ov-46c4f8522d4c448fbaac3d11aa0023a2	S	stadyum	0
@@ -5704,7 +5704,7 @@ diger-ov-57a5455e12f8476ba56520c66af87e6f	S	yuzme_havuzu	0
 diger-ov-57a5c91e060943fa942f0145d9432052	S	stadyum	0
 diger-ov-57a6c7af229c406dba690e231265148f	S	spor_sahasi	0
 diger-ov-57a956f67bae4f86baec79b961515f7c	S	spor_sahasi	0
-diger-ov-57aa81b98870495fa7009ae818c30013	S	spor_tesisi	0
+diger-ov-57aa81b98870495fa7009ae818c30013	S	doga_sporlari	0
 diger-ov-57aab318572348ecba34a875cbefb235	S	bilardo	0
 diger-ov-57b1acb64fa94ee69837877a645678ca	S	pt_studyo	1
 diger-ov-57b513cb861f4cf0a585132079fa32db	S	spor_tesisi	0
@@ -5794,7 +5794,7 @@ diger-ov-58f1829455964b0fa4c724979e594ecf	S	dovus	1
 diger-ov-58f1957b85b6463fb0a22f3be2a9d070	S	spor_sahasi	0
 diger-ov-58f2087dae69463da7654bb0addfdd3a	S	spor_kulubu	0
 diger-ov-58f440133d13467cbc472a892101f475	S	hali_saha	0
-diger-ov-58f47fcd3cab4d22a2427d12eb4e0806	S	spor_tesisi	0
+diger-ov-58f47fcd3cab4d22a2427d12eb4e0806	S	doga_sporlari	0
 diger-ov-58f8dc0134d24946ab6ad32fb89238d6	S	hali_saha	0
 diger-ov-58f8eafca7644f7c815f7a84fa27a4d4	S	dovus	1
 diger-ov-58f92ef0a5f246d3a922ee35bd50ed87	S	fitness	1
@@ -7017,7 +7017,7 @@ diger-ov-6b660a0b2f0a4fa6af98232bc4f4715a	S	spor_kulubu	0
 diger-ov-6b6915112421423e925af0b90058848c	S	fitness	0
 diger-ov-6b6a04d098094782b09c2699741f0edc	S	spor_merkezi	0
 diger-ov-6b6ee552c081471fa9384affb07d96da	S	spor_tesisi	0
-diger-ov-6b6f8600df594af0a57dc96c623bda53	S	spor_tesisi	0
+diger-ov-6b6f8600df594af0a57dc96c623bda53	S	doga_sporlari	0
 diger-ov-6b7438daa5144d12ab9cbbd0297f37b1	S	spor_tesisi	0
 diger-ov-6b74f4de744c400298e33f14d305c76f	S	dans	1
 diger-ov-6b755e9f95884124b4222518fbbb590a	S	dans	1
@@ -7184,7 +7184,7 @@ diger-ov-6dcf8473b5704007be392e762a8d7676	S	spor_kulubu	0
 diger-ov-6dd2204b6ab748b294422330c13cc233	S	spor_sahasi	0
 diger-ov-6dd37db8d1bd44d8ac0899713880758e	S	spor_kulubu	0
 diger-ov-6dd712f922d64670a5cf5a94a68b77d0	S	spor_tesisi	0
-diger-ov-6dd8db7a407e4d1194935d9849550630	S	spor_tesisi	0
+diger-ov-6dd8db7a407e4d1194935d9849550630	S	doga_sporlari	0
 diger-ov-6ddb6c6f9f6544fe9eda8346c296bd87	S	hali_saha	0
 diger-ov-6de248414de94e2892fc9277da573c11	S	spor_kulubu	0
 diger-ov-6de76af8b54b465d8b078d68c81ee189	S	cimnastik,fitness	1
@@ -8570,7 +8570,7 @@ diger-ov-83591d3c5072490ba77b218ed1873d91	S	spor_tesisi	0
 diger-ov-83631b28a63043b5a4d894f1e3192c1a	S	spor_merkezi	1
 diger-ov-83695272a0794f55ad2124a85b50b62c	S	yuzme_havuzu	0
 diger-ov-8371fd733b5b418dbeaa46429adf4c02	S	bilardo,su_sporlari	0
-diger-ov-83772114b5e04b2bb222751a85de145b	S	yuzme_havuzu,doga_sporlari	0
+diger-ov-83772114b5e04b2bb222751a85de145b	S	yuzme_havuzu	0
 diger-ov-837ee2055b194a1ca597f5d9dab90b19	S	spor_merkezi	1
 diger-ov-8380c8b248d042dcbe47aa77a07b3fce	S	spor_okulu	0
 diger-ov-8383593942ed41fda25283a299b1eccf	S	dovus	1
@@ -8929,7 +8929,7 @@ diger-ov-8889cbff77524683a9ac28bcfb2610bc	S	kosu_pisti	0
 diger-ov-888b1e38e0a94c6eb2e7d13ea76f70d0	S	dovus	1
 diger-ov-88966717fff14dddaca9a823a0e5de75	S	paintball	0
 diger-ov-88977d9eef9b4dc4896f275834243a25	B	gece_kulubu	0
-diger-ov-8897d380d2ba4f7dba1eaea3274e48fc	S	doga_sporlari	0
+diger-ov-8897d380d2ba4f7dba1eaea3274e48fc	S	spor_tesisi	0
 diger-ov-8897e014c7af45bca5662e3802e244be	S	cimnastik	1
 diger-ov-88ad73d8e70d4c1490f99b0d76a99684	S	aticilik_okculuk	0
 diger-ov-88ae516fcfb4443095dbd0c2dd6af6df	S	spor_tesisi	0
@@ -9196,7 +9196,7 @@ diger-ov-8c81335f2bb4471bbf912f24cdae6d80	S	yuzme_havuzu	0
 diger-ov-8c851f870901472b8ce71a7f54bfa804	S	spor_tesisi	0
 diger-ov-8c8fe41ca7dc40bd983027c9ec0b96c7	S	spor_kulubu	0
 diger-ov-8c92953af26a4613ad801ca4903f6894	S	cimnastik	1
-diger-ov-8c93df0246e6489a92bfdc74d0831c7d	S	spor_sahasi	0
+diger-ov-8c93df0246e6489a92bfdc74d0831c7d	S	tenis	0
 diger-ov-8c982eb7d54841ee893aefcf7375efbd	S	spor_merkezi	1
 diger-ov-8c9a81f34e9649ccbfff36f9d74391b3	S	yuzme_havuzu	0
 diger-ov-8c9ae6f2f9df46108fbeb233023af51c	S	spor_kulubu	0
@@ -10915,7 +10915,7 @@ diger-ov-a75e32df5f5041b2be62554458f6b106	S	spor_kulubu	0
 diger-ov-a769054acc8c4bf3b46bd57b7e3b7a23	S	pilates	1
 diger-ov-a76940d97ec541e092322ca34f2eec91	S	spor_merkezi	1
 diger-ov-a76ae474242d4955b2acde6a04d56130	S	fitness	1
-diger-ov-a76c3b8b91084343a2a7f8c963be4719	S	spor_tesisi	0
+diger-ov-a76c3b8b91084343a2a7f8c963be4719	S	doga_sporlari	0
 diger-ov-a76ce6bbee324b1491f7cd093a8ae74e	S	spor_kulubu	0
 diger-ov-a76ec2a30b394b109511120b464fd314	S	spor_okulu	0
 diger-ov-a77568ece5f743dca889fb48547cf21b	S	fitness	1
@@ -11987,7 +11987,7 @@ diger-ov-b73fc86d7b08463189f5c09a7b91429d	S	hali_saha	0
 diger-ov-b741571b195d4b58bd26fe5f690db0a8	B	gece_kulubu	0
 diger-ov-b744a450508d4683894f232edfb5d1b2	S	spor_merkezi	0
 diger-ov-b749f02749a24f66944bda54bf3e4105	S	dans	1
-diger-ov-b74c2d459ffd41b28211a9e40b922c42	S	aticilik_okculuk,doga_sporlari	0
+diger-ov-b74c2d459ffd41b28211a9e40b922c42	S	aticilik_okculuk	0
 diger-ov-b751defbf8b7422aa7bd0823db86911d	S	paintball	0
 diger-ov-b753c8930b14416781836fa5cded4d60	S	spor_tesisi	0
 diger-ov-b7544871006744359102a805b1a7739a	H		0
@@ -12911,7 +12911,7 @@ diger-ov-c4b77b960101439a9c810c039aa4798b	S	bilardo	0
 diger-ov-c4b8a789700249e9986e5d4fcbfeac50	S	spor_tesisi	0
 diger-ov-c4be12cfc2cf4a8e8b3746a282f3a5e1	S	yuzme_havuzu	0
 diger-ov-c4bf41fd8474459fac9b8ef9bdc922e2	S	spor_kulubu	0
-diger-ov-c4bf6184f97246d190606d6b25f8c81c	S	doga_sporlari	0
+diger-ov-c4bf6184f97246d190606d6b25f8c81c	S	spor_tesisi	0
 diger-ov-c4c30a4cd14b475384004a5c87b95693	S	spor_sahasi	0
 diger-ov-c4c8c32f39684d2a9025aee64c80c9b9	S	fitness	1
 diger-ov-c4c8c85c33f04f3480a399d08138399b	B	gece_kulubu	0
@@ -13424,7 +13424,7 @@ diger-ov-cca25946be844b82806efd6a64d0f3e2	S	spor_tesisi	0
 diger-ov-cca6433654cc4c948523ae67f9246614	S	spor_merkezi	1
 diger-ov-cca7436a20b54bf3a7f7598cdad34289	S	yuzme_havuzu	0
 diger-ov-ccb30c288bed4032a051ac0c9482c1f6	S	spor_tesisi	0
-diger-ov-ccbadd966b154d4f9ce98059497446d0	S	doga_sporlari,kosu_pisti	0
+diger-ov-ccbadd966b154d4f9ce98059497446d0	S	kosu_pisti	0
 diger-ov-ccbfff56d00d4d73812e066ac9a925c1	B	gece_kulubu	0
 diger-ov-ccc8b1a95b4d43adb22cf9a7eca462b1	S	yuzme_havuzu	0
 diger-ov-ccc92e2e67404fe697ea39079f063554	S	spor_okulu	0

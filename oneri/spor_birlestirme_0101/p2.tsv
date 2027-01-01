@@ -386,7 +386,7 @@ diger-ov-da7b11fbbcf541a5990e3961b4d8f74f	S	stadyum	0
 diger-ov-da7b26bdfe94491794deeff5a63cbdc2	S	spor_merkezi	0
 diger-ov-da8112b35cdd4a01995e72a4c0d81515	S	spor_sahasi	0
 diger-ov-da8e710f89334070a14298b915c38a5f	S	spor_tesisi	1
-diger-ov-da952603bf9b4e5995197299bd2247ab	S	yuzme_havuzu,doga_sporlari	0
+diger-ov-da952603bf9b4e5995197299bd2247ab	S	yuzme_havuzu	0
 diger-ov-da9fc296d9094278af7c184d82fe0c3c	S	spor_tesisi	0
 diger-ov-daa2869c47454e4ea22c6ee81c556cea	S	spor_kulubu	0
 diger-ov-daa78c5eb2fb482b98d83dd6ca134c9c	S	fitness	1
@@ -414,7 +414,7 @@ diger-ov-dae9630a86b7415993ef8474f7d99170	S	cimnastik	1
 diger-ov-daf26fd08616442b993fd1775e749bf2	S	spor_kulubu	0
 diger-ov-daf5c132a1c948049df84242b40a7cc4	S	spor_tesisi	0
 diger-ov-daf9d96ac52549c695fd921d5a7d51d5	S	spor_merkezi	1
-diger-ov-dafe516a52fd4bfbb10c195164dfb933	S	spor_tesisi	0
+diger-ov-dafe516a52fd4bfbb10c195164dfb933	S	doga_sporlari	0
 diger-ov-db08672266ba45d99afc86f4ba62bf77	S	dans	0
 diger-ov-db0aa67a306648f7a0bba6d04ac4c6a1	S	spor_tesisi	0
 diger-ov-db0ca9f6f69149b49d3e2981516d79ae	S	tenis	0
@@ -1860,7 +1860,7 @@ diger-ov-f042ab89c8cf45ceb42faca1aeb79d70	S	pilates	1
 diger-ov-f0481f22b76443e4ba0e2a4acd380b1f	S	stadyum	0
 diger-ov-f0496c12adc94841ae1be9c86286578c	S	pilates	1
 diger-ov-f04aa693ee1441b29f7c1f44528d1b8c	S	spor_tesisi	0
-diger-ov-f04cb1a293764f5fa2d06b3ffd89d520	S	doga_sporlari	0
+diger-ov-f04cb1a293764f5fa2d06b3ffd89d520	S	spor_tesisi	0
 diger-ov-f04d4e5f8ad6436e87351651c741d0d2	S	kosu_pisti	0
 diger-ov-f051d54c65de414d835994ce809db6b0	S	spor_sahasi	0
 diger-ov-f0536f1f6b3c45b39cd3c9b75275f62b	S	spor_kulubu	0
@@ -2481,7 +2481,7 @@ diger-ov-f9dab5d0b6714c81ae6ce3a62dd5f774	S	yuzme_havuzu	0
 diger-ov-f9dc6852c97941ef96de1ab226558749	S	bilardo	0
 diger-ov-f9deead7e48b417295cf47181de3de3b	S	dans	1
 diger-ov-f9e16b2036d5460983157874e982d6b7	S	dovus	1
-diger-ov-f9e3ee9ccddb4be6862a3b48b1959306	S	doga_sporlari	0
+diger-ov-f9e3ee9ccddb4be6862a3b48b1959306	S	spor_tesisi	0
 diger-ov-f9ea1a27501241ad927165efd2d8c5b1	S	spor_kulubu	0
 diger-ov-f9f06541caa74db6a993b1dd9926eeb8	S	su_sporlari	0
 diger-ov-f9f136fea43f42038ea6ada1c6f56d59	S	stadyum	0
@@ -2833,7 +2833,7 @@ diger-ov-fedf1f9393c54bf8b0d77b4f87e53bbf	S	stadyum	0
 diger-ov-fee372bccba54569837101eb2ae5d0c6	S	hali_saha	0
 diger-ov-fee53d1b83254bb5b694fc1eeb3155d3	S	hali_saha	0
 diger-ov-fee67df84a2f4c2ab43f9044e79e7532	S	spor_tesisi	0
-diger-ov-feea7b2bb95f45c58181d366cb34e994	S	pt_studyo,doga_sporlari	1
+diger-ov-feea7b2bb95f45c58181d366cb34e994	S	pt_studyo	1
 diger-ov-feed0b5aa7af475883c2e3a6d1af9cc9	S	spor_tesisi	0
 diger-ov-fef0e7069f7242fc905151f7af0bc76b	S	stadyum	0
 diger-ov-fef1b19fbf96453c83f45e71796fbfae	S	kosu_pisti	0
@@ -3430,8 +3430,8 @@ diger-w344095429	S	spor_salonu_kapali	1
 diger-w344306733	S	su_sporlari	0
 diger-w344318775	S	stadyum	0
 diger-w346248173	S	yuzme_havuzu	0
-diger-w346250356	S	yuzme_havuzu,doga_sporlari	0
-diger-w346251846	S	yuzme_havuzu,doga_sporlari	0
+diger-w346250356	S	yuzme_havuzu	0
+diger-w346251846	S	yuzme_havuzu	0
 diger-w346255400	S	yuzme_havuzu	0
 diger-w347997487	S	yuzme_havuzu	0
 diger-w351066967	S	yuzme_havuzu	0
@@ -3908,7 +3908,7 @@ fsq-4bf2565c99d02d7faf15ca48	S	spor_kulubu	0
 fsq-4bf54122706e20a17935aa98	S	stadyum	0
 fsq-4c0a0ce36071a593b4fbde32	S	spor_tesisi	0
 fsq-4c149244a5eb76b02e04c2b7	S	spor_kulubu	0
-fsq-4c2745d3136d20a1e7abe661	S	spor_tesisi	0
+fsq-4c2745d3136d20a1e7abe661	S	tenis	0
 fsq-4c38c021ae2da5938f4101c6	S	karting	0
 fsq-4c3afa4262f1c92897bb8e53	S	yuzme_havuzu	0
 fsq-4c41d34f6c1a95214daab96a	S	spor_sahasi	0
@@ -4186,7 +4186,7 @@ fsq-4ea98f742c5b8d39ca3b421a	S	spor_kulubu	0
 fsq-4eaa92d46da1cafdadf35cb2	S	dovus,karting	1
 fsq-4eabdfa9e5fa45480e3fde17	S	spor_sahasi	0
 fsq-4eac0db8722efacf28077be1	S	spor_salonu_kapali	1
-fsq-4eafd43302d521a7a7f17706	S	tenis,doga_sporlari	0
+fsq-4eafd43302d521a7a7f17706	S	tenis	0
 fsq-4eb10ca6d3e36bac66d724f6	S	spor_sahasi,stadyum	0
 fsq-4eb2a8abb80348350a2510d7	S	spor_sahasi	0
 fsq-4eb3a9fd93ad23656f609f3e	S	kayak	0
@@ -4274,7 +4274,7 @@ fsq-4f1e9c70e4b072d9c4ed0b14	S	yuzme_havuzu	0
 fsq-4f204252e4b02792a7c503b8	S	dovus	1
 fsq-4f226886e4b067a324b81424	S	kosu_pisti	0
 fsq-4f227203e4b01b0c5d58a202	S	spor_tesisi	0
-fsq-4f22a7b3e4b012e02d3d7b35	S	stadyum	0
+fsq-4f22a7b3e4b012e02d3d7b35	S	tenis	0
 fsq-4f23fff7e4b050258ab7b966	S	su_sporlari	1
 fsq-4f254c80e4b0acaff910b233	S	yuzme_havuzu	0
 fsq-4f267fbfe4b04f6e6b2eb43c	S	kayak	0
@@ -5796,7 +5796,7 @@ fsq-513b8f65e4b0109885f5c16e	S	hali_saha	0
 fsq-513b94d1e4b02357dfeff335	S	hali_saha	0
 fsq-513c27a1e4b0c0ddf63f70bc	S	yuzme_havuzu	0
 fsq-513c337ee4b0a2c593c2881f	S	spor_merkezi	0
-fsq-513c5993e4b0a2c5949ba5d8	S	spor_kulubu	0
+fsq-513c5993e4b0a2c5949ba5d8	S	stadyum	0
 fsq-513c5dffe4b0e5f9e2949d8b	S	dovus	0
 fsq-513c67c1e4b0e5f9e2d4be70	S	stadyum	0
 fsq-513c9f89e4b0946e2e20cbd8	S	stadyum	0
@@ -6528,7 +6528,7 @@ fsq-51e40ecc498eded90381f832	S	stadyum	0
 fsq-51e415ec498ee22b5b105f1b	S	spor_sahasi	0
 fsq-51e41ed7498ec9be3ca0020b	S	kosu_pisti	0
 fsq-51e4272e498eed7db108cae7	S	stadyum	0
-fsq-51e53f66498e8da84429585c	S	tenis,yuzme_havuzu,doga_sporlari	0
+fsq-51e53f66498e8da84429585c	S	tenis,yuzme_havuzu	0
 fsq-51e54241498e7029519060c5	S	yuzme_havuzu	0
 fsq-51e5a64f498e8fc6cab3135a	S	stadyum	0
 fsq-51e5b475498e7de23614998e	S	hali_saha	0
@@ -8233,7 +8233,7 @@ fsq-53c035a3498ebce2d79f142b	S	spor_merkezi	0
 fsq-53c12065498e933c415b458c	S	yuzme_havuzu	0
 fsq-53c12278498ea9187e9614c8	S	yuzme_havuzu	0
 fsq-53c12cc4498efef74bd8969e	S	yuzme_havuzu	0
-fsq-53c13009498ecc0f5c055493	S	yuzme_havuzu,doga_sporlari	0
+fsq-53c13009498ecc0f5c055493	S	yuzme_havuzu	0
 fsq-53c14ea3498ed00b79a45a91	S	hali_saha	0
 fsq-53c22ee1498ec91f59189ec9	S	yuzme_havuzu	0
 fsq-53c24067498e439f2308484d	S	yuzme_havuzu	0
@@ -9274,7 +9274,7 @@ fsq-555f05ac498e86f0de9f5592	S	spor_merkezi	0
 fsq-555f3e77498eb9321021c67d	S	kosu_pisti	0
 fsq-555f408c498e47aa04fae46a	S	stadyum	0
 fsq-555f4c37498ec395ae2b1062	S	fitness	1
-fsq-555f7a12498e5067d7c81385	S	spor_sahasi	0
+fsq-555f7a12498e5067d7c81385	S	tenis	0
 fsq-556055e7498eb40f9d8ed6be	S	yuzme_havuzu	0
 fsq-55605e81498e6647ecab71e0	S	fitness	1
 fsq-55606a44498e524845bf031c	S	yuzme_havuzu	0
@@ -10055,7 +10055,7 @@ fsq-560c263a498ef99823b310fc	S	hali_saha	0
 fsq-560c26cc498e89ed9116996a	S	kosu_pisti	0
 fsq-560c5154498ed308d122d1a1	S	hali_saha	0
 fsq-560d23b2498ea07937ab65a3	S	hali_saha	0
-fsq-560d25e1498e5ea092b38b10	S	cimnastik,doga_sporlari	1
+fsq-560d25e1498e5ea092b38b10	S	cimnastik	1
 fsq-560d464f498eee2dfa950a1d	S	spor_merkezi	1
 fsq-560eba1a498e6d18183d1c99	S	kosu_pisti	0
 fsq-560ebfac498ec959c4f046f2	S	dovus	1
@@ -11711,7 +11711,7 @@ fsq-581243ab38fa0fcb9b82db79	S	fitness	1
 fsq-5812582d38fa93aace00f2a2	S	hali_saha	0
 fsq-581258ac38fa2e542fd1f57b	S	hali_saha	0
 fsq-5814495138fab0b1431ceb11	S	satranc_bric	0
-fsq-5814931538fada27f4de1855	S	doga_sporlari	0
+fsq-5814931538fada27f4de1855	S	spor_sahasi	0
 fsq-5814d6f438fa462c35a05bf3	S	hali_saha	0
 fsq-58159d9338fa7c7bfa5bd002	S	stadyum	0
 fsq-5815cf3238fad7b90cd362e5	S	yuzme_havuzu	0
@@ -12364,7 +12364,7 @@ fsq-59f349b24a1cc06eb540b990	S	binicilik	0
 fsq-59f37391acb00b43e6b4d942	S	stadyum	0
 fsq-59f48161772fbc3133883a94	S	karting	0
 fsq-59f4925f8c35dc0fecc1770b	S	spor_kulubu	0
-fsq-59f4bcb87564f708b15d4281	S	spor_merkezi	0
+fsq-59f4bcb87564f708b15d4281	S	tenis	0
 fsq-59f5a629872f7d697513d63a	S	stadyum	0
 fsq-59f5b574446ea67a56222f8a	S	stadyum	0
 fsq-59f5c1a261e53b26149f8295	S	spor_kulubu	0
@@ -12474,7 +12474,7 @@ fsq-5a8f1ea8840fc24cf4d9aac3	S	stadyum	0
 fsq-5a8fb651dff8153222ef29f3	S	spor_sahasi	0
 fsq-5a8fb6ec029a557812ae6585	S	stadyum	0
 fsq-5a919150e4c4590ae9ac7e53	S	stadyum	0
-fsq-5a958c4e24962366a88b234d	S	spor_tesisi	0
+fsq-5a958c4e24962366a88b234d	S	tenis	0
 fsq-5a9a48034f0e583f9a6838b9	S	kosu_pisti	0
 fsq-5a9a4924a6031c0ac4548b8d	S	spor_sahasi	0
 fsq-5a9a734f772fbc439398ee0e	S	fitness	1
@@ -13218,7 +13218,7 @@ fsq-6426cf614e68f033278bc8bb	S	aticilik_okculuk	0
 fsq-6428810176f2b73f9cbbc7e6	S	kosu_pisti	0
 fsq-6429491b92a94a249969f12f	S	spor_merkezi	0
 fsq-64297da5c1f6a752a3ff9335	S	spor_sahasi	0
-fsq-64326c7354b45c1b0749a181	S	doga_sporlari	0
+fsq-64326c7354b45c1b0749a181	S	spor_tesisi	0
 fsq-6447cdffb1ce563118572d1a	S	doga_sporlari	0
 fsq-644d1f36b9dc976187487df0	S	yuzme_havuzu	0
 fsq-644e8efc8e5bd2381dfd40e9	S	kosu_pisti	0
